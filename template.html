@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>室内飞行仿真回放 · JEPA</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--bg:#f1f5f5;--ink:#163140;--muted:#506974;--line:#dbe5e7;--accent:#006e65;--pale:#e2f3ef;--white:#fff;--mono:Consolas,"SFMono-Regular","Liberation Mono",monospace}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI","Microsoft YaHei",system-ui,sans-serif;font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,p{margin:0}
+button,input{font:inherit;cursor:pointer}
+button{border:1px solid transparent;background:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;color:inherit;line-height:1.4;border-radius:8px;font-weight:600;white-space:nowrap;min-height:38px;padding:7px 14px}
+button:focus-visible,input:focus-visible{outline:3px solid #de8729;outline-offset:3px}
+button:hover{filter:brightness(.94)}
+button:disabled{opacity:.58;cursor:default}
+button svg,.brand svg,.hud svg{flex:none;width:18px;height:18px}
+main{width:min(100% - 48px,1040px);margin:0 auto;padding:clamp(16px,3.6vh,36px) 0 24px}
+.head,.section-title,.voice,.tabs,.controls,.brand,.listen,.identity,.scene-label,.legends,.foot,.legend,.telemetry{display:flex;align-items:center}
+.head,.voice,.section-title,.foot{justify-content:space-between}
+.head{gap:16px;margin-bottom:17px}
+.identity{gap:13px}
+.brand{width:46px;height:46px;justify-content:center;flex:none;border-radius:13px;background:#103b42;color:#a4f6e0}
+.brand svg{width:31px;height:31px}
+h1{font-size:clamp(22px,2.45vw,29px);line-height:1.2;letter-spacing:.01em}
+.eyebrow,.caption,.foot,.scene-label,.legend,.camera-label,.time{font-size:13px}
+.eyebrow{color:var(--muted);margin-top:4px}
+.tabs{background:#dfe9e9;gap:4px;padding:4px;border-radius:11px}
+.tabs button{font-size:14px;color:#415f6c;padding:7px 15px}
+.tabs button[aria-pressed=true]{background:white;color:var(--accent);box-shadow:0 1px 4px #16314020}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:17px;box-shadow:0 7px 32px #0f334707;overflow:hidden}
+.voice{padding:15px 22px;background:#fff;gap:16px;border-bottom:1px solid var(--line)}
+.listen{gap:15px;flex-wrap:wrap}
+.listen>div{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+#audioBtn{background:var(--pale);color:var(--accent);font-size:14px}
+#speech{font-size:17px;letter-spacing:.01em;line-height:1.6;overflow-wrap:anywhere}
+.caption{color:var(--muted)}
+.method{font:600 14px var(--mono);padding:7px 10px;border-radius:6px;white-space:nowrap;background:#edf2f5;color:#415865}
+.layout{display:grid;grid-template-columns:1.58fr 1fr;gap:20px;padding:15px 20px 0}
+.layout>section{min-width:0}
+.section-title{height:31px;margin-bottom:8px;gap:7px}
+h2{font-size:16px;font-weight:660;white-space:nowrap}
+.scene-label{color:var(--muted);gap:6px}
+.target-icon{color:#c47d05;font-weight:bold;font-size:15px}
+.camera{position:relative;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:#112532}
+#frame{width:100%;height:100%;object-fit:contain;display:block;image-rendering:pixelated}
+.hud{position:absolute;top:12px;left:12px;right:12px;display:flex;align-items:center;justify-content:space-between;pointer-events:none}
+.camera-label,.result{display:flex;align-items:center;gap:7px;padding:4px 10px;border-radius:6px;color:#fff;background:rgba(10,33,46,.83)}
+.camera-label::before{content:"";width:7px;height:7px;border-radius:50%;background:#71e5cc}
+.result{font-weight:600;font-size:13px}
+.result.ok{background:#00685c}
+.result.fail{background:#9b432a}
+.telemetry{position:absolute;left:0;right:0;bottom:0;justify-content:space-between;gap:6px;padding:25px 17px 12px;background:linear-gradient(0deg,rgba(8,26,37,.94),rgba(8,26,37,.74) 55%,transparent);color:#fff;pointer-events:none}
+.telemetry span{white-space:nowrap;display:flex;align-items:baseline;gap:5px;font-size:12px;color:#d0e1e6;font-variant-numeric:tabular-nums}
+.telemetry strong{font:600 clamp(15px,1.6vw,19px) var(--mono);color:white}
+.map-section{display:flex;flex-direction:column}
+.map-panel{position:relative;flex:1;min-height:0;background:#edf3f4;border-radius:10px;border:1px solid #dae5e7;overflow:hidden}
+#map{position:absolute;inset:0;display:block;width:100%;height:100%}
+.legends{gap:13px;flex-wrap:wrap}
+.legend{gap:5px;color:var(--muted);white-space:nowrap}
+.legend i{width:8px;height:8px;display:block;border-radius:50%;background:white;border:2px solid #637d8c}
+.legend:last-child i{border:none;width:16px;height:3px;background:#007c6e;border-radius:2px}
+.controls{padding:17px 20px 19px;gap:16px}
+#play{background:var(--accent);color:white;font-size:14px;min-width:95px}
+#restart{color:var(--muted);padding:8px 9px;border:1px solid var(--line);background:#fff}
+#seek{flex:1;min-width:45px;accent-color:var(--accent);margin:0;height:26px;touch-action:pan-y}
+.time{font:600 14px var(--mono);white-space:nowrap;color:var(--muted)}
+#elapsed{color:var(--ink)}
+.foot{color:var(--muted);align-items:flex-start;gap:18px;margin:15px 2px 0}
+.foot p:last-child{flex:none}
+#error{color:#9b432a;font-size:13px}
+[hidden]{display:none!important}
+@media(min-width:821px) and (max-height:790px){main{width:min(100% - 40px,950px);padding:13px 0}.head{margin-bottom:11px}.voice{padding:11px 19px}.layout{padding:10px 17px 0;gap:16px}.controls{padding:13px 17px}.foot{margin-top:11px}.section-title{margin-bottom:5px}}
+@media(max-width:900px){.telemetry span{flex-wrap:wrap;gap:3px}.telemetry{padding-left:11px;padding-right:11px}.voice{padding:12px 16px}.listen{gap:8px}.foot{display:block}.foot p+p{margin-top:4px}.method{font-size:13px}.layout{gap:14px}}
+@media(max-width:760px){main{width:min(100% - 24px,600px);padding:14px 0}.head{align-items:flex-start;flex-direction:column;gap:13px;margin-bottom:12px}.tabs{width:100%}.tabs button{flex:1;padding:6px 8px}.voice{align-items:flex-start;position:relative;padding:13px 14px;gap:0}.method{position:absolute;right:14px;top:17px}.listen{display:block;width:100%}.listen>div{margin-top:9px;gap:4px 9px}#speech{font-size:16px}.layout{display:contents}.panel{display:flex;flex-direction:column;border-radius:13px}.camera-section{padding:9px 13px 0}.controls{order:2;padding:13px;gap:9px}.map-section{order:3;padding:9px 13px 13px;border-top:1px solid var(--line)}.map-panel{height:auto;aspect-ratio:1/1.08;flex:auto}.section-title{margin-bottom:5px}.telemetry span{font-size:11px;gap:3px}.telemetry strong{font-size:15px}.telemetry{padding:19px 10px 10px;gap:4px}.time{font-size:12px}#play{min-width:0;padding:7px 11px}#restart{padding:6px 8px}.camera-label,.result{font-size:12px;padding:3px 7px}.hud{top:9px;left:9px;right:9px}.eyebrow{font-size:12px}.identity{gap:10px}}
+@media(max-width:450px){.telemetry span{display:block}.telemetry strong{display:block;margin-top:2px;font-size:16px}.telemetry{padding:22px 13px 8px}.controls{gap:7px}#play{padding:8px 10px}.time{font-size:11px}.telemetry span{font-size:10px}.scene-label,.legend{font-size:12px}.caption{font-size:12px}.method{font-size:12px}#audioBtn{font-size:13px}.brand{width:40px;height:40px}}
+</style>
+</head>
+<body>
+<main>
+  <header class="head">
+    <div class="identity">
+      <div class="brand" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65"><circle cx="7" cy="7" r="5"/><circle cx="25" cy="7" r="5"/><circle cx="7" cy="25" r="5"/><circle cx="25" cy="25" r="5"/><path d="m7 7 18 18m0-18L7 25" stroke-linecap="round"/><path d="m16 10 4 10-4-2-4 2z" fill="currentColor" stroke-linejoin="round"/></svg>
+      </div>
+      <div><h1>室内飞行仿真回放</h1><p class="eyebrow">合成语音 · 本地仿真 · 非 Aersent 原模型</p></div>
+    </div>
+    <nav id="tabs" class="tabs" aria-label="选择飞行样例"></nav>
+  </header>
+  <article class="panel">
+    <section class="voice" aria-label="语音识别结果">
+      <div class="listen">
+        <button type="button" id="audioBtn"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 10v4M8 5v14M13 2v20M18 6v12M23 10v4"/></svg><span id="audioLabel">播放合成语音</span></button>
+        <div><span class="caption">识别口令</span><strong id="speech"></strong><span class="caption" id="confidence"></span></div>
+        <div id="error" role="status" hidden></div>
+      </div>
+      <span id="method" class="method"></span>
+      <audio id="audio" preload="metadata" hidden></audio>
+    </section>
+    <div class="layout">
+      <section class="camera-section">
+        <div class="section-title"><h2>机载视角</h2><label style="font-size:12px;cursor:pointer"><input type="checkbox" id="raw">原始 64×48</label><div class="scene-label"><span class="target-icon" aria-hidden="true">◎</span><span id="goal"></span></div></div>
+        <div class="camera">
+          <img alt="当前时刻的仿真相机画面" id="frame" draggable="false">
+          <div class="hud"><span class="camera-label" id="phase">准备回放</span><span id="result" class="result"></span></div>
+          <div class="telemetry">
+            <span>高度 m<strong id="z">—</strong></span>
+            <span>横速 m/s<strong id="vx">—</strong></span>
+            <span>前速 m/s<strong id="vy">—</strong></span>
+          </div>
+        </div>
+      </section>
+      <section class="map-section">
+        <div class="section-title"><h2>俯视航迹</h2><div class="legends"><span class="legend"><i></i>起点</span><span class="legend"><i></i>已飞航迹</span></div></div>
+        <div class="map-panel">
+          <svg id="map" viewBox="0 0 384 464" role="img" aria-label="俯视图，向上为前进方向，右半轴为横向正方向，每格一米">
+            <defs>
+              <pattern id="grid" x="24" y="21" width="42" height="42" patternUnits="userSpaceOnUse">
+                <path d="M0 42V0H42" stroke="#d1dfe4" stroke-width="1.3" fill="none"/>
+              </pattern>
+            </defs>
+            <rect x="24" y="21" width="336" height="420" rx="2" fill="#fbfdfd"/>
+            <rect x="24" y="21" width="336" height="420" fill="url(#grid)"/>
+            <g id="rooms"></g>
+            <rect x="24" y="21" width="336" height="420" rx="2" stroke="#425e6d" stroke-width="5" fill="none"/>
+            <path d="M192 21V147" stroke="#425e6d" stroke-width="5"/>
+            <g id="wall"></g>
+            <path d="M42 225v-39m-6 7 6-8 6 8" stroke="#738c97" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="42" y="243" fill="#516e7d" text-anchor="middle" font-size="12">前</text>
+            <path d="M300 422v5h42v-5" fill="none" stroke="#607d8c" stroke-width="1.8"/>
+            <text x="321" y="417" fill="#516e7d" font-size="12" text-anchor="middle">1 m</text>
+            <path id="path" d="" fill="none" stroke="#007c6e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+            <circle id="start" r="5.2" fill="white" stroke="#517380" stroke-width="2.5"/>
+            <g id="drone">
+              <circle r="16" fill="#ffffff" stroke="#85c8bd" stroke-width="1.5"/>
+              <g fill="#ccece5" stroke="#00665c" stroke-width="1.75"><circle cx="-7" cy="-7" r="4.4"/><circle cx="7" cy="-7" r="4.4"/><circle cx="-7" cy="7" r="4.4"/><circle cx="7" cy="7" r="4.4"/><path d="M-7 -7 7 7M7 -7 -7 7" fill="none"/></g>
+              <path d="M0 -11 6 6 0 3 -6 6Z" stroke="white" stroke-width="1.4" fill="#00665c" stroke-linejoin="round"/>
+            </g>
+          </svg>
+        </div>
+      </section>
+    </div>
+    <div class="controls">
+      <button type="button" id="play"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path id="playicon" d="M6 4v16l14-8Z"/></svg><span id="playlabel">播放</span></button>
+      <button type="button" id="restart" title="回到起点" aria-label="回到起点"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v6h6M4 10a8.5 8.5 0 1 1 1.6 7.4"/></svg></button>
+      <input type="range" aria-label="回放时间" id="seek" min="0" max="1" step="0.001" value="0">
+      <div class="time"><span id="elapsed">0.0</span> / <span id="duration">0.0</span> s</div>
+    </div>
+  </article>
+  <footer class="foot"><p id="summary"></p><p>仅展示个别仿真样例，不能代表整体成功率。</p></footer>
+</main>
+<script>
+const DATA=__REPLAY_JSON__;
+const $=id=>document.getElementById(id),episodes=DATA.episodes;
+const x=v=>192+42*v,y=v=>147-42*v,clamp=(v,lo,hi)=>Math.max(lo,Math.min(v,hi));
+const audio=$('audio'),seek=$('seek');
+let episode,frames,total=0,elapsed=0,base=0,clock=0,active=false,last=-1,route='',raf=0;
+const reasonNames={success:'已到达目标',collision:'碰撞',wrong:'进入错误房间',timeout:'超时'};
+function addSvg(group,name,attrs,label){
+  const node=document.createElementNS('http://www.w3.org/2000/svg',name);
+  for(const [k,v] of Object.entries(attrs))node.setAttribute(k,v);
+  if(label!=null)node.textContent=label;
+  $(group).appendChild(node);
+}
+function drawRooms(){
+  $('rooms').replaceChildren();$('wall').replaceChildren();
+  let edge=24;
+  for(const d of [...episode.doors].sort((a,b)=>a.x-b.x)){
+    const left=d.x<0?24:192,cx=left+84,goal=d.lit===(episode.goal==='lit');
+    addSvg('rooms','rect',{x:left,y:21,width:168,height:126,fill:d.lit?'#fff0c7':'#364d61',opacity:d.lit?'.86':'.98'});
+    const ink=d.lit?'#8b5410':'#e4edf4';
+    addSvg('rooms','text',{x:goal?cx-26:cx,y:54,'text-anchor':'middle','font-size':16,'font-weight':650,fill:ink},d.lit?'亮灯房间':'关灯房间');
+    if(goal){
+      addSvg('rooms','rect',{x:cx+13,y:36,width:46,height:24,rx:12,fill:ink});
+      addSvg('rooms','text',{x:cx+36,y:53,'text-anchor':'middle','font-size':13,'font-weight':600,fill:d.lit?'#fff7e1':'#273e50'},'目标');
+    }
+    const a=clamp(x(d.x-d.w/2),24,360),b=clamp(x(d.x+d.w/2),24,360);
+    if(a>edge)addSvg('wall','line',{x1:edge,y1:147,x2:a,y2:147,stroke:'#425e6d','stroke-width':6});
+    addSvg('wall','line',{x1:a,y1:147,x2:b,y2:147,stroke:d.lit?'#cd8319':'#829aaa','stroke-width':2,'stroke-dasharray':'4 4'});
+    edge=b;
+  }
+  if(edge<360)addSvg('wall','line',{x1:edge,y1:147,x2:360,y2:147,stroke:'#425e6d','stroke-width':6});
+  $('start').setAttribute('cx',x(frames[0].x));$('start').setAttribute('cy',y(frames[0].y));
+}
+const coords=f=>x(f.x).toFixed(2)+' '+y(f.y).toFixed(2);
+function updatePhase(){
+  const end=elapsed>=total;
+  $('playlabel').textContent=active?'暂停':end?'重播':'播放';
+  $('playicon').setAttribute('d',active?'M5 4h5v16H5zM14 4h5v16h-5z':'M6 4v16l14-8Z');
+  $('phase').textContent=active?'回放中':end?'回放结束':elapsed>0?'已暂停':'准备回放';
+  $('result').hidden=!end;
+}
+function show(t){
+  elapsed=clamp(t,0,total);
+  const absolute=frames[0].t+elapsed;
+  let lo=0,hi=frames.length-1;
+  while(lo<hi){
+    const mid=(lo+hi+1)>>1;
+    if(frames[mid].t<=absolute+1e-7)lo=mid;else hi=mid-1;
+  }
+  const i=lo,f=frames[i];
+  if(last!==i){
+    if(i<last){last=-1;route='';}
+    for(let j=last+1;j<=i;j++)route+=(j?' L':'M')+coords(frames[j]);
+    $('path').setAttribute('d',route);
+    $('drone').setAttribute('transform','translate('+coords(f)+')');
+    $('frame').src=$('raw').checked?f.raw:f.rgb;
+    for(const name of ['z','vx','vy'])$(''+name).textContent=Number.isFinite(f[name])?f[name].toFixed(2):'—';
+    last=i;
+  }
+  $('elapsed').textContent=elapsed.toFixed(1);seek.value=elapsed;
+}
+function stop(){
+  cancelAnimationFrame(raf);active=false;updatePhase();
+}
+function step(now){
+  if(!active)return;
+  show(base+(now-clock)/1000);
+  if(elapsed>=total)stop();else raf=requestAnimationFrame(step);
+}
+function play(){
+  if(active){stop();return;}
+  if(elapsed>=total)show(0);
+  active=true;base=elapsed;clock=performance.now();updatePhase();
+  raf=requestAnimationFrame(step);
+}
+function select(index){
+  stop();audio.pause();$('error').hidden=true;
+  episode=episodes[index];frames=episode.frames;last=-1;route='';
+  total=frames[frames.length-1].t-frames[0].t;
+  seek.max=total.toFixed(6);seek.disabled=$('play').disabled=total<=0;
+  $('duration').textContent=total.toFixed(1);
+  [...$('tabs').children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
+  $('goal').textContent=episode.goal==='lit'?'目标为亮灯房间':'目标为关灯房间';
+  $('speech').textContent=episode.text||'未识别';
+  $('method').textContent=episode.method;
+  const c=episode.confidence;
+  $('confidence').textContent=Number.isFinite(c)?'置信度 '+(c<=1&&c>=0?100*c:c).toFixed(1)+'%':'';
+  $('result').textContent=reasonNames[episode.reason]||(episode.success?'成功':'未完成');
+  $('result').className='result '+(episode.success?'ok':'fail');
+  $('audioBtn').disabled=!episode.wav;
+  if(episode.wav)audio.src=episode.wav;else audio.removeAttribute('src');
+  $('audioLabel').textContent='播放合成语音';
+  drawRooms();show(0);updatePhase();
+}
+$('summary').textContent=DATA.summary||'';
+episodes.forEach((ep,i)=>{
+  const btn=document.createElement('button');btn.type='button';
+  btn.textContent=ep.tab||('样例 '+(i+1)+' · '+(ep.goal==='lit'?'亮灯':'关灯'));
+  btn.onclick=()=>select(i);$('tabs').appendChild(btn);
+});
+$('audioBtn').onclick=async()=>{
+  if(!audio.paused){audio.pause();audio.currentTime=0;return;}
+  $('error').hidden=true;
+  try{audio.currentTime=0;await audio.play();}
+  catch(err){if(err.name!=='AbortError'){$('error').hidden=false;$('error').textContent='浏览器未能播放这段语音。';}}
+};
+audio.onplay=()=>{$('audioLabel').textContent='停止播放';};
+audio.onpause=audio.onended=()=>{$('audioLabel').textContent='播放合成语音';};
+$('raw').onchange=()=>{const f=frames[Math.max(0,last)];$('frame').src=$('raw').checked?f.raw:f.rgb;$('frame').style.imageRendering=$('raw').checked?'pixelated':'auto'};
+$('play').onclick=play;
+$('restart').onclick=()=>{stop();show(0);updatePhase();};
+seek.oninput=()=>{stop();show(Number(seek.value));updatePhase();};
+document.addEventListener('keydown',e=>{
+  if(e.code==='Space'&&document.activeElement===document.body&&!e.repeat){e.preventDefault();if(!$('play').disabled)play();}
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});
+select(0);
+</script>
+</body>
+</html>

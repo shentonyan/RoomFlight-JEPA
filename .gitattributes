@@ -1,0 +1,6 @@
+# Keep the reference dataset, WAV fixtures and text files byte-identical on checkout.
+* -text
+*.pt binary
+*.wav binary
+*.png binary
+demos/*.html -diff

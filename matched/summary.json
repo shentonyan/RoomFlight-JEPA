@@ -1,0 +1,328 @@
+{
+  "rows": 6336,
+  "layouts_per_split": 48,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "fit_seconds": 93.36694540000462,
+  "fit_median_seconds": 5.7236820999969495,
+  "peak_allocated_MiB": 635.6,
+  "peak_reserved_MiB": 970.0,
+  "mask": {
+    "n": 576,
+    "by_seed": [
+      96,
+      96,
+      96
+    ],
+    "all4": 0,
+    "rate": 50.0,
+    "outcomes": {
+      "success": 288,
+      "wrong": 288
+    }
+  },
+  "id": {
+    "bc": {
+      "n": 576,
+      "by_seed": [
+        192,
+        192,
+        192
+      ],
+      "all4": 144,
+      "rate": 100.0,
+      "outcomes": {
+        "success": 576
+      }
+    },
+    "reg": {
+      "n": 576,
+      "by_seed": [
+        192,
+        192,
+        192
+      ],
+      "all4": 144,
+      "rate": 100.0,
+      "outcomes": {
+        "success": 576
+      }
+    },
+    "pixel": {
+      "n": 576,
+      "by_seed": [
+        192,
+        192,
+        192
+      ],
+      "all4": 144,
+      "rate": 100.0,
+      "outcomes": {
+        "success": 576
+      }
+    },
+    "shuffle": {
+      "n": 576,
+      "by_seed": [
+        192,
+        192,
+        192
+      ],
+      "all4": 144,
+      "rate": 100.0,
+      "outcomes": {
+        "success": 576
+      }
+    },
+    "jepa": {
+      "n": 576,
+      "by_seed": [
+        192,
+        192,
+        192
+      ],
+      "all4": 144,
+      "rate": 100.0,
+      "outcomes": {
+        "success": 576
+      }
+    },
+    "contrasts": {
+      "bc": {
+        "only_jepa": 0,
+        "only_comparator": 0,
+        "pp": 0.0,
+        "by_seed_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "descriptive_ci95_pp": null
+      },
+      "reg": {
+        "only_jepa": 0,
+        "only_comparator": 0,
+        "pp": 0.0,
+        "by_seed_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "descriptive_ci95_pp": null
+      },
+      "pixel": {
+        "only_jepa": 0,
+        "only_comparator": 0,
+        "pp": 0.0,
+        "by_seed_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "descriptive_ci95_pp": null
+      },
+      "shuffle": {
+        "only_jepa": 0,
+        "only_comparator": 0,
+        "pp": 0.0,
+        "by_seed_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "descriptive_ci95_pp": null
+      }
+    }
+  },
+  "shift": {
+    "bc": {
+      "n": 576,
+      "by_seed": [
+        188,
+        187,
+        189
+      ],
+      "all4": 132,
+      "rate": 97.917,
+      "outcomes": {
+        "success": 564,
+        "collision": 12
+      }
+    },
+    "reg": {
+      "n": 576,
+      "by_seed": [
+        185,
+        166,
+        166
+      ],
+      "all4": 111,
+      "rate": 89.757,
+      "outcomes": {
+        "success": 517,
+        "collision": 59
+      }
+    },
+    "pixel": {
+      "n": 576,
+      "by_seed": [
+        183,
+        168,
+        170
+      ],
+      "all4": 111,
+      "rate": 90.451,
+      "outcomes": {
+        "success": 521,
+        "collision": 55
+      }
+    },
+    "shuffle": {
+      "n": 576,
+      "by_seed": [
+        182,
+        172,
+        171
+      ],
+      "all4": 112,
+      "rate": 91.146,
+      "outcomes": {
+        "success": 525,
+        "collision": 51
+      }
+    },
+    "jepa": {
+      "n": 576,
+      "by_seed": [
+        162,
+        160,
+        164
+      ],
+      "all4": 96,
+      "rate": 84.375,
+      "outcomes": {
+        "success": 486,
+        "collision": 90
+      }
+    },
+    "contrasts": {
+      "bc": {
+        "only_jepa": 0,
+        "only_comparator": 78,
+        "pp": -13.542,
+        "by_seed_pp": [
+          -13.542,
+          -14.062,
+          -13.021
+        ],
+        "descriptive_ci95_pp": [
+          -19.618,
+          -7.986
+        ]
+      },
+      "reg": {
+        "only_jepa": 9,
+        "only_comparator": 40,
+        "pp": -5.382,
+        "by_seed_pp": [
+          -11.979,
+          -3.125,
+          -1.042
+        ],
+        "descriptive_ci95_pp": [
+          -12.674,
+          -0.174
+        ]
+      },
+      "pixel": {
+        "only_jepa": 7,
+        "only_comparator": 42,
+        "pp": -6.076,
+        "by_seed_pp": [
+          -10.938,
+          -4.167,
+          -3.125
+        ],
+        "descriptive_ci95_pp": [
+          -11.979,
+          -1.91
+        ]
+      },
+      "shuffle": {
+        "only_jepa": 8,
+        "only_comparator": 47,
+        "pp": -6.771,
+        "by_seed_pp": [
+          -10.417,
+          -6.25,
+          -3.646
+        ],
+        "descriptive_ci95_pp": [
+          -12.5,
+          -2.431
+        ]
+      }
+    }
+  },
+  "probe": {
+    "jepa": {
+      "pairs": 288,
+      "matched_wins": 288,
+      "true": 0.3013490060240858,
+      "swapped": 0.3383243871956236,
+      "copy_current": 0.23842142455072868
+    },
+    "shuffle": {
+      "pairs": 288,
+      "matched_wins": 148,
+      "true": 1.1851234311858814,
+      "swapped": 1.1852934687501855,
+      "copy_current": 0.47776106455259854
+    }
+  },
+  "stress": {
+    "plain": {
+      "bc": {
+        "n": 288,
+        "success": 288
+      },
+      "jepa": {
+        "n": 288,
+        "success": 288
+      }
+    },
+    "narrow": {
+      "bc": {
+        "n": 288,
+        "success": 288
+      },
+      "jepa": {
+        "n": 288,
+        "success": 288
+      }
+    },
+    "dim": {
+      "bc": {
+        "n": 288,
+        "success": 288
+      },
+      "jepa": {
+        "n": 288,
+        "success": 274
+      }
+    },
+    "both": {
+      "bc": {
+        "n": 288,
+        "success": 284
+      },
+      "jepa": {
+        "n": 288,
+        "success": 245
+      }
+    }
+  }
+}

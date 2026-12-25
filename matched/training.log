@@ -1,0 +1,106 @@
+data ready 9216
+bc 11 policy 17990690 aux 148800
+epoch 1 bc,pred,reg 0.0367 1.74681 218.71194 seconds 9.91
+epoch 2 bc,pred,reg 0.00168 2.77137 283.01642 seconds 10.59
+epoch 3 bc,pred,reg 0.00096 2.80309 288.27286 seconds 11.31
+epoch 4 bc,pred,reg 0.00077 2.77534 280.71426 seconds 12.29
+epoch 5 bc,pred,reg 0.00067 2.75986 287.35757 seconds 13.26
+epoch 6 bc,pred,reg 0.00062 2.75389 285.10065 seconds 14.3
+jepa 11 policy 17990690 aux 148800
+epoch 1 bc,pred,reg 0.04529 0.63619 38.6008 seconds 0.99
+epoch 2 bc,pred,reg 0.007 0.40016 15.237 seconds 2.05
+epoch 3 bc,pred,reg 0.00559 0.27763 12.83628 seconds 3.24
+epoch 4 bc,pred,reg 0.00414 0.2337 10.88884 seconds 4.24
+epoch 5 bc,pred,reg 0.00269 0.2034 9.99476 seconds 5.24
+epoch 6 bc,pred,reg 0.00249 0.19134 9.74201 seconds 6.3
+pixel 11 policy 17990690 aux 148800
+epoch 1 bc,pred,reg 0.04645 0.1187 39.41521 seconds 1.23
+epoch 2 bc,pred,reg 0.00847 0.04611 14.89997 seconds 2.26
+epoch 3 bc,pred,reg 0.00595 0.03679 11.38693 seconds 2.98
+epoch 4 bc,pred,reg 0.00451 0.03242 8.71113 seconds 3.68
+epoch 5 bc,pred,reg 0.00334 0.03068 7.35379 seconds 4.64
+epoch 6 bc,pred,reg 0.003 0.02974 6.81466 seconds 5.64
+reg 11 policy 17990690 aux 148800
+epoch 1 bc,pred,reg 0.04659 0.93724 39.45504 seconds 0.81
+epoch 2 bc,pred,reg 0.0085 0.97618 14.8729 seconds 2.16
+epoch 3 bc,pred,reg 0.00625 0.99989 11.2805 seconds 3.36
+epoch 4 bc,pred,reg 0.00461 1.00579 8.42551 seconds 4.1
+epoch 5 bc,pred,reg 0.00346 1.01452 7.19573 seconds 4.83
+epoch 6 bc,pred,reg 0.00327 1.00505 6.51908 seconds 5.77
+shuffle 11 policy 17990690 aux 148800
+epoch 1 bc,pred,reg 0.04546 0.7316 38.62712 seconds 1.12
+epoch 2 bc,pred,reg 0.00743 0.74126 15.23079 seconds 1.94
+epoch 3 bc,pred,reg 0.00552 0.74676 12.52663 seconds 2.59
+epoch 4 bc,pred,reg 0.00401 0.73959 9.82498 seconds 3.27
+epoch 5 bc,pred,reg 0.00289 0.74477 8.70929 seconds 4.28
+epoch 6 bc,pred,reg 0.00273 0.74788 8.22113 seconds 5.17
+bc 22 policy 17990690 aux 148800
+epoch 1 bc,pred,reg 0.03208 1.58558 202.10866 seconds 1.0
+epoch 2 bc,pred,reg 0.00157 2.52754 266.71249 seconds 1.63
+epoch 3 bc,pred,reg 0.00094 2.56364 268.03412 seconds 2.21
+epoch 4 bc,pred,reg 0.00079 2.56088 266.57541 seconds 2.81
+epoch 5 bc,pred,reg 0.00066 2.54771 268.19522 seconds 3.62
+epoch 6 bc,pred,reg 0.00061 2.54197 261.22867 seconds 4.81
+jepa 22 policy 17990690 aux 148800
+epoch 1 bc,pred,reg 0.03655 0.62659 35.40641 seconds 0.99
+epoch 2 bc,pred,reg 0.0065 0.4036 14.50954 seconds 1.84
+epoch 3 bc,pred,reg 0.00509 0.24523 11.80425 seconds 2.55
+epoch 4 bc,pred,reg 0.00314 0.18815 10.90376 seconds 3.65
+epoch 5 bc,pred,reg 0.00249 0.15873 10.37316 seconds 4.73
+epoch 6 bc,pred,reg 0.00223 0.1453 9.50738 seconds 5.72
+pixel 22 policy 17990690 aux 148800
+epoch 1 bc,pred,reg 0.03819 0.12095 36.08767 seconds 0.9
+epoch 2 bc,pred,reg 0.00768 0.04459 14.13906 seconds 1.93
+epoch 3 bc,pred,reg 0.00477 0.03281 10.75976 seconds 3.23
+epoch 4 bc,pred,reg 0.00337 0.02871 9.15792 seconds 4.13
+epoch 5 bc,pred,reg 0.00292 0.02761 8.133 seconds 4.82
+epoch 6 bc,pred,reg 0.0025 0.02656 7.43461 seconds 5.51
+reg 22 policy 17990690 aux 148800
+epoch 1 bc,pred,reg 0.03829 0.91543 36.1344 seconds 0.87
+epoch 2 bc,pred,reg 0.00785 0.97598 14.18953 seconds 1.59
+epoch 3 bc,pred,reg 0.00495 1.0047 10.53939 seconds 2.29
+epoch 4 bc,pred,reg 0.00356 1.00288 8.85717 seconds 2.98
+epoch 5 bc,pred,reg 0.00313 1.00612 7.85839 seconds 3.86
+epoch 6 bc,pred,reg 0.0027 1.00365 7.01514 seconds 4.88
+shuffle 22 policy 17990690 aux 148800
+epoch 1 bc,pred,reg 0.03676 0.7228 35.43684 seconds 0.83
+epoch 2 bc,pred,reg 0.00705 0.74729 14.73593 seconds 2.0
+epoch 3 bc,pred,reg 0.00463 0.74999 11.53648 seconds 3.03
+epoch 4 bc,pred,reg 0.00347 0.73613 9.87692 seconds 4.11
+epoch 5 bc,pred,reg 0.00277 0.73736 9.02535 seconds 4.89
+epoch 6 bc,pred,reg 0.00242 0.74101 8.64784 seconds 5.63
+bc 33 policy 17990690 aux 148800
+epoch 1 bc,pred,reg 0.04153 1.71552 214.61043 seconds 0.88
+epoch 2 bc,pred,reg 0.00173 2.7364 277.42145 seconds 1.63
+epoch 3 bc,pred,reg 0.00096 2.79813 279.4169 seconds 2.54
+epoch 4 bc,pred,reg 0.00078 2.77774 282.83929 seconds 3.95
+epoch 5 bc,pred,reg 0.00069 2.77482 277.42377 seconds 4.82
+epoch 6 bc,pred,reg 0.00061 2.77009 277.00592 seconds 6.43
+jepa 33 policy 17990690 aux 148800
+epoch 1 bc,pred,reg 0.03678 0.61614 35.53709 seconds 0.92
+epoch 2 bc,pred,reg 0.00704 0.40239 14.44809 seconds 1.93
+epoch 3 bc,pred,reg 0.00442 0.26911 11.88472 seconds 2.78
+epoch 4 bc,pred,reg 0.00308 0.21536 10.04699 seconds 3.73
+epoch 5 bc,pred,reg 0.00267 0.18733 9.54491 seconds 5.0
+epoch 6 bc,pred,reg 0.00209 0.16995 9.01524 seconds 5.93
+pixel 33 policy 17990690 aux 148800
+epoch 1 bc,pred,reg 0.0377 0.11829 36.45851 seconds 0.88
+epoch 2 bc,pred,reg 0.00834 0.04611 14.09867 seconds 1.73
+epoch 3 bc,pred,reg 0.00513 0.03455 10.79619 seconds 2.85
+epoch 4 bc,pred,reg 0.00373 0.03045 8.18098 seconds 3.9
+epoch 5 bc,pred,reg 0.00313 0.02848 7.20081 seconds 4.93
+epoch 6 bc,pred,reg 0.00264 0.02763 6.8298 seconds 5.74
+reg 33 policy 17990690 aux 148800
+epoch 1 bc,pred,reg 0.03774 0.91344 36.49776 seconds 0.72
+epoch 2 bc,pred,reg 0.00846 0.9854 14.12139 seconds 1.44
+epoch 3 bc,pred,reg 0.00518 0.98517 10.63354 seconds 2.46
+epoch 4 bc,pred,reg 0.00392 1.00769 8.07422 seconds 3.52
+epoch 5 bc,pred,reg 0.00332 0.99717 7.02951 seconds 4.37
+epoch 6 bc,pred,reg 0.00277 1.01477 6.5842 seconds 5.3
+shuffle 33 policy 17990690 aux 148800
+epoch 1 bc,pred,reg 0.03693 0.7374 35.70465 seconds 0.84
+epoch 2 bc,pred,reg 0.00763 0.75781 14.55021 seconds 2.35
+epoch 3 bc,pred,reg 0.0048 0.74586 11.09395 seconds 3.33
+epoch 4 bc,pred,reg 0.00351 0.75225 9.14864 seconds 4.36
+epoch 5 bc,pred,reg 0.00309 0.73963 8.57221 seconds 5.32
+epoch 6 bc,pred,reg 0.00248 0.74562 7.94164 seconds 6.2
