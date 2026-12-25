@@ -1,0 +1,7966 @@
+{
+  "sha256": {
+    "language_data.json": "2f9beba293ce1b9d03d3406cc7f372ee9df6565508a5bc6698f9c9c847f4dda4",
+    "grammar.json": "2ca5d7f626ceb88cb9f164fca597ac4da1d9bea0675cd2aba591a37415d318c1",
+    "speech.ps1": "a7650ec99d1a009ccad2811dec60fac50902e48e61198c0f85486556e1a236fa",
+    "speech_sensitivity.ps1": "c8d3df0a1bce8b2b90fa34312a7673f6c08429c688c03e6fcab9b549af5a2560"
+  },
+  "runs": [
+    {
+      "babble_seconds": 4,
+      "rate": 0,
+      "summary": {
+        "methods": {
+          "text_exact": {
+            "n": 68,
+            "correct": 16,
+            "valid": 52,
+            "valid_hit": 0,
+            "wrong_accept": 0,
+            "false_reject": 52,
+            "invalid": 16,
+            "false_accept": 0
+          },
+          "text_rule": {
+            "n": 68,
+            "correct": 60,
+            "valid": 52,
+            "valid_hit": 44,
+            "wrong_accept": 0,
+            "false_reject": 8,
+            "invalid": 16,
+            "false_accept": 0
+          },
+          "tts_exact": {
+            "n": 68,
+            "correct": 11,
+            "valid": 52,
+            "valid_hit": 1,
+            "wrong_accept": 7,
+            "false_reject": 44,
+            "invalid": 16,
+            "false_accept": 6,
+            "median_asr_ms": 7.3885
+          },
+          "tts_rule": {
+            "n": 68,
+            "correct": 41,
+            "valid": 52,
+            "valid_hit": 28,
+            "wrong_accept": 0,
+            "false_reject": 24,
+            "invalid": 16,
+            "false_accept": 3,
+            "median_asr_ms": 14.1915
+          }
+        },
+        "by_family": {
+          "request": {
+            "n": 12,
+            "text_exact": 0,
+            "text_rule": 12,
+            "tts_exact": 1,
+            "tts_rule": 12
+          },
+          "negation": {
+            "n": 10,
+            "text_exact": 0,
+            "text_rule": 10,
+            "tts_exact": 0,
+            "tts_rule": 6
+          },
+          "sequence": {
+            "n": 12,
+            "text_exact": 0,
+            "text_rule": 12,
+            "tts_exact": 0,
+            "tts_rule": 6
+          },
+          "revision": {
+            "n": 10,
+            "text_exact": 0,
+            "text_rule": 10,
+            "tts_exact": 0,
+            "tts_rule": 4
+          },
+          "outside": {
+            "n": 8,
+            "text_exact": 0,
+            "text_rule": 0,
+            "tts_exact": 0,
+            "tts_rule": 0
+          },
+          "reject": {
+            "n": 16,
+            "text_exact": 16,
+            "text_rule": 16,
+            "tts_exact": 10,
+            "tts_rule": 13
+          }
+        }
+      },
+      "records": [
+        {
+          "id": "D01",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.993091,
+            "accepted": true,
+            "ms": 14.707
+          },
+          "rule": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992392,
+            "accepted": true,
+            "ms": 12.394
+          }
+        },
+        {
+          "id": "D02",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992286,
+            "accepted": true,
+            "ms": 6.342
+          },
+          "rule": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.988422,
+            "accepted": true,
+            "ms": 9.066
+          }
+        },
+        {
+          "id": "D03",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.35
+          },
+          "rule": {
+            "transcript": "去亮灯的房间",
+            "confidence": 0.865528,
+            "accepted": true,
+            "ms": 8.055
+          }
+        },
+        {
+          "id": "D04",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.339
+          },
+          "rule": {
+            "transcript": "去关灯的房间",
+            "confidence": 0.965201,
+            "accepted": true,
+            "ms": 6.938
+          }
+        },
+        {
+          "id": "D05",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.815
+          },
+          "rule": {
+            "transcript": "不要去关灯的房间去亮灯的房间",
+            "confidence": 0.99224,
+            "accepted": true,
+            "ms": 14.307
+          }
+        },
+        {
+          "id": "D06",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.466
+          },
+          "rule": {
+            "transcript": "不要去亮灯的房间去关灯的房间",
+            "confidence": 0.992681,
+            "accepted": true,
+            "ms": 13.914
+          }
+        },
+        {
+          "id": "D07",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.991557,
+            "accepted": true,
+            "ms": 6.112
+          },
+          "rule": {
+            "transcript": "先去亮灯的房间再去关灯的房间",
+            "confidence": 0.992849,
+            "accepted": true,
+            "ms": 15.106
+          }
+        },
+        {
+          "id": "D08",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.993192,
+            "accepted": true,
+            "ms": 6.976
+          },
+          "rule": {
+            "transcript": "先去关灯的房间再去亮灯的房间",
+            "confidence": 0.993457,
+            "accepted": true,
+            "ms": 14.752
+          }
+        },
+        {
+          "id": "D09",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.625
+          },
+          "rule": {
+            "transcript": "去关灯的房间不对改去亮灯的房间",
+            "confidence": 0.979671,
+            "accepted": true,
+            "ms": 14.919
+          }
+        },
+        {
+          "id": "D10",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.382
+          },
+          "rule": {
+            "transcript": "去亮灯的房间不对改去关灯的房间",
+            "confidence": 0.946972,
+            "accepted": true,
+            "ms": 16.358
+          }
+        },
+        {
+          "id": "D11",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.186
+          },
+          "rule": {
+            "transcript": "不要去关灯的房间",
+            "confidence": 0.993343,
+            "accepted": true,
+            "ms": 8.069
+          }
+        },
+        {
+          "id": "D12",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.566
+          },
+          "rule": {
+            "transcript": "取消任务",
+            "confidence": 0.993667,
+            "accepted": true,
+            "ms": 4.681
+          }
+        },
+        {
+          "id": "D13",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.993886,
+            "accepted": true,
+            "ms": 14.249
+          },
+          "rule": {
+            "transcript": "去亮灯的房间或者关灯的房间",
+            "confidence": 0.951196,
+            "accepted": true,
+            "ms": 12.868
+          }
+        },
+        {
+          "id": "D14",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.633
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.175
+          }
+        },
+        {
+          "id": "T01",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.066
+          },
+          "rule": {
+            "transcript": "请飞进开灯的屋子",
+            "confidence": 0.986385,
+            "accepted": true,
+            "ms": 8.806
+          }
+        },
+        {
+          "id": "T02",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992994,
+            "accepted": true,
+            "ms": 8.676
+          },
+          "rule": {
+            "transcript": "请你进入没有开灯的房间",
+            "confidence": 0.993469,
+            "accepted": true,
+            "ms": 11.702
+          }
+        },
+        {
+          "id": "T03",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.446
+          },
+          "rule": {
+            "transcript": "帮我飞到明亮的房间里",
+            "confidence": 0.99426,
+            "accepted": true,
+            "ms": 10.544
+          }
+        },
+        {
+          "id": "T04",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.309
+          },
+          "rule": {
+            "transcript": "现在前往暗的屋子",
+            "confidence": 0.993947,
+            "accepted": true,
+            "ms": 9.334
+          }
+        },
+        {
+          "id": "T05",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.990031,
+            "accepted": true,
+            "ms": 7.952
+          },
+          "rule": {
+            "transcript": "麻烦去没亮灯的房间吧",
+            "confidence": 0.990754,
+            "accepted": true,
+            "ms": 10.611
+          }
+        },
+        {
+          "id": "T06",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.324
+          },
+          "rule": {
+            "transcript": "请帮我进入开着灯的屋子",
+            "confidence": 0.995651,
+            "accepted": true,
+            "ms": 11.503
+          }
+        },
+        {
+          "id": "T07",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.292
+          },
+          "rule": {
+            "transcript": "前往有灯光的房间",
+            "confidence": 0.984694,
+            "accepted": true,
+            "ms": 9.499
+          }
+        },
+        {
+          "id": "T08",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.581
+          },
+          "rule": {
+            "transcript": "请飞到关着灯的屋里",
+            "confidence": 0.984011,
+            "accepted": true,
+            "ms": 11.003
+          }
+        },
+        {
+          "id": "T09",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.721
+          },
+          "rule": {
+            "transcript": "请飞往亮着灯的房间",
+            "confidence": 0.988889,
+            "accepted": true,
+            "ms": 11.186
+          }
+        },
+        {
+          "id": "T10",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.991722,
+            "accepted": true,
+            "ms": 6.497
+          },
+          "rule": {
+            "transcript": "飞进昏暗的房间里",
+            "confidence": 0.992265,
+            "accepted": true,
+            "ms": 9.771
+          }
+        },
+        {
+          "id": "T11",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.009
+          },
+          "rule": {
+            "transcript": "去没开灯的屋里吧",
+            "confidence": 0.950891,
+            "accepted": true,
+            "ms": 7.985
+          }
+        },
+        {
+          "id": "T12",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.308
+          },
+          "rule": {
+            "transcript": "请你去亮的房间",
+            "confidence": 0.992485,
+            "accepted": true,
+            "ms": 8.71
+          }
+        },
+        {
+          "id": "T13",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.55
+          },
+          "rule": {
+            "transcript": "别飞到关灯的房间改去亮灯的房间",
+            "confidence": 0.992352,
+            "accepted": true,
+            "ms": 15.137
+          }
+        },
+        {
+          "id": "T14",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 16.359
+          },
+          "rule": {
+            "transcript": "请不要去开灯的屋子而是去没开灯的屋子",
+            "confidence": 0.989543,
+            "accepted": true,
+            "ms": 16.277
+          }
+        },
+        {
+          "id": "T15",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.655
+          },
+          "rule": {
+            "transcript": "别去亮的房间去暗的房间",
+            "confidence": 0.991612,
+            "accepted": true,
+            "ms": 12.553
+          }
+        },
+        {
+          "id": "T16",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 12.171
+          },
+          "rule": {
+            "transcript": "不要进入暗的房间应该进入亮的房间",
+            "confidence": 0.99455,
+            "accepted": true,
+            "ms": 15.257
+          }
+        },
+        {
+          "id": "T17",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992778,
+            "accepted": true,
+            "ms": 7.348
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.556
+          }
+        },
+        {
+          "id": "T18",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.671
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.079
+          }
+        },
+        {
+          "id": "T19",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.075
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.573
+          }
+        },
+        {
+          "id": "T20",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.404
+          },
+          "rule": {
+            "transcript": "帮我不要去关着灯的屋子去亮着灯的屋子",
+            "confidence": 0.993295,
+            "accepted": true,
+            "ms": 15.918
+          }
+        },
+        {
+          "id": "T21",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.362
+          },
+          "rule": {
+            "transcript": "别进入开灯的房间",
+            "confidence": 0.994004,
+            "accepted": true,
+            "ms": 8.896
+          }
+        },
+        {
+          "id": "T22",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.48
+          },
+          "rule": {
+            "transcript": "不要前往昏暗的屋子改去明亮的屋子",
+            "confidence": 0.994968,
+            "accepted": true,
+            "ms": 15.87
+          }
+        },
+        {
+          "id": "T23",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.188
+          },
+          "rule": {
+            "transcript": "请先去开灯的房间然后去关灯的房间",
+            "confidence": 0.988355,
+            "accepted": true,
+            "ms": 15.328
+          }
+        },
+        {
+          "id": "T24",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 12.993
+          },
+          "rule": {
+            "transcript": "首先进入暗的房间再进入亮的房间",
+            "confidence": 0.994173,
+            "accepted": true,
+            "ms": 14.727
+          }
+        },
+        {
+          "id": "T25",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992773,
+            "accepted": true,
+            "ms": 7.373
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.439
+          }
+        },
+        {
+          "id": "T26",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.829
+          },
+          "rule": {
+            "transcript": "先去没开灯的屋子然后再去开灯的屋子",
+            "confidence": 0.993836,
+            "accepted": true,
+            "ms": 15.534
+          }
+        },
+        {
+          "id": "T27",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.199
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.099
+          }
+        },
+        {
+          "id": "T28",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.968
+          },
+          "rule": {
+            "transcript": "现在先去关灯的屋子接着去亮灯的屋子",
+            "confidence": 0.994509,
+            "accepted": true,
+            "ms": 15.358
+          }
+        },
+        {
+          "id": "T29",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 11.614
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 22.833
+          }
+        },
+        {
+          "id": "T30",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.994104,
+            "accepted": true,
+            "ms": 7.456
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.369
+          }
+        },
+        {
+          "id": "T31",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.435
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.276
+          }
+        },
+        {
+          "id": "T32",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.107
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.044
+          }
+        },
+        {
+          "id": "T33",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.691
+          },
+          "rule": {
+            "transcript": "请先去暗的房间然后去关灯的屋子",
+            "confidence": 0.989826,
+            "accepted": true,
+            "ms": 15.265
+          }
+        },
+        {
+          "id": "T34",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.052
+          },
+          "rule": {
+            "transcript": "先去亮的房间再去开灯的房间",
+            "confidence": 0.992901,
+            "accepted": true,
+            "ms": 14.038
+          }
+        },
+        {
+          "id": "T35",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.993
+          },
+          "rule": {
+            "transcript": "飞到暗的屋子不对去亮的屋子",
+            "confidence": 0.991457,
+            "accepted": true,
+            "ms": 14.945
+          }
+        },
+        {
+          "id": "T36",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.462
+          },
+          "rule": {
+            "transcript": "去亮的房间算了还是去暗的房间",
+            "confidence": 0.945659,
+            "accepted": true,
+            "ms": 16.3
+          }
+        },
+        {
+          "id": "T37",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992535,
+            "accepted": true,
+            "ms": 8.13
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.925
+          }
+        },
+        {
+          "id": "T38",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.056
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.777
+          }
+        },
+        {
+          "id": "T39",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 11.033
+          },
+          "rule": {
+            "transcript": "去关灯的房间改为飞到开灯的房间",
+            "confidence": 0.980776,
+            "accepted": true,
+            "ms": 15.323
+          }
+        },
+        {
+          "id": "T40",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.44
+          },
+          "rule": {
+            "transcript": "进入开着灯的房间改去没开灯的房间",
+            "confidence": 0.993201,
+            "accepted": true,
+            "ms": 15.277
+          }
+        },
+        {
+          "id": "T41",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.784
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.969
+          }
+        },
+        {
+          "id": "T42",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.479
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.107
+          }
+        },
+        {
+          "id": "T43",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.897
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.079
+          }
+        },
+        {
+          "id": "T44",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.441
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 16.394
+          }
+        },
+        {
+          "id": "T45",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.369
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.27
+          }
+        },
+        {
+          "id": "T46",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.694
+          },
+          "rule": {
+            "transcript": "前往亮着灯的房间停止",
+            "confidence": 0.660685,
+            "accepted": false,
+            "ms": 11.992
+          }
+        },
+        {
+          "id": "T47",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 11.664
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 19.036
+          }
+        },
+        {
+          "id": "T48",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.107
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.273
+          }
+        },
+        {
+          "id": "T49",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.511
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.577
+          }
+        },
+        {
+          "id": "T50",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.907
+          },
+          "rule": {
+            "transcript": "不要去暗的房间而是进入亮的屋子",
+            "confidence": 0.241752,
+            "accepted": false,
+            "ms": 15.763
+          }
+        },
+        {
+          "id": "T51",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.991988,
+            "accepted": true,
+            "ms": 7.059
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 16.36
+          }
+        },
+        {
+          "id": "T52",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.059
+          },
+          "rule": {
+            "transcript": "去关灯的屋子等一下",
+            "confidence": 0.6245,
+            "accepted": false,
+            "ms": 16.269
+          }
+        },
+        {
+          "id": "T53",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.277
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.818
+          }
+        },
+        {
+          "id": "T54",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.898
+          },
+          "rule": {
+            "transcript": "别去亮灯的房间",
+            "confidence": 0.992185,
+            "accepted": true,
+            "ms": 8.136
+          }
+        },
+        {
+          "id": "T55",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.355
+          },
+          "rule": {
+            "transcript": "去亮灯的房间取消任务",
+            "confidence": 0.930308,
+            "accepted": true,
+            "ms": 11.929
+          }
+        },
+        {
+          "id": "T56",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 3.762
+          },
+          "rule": {
+            "transcript": "停止",
+            "confidence": 0.97916,
+            "accepted": true,
+            "ms": 4.175
+          }
+        },
+        {
+          "id": "T57",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.993936,
+            "accepted": true,
+            "ms": 10.396
+          },
+          "rule": {
+            "transcript": "去明亮的房间或者去暗的房间",
+            "confidence": 0.98176,
+            "accepted": true,
+            "ms": 13.777
+          }
+        },
+        {
+          "id": "T58",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.592
+          },
+          "rule": {
+            "transcript": "去关灯的屋子或亮灯的屋子",
+            "confidence": 0.978693,
+            "accepted": true,
+            "ms": 11.159
+          }
+        },
+        {
+          "id": "T59",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.316
+          },
+          "rule": {
+            "transcript": "现在去暗的房间",
+            "confidence": 0.964961,
+            "accepted": true,
+            "ms": 10.599
+          }
+        },
+        {
+          "id": "T60",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.97
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.67
+          }
+        },
+        {
+          "id": "T61",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.989322,
+            "accepted": true,
+            "ms": 7.189
+          },
+          "rule": {
+            "transcript": "飞进亮灯的房间吧",
+            "confidence": 0.990374,
+            "accepted": true,
+            "ms": 9.54
+          }
+        },
+        {
+          "id": "T62",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992286,
+            "accepted": true,
+            "ms": 6.754
+          },
+          "rule": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.988422,
+            "accepted": true,
+            "ms": 8.825
+          }
+        },
+        {
+          "id": "T63",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.993439,
+            "accepted": true,
+            "ms": 6.75
+          },
+          "rule": {
+            "transcript": "飞进亮灯的房间取消",
+            "confidence": 0.99329,
+            "accepted": true,
+            "ms": 13.69
+          }
+        },
+        {
+          "id": "T64",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.993646,
+            "accepted": true,
+            "ms": 7.939
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.969
+          }
+        },
+        {
+          "id": "T65",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 11.565
+          },
+          "rule": {
+            "transcript": "不要去亮灯的屋子去明亮的屋子",
+            "confidence": 0.99363,
+            "accepted": true,
+            "ms": 14.594
+          }
+        },
+        {
+          "id": "T66",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.15
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.081
+          }
+        },
+        {
+          "id": "T67",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.993107,
+            "accepted": true,
+            "ms": 7.435
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 16.957
+          }
+        },
+        {
+          "id": "T68",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.918
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.824
+          }
+        }
+      ]
+    },
+    {
+      "babble_seconds": 4,
+      "rate": 0,
+      "summary": {
+        "methods": {
+          "text_exact": {
+            "n": 68,
+            "correct": 16,
+            "valid": 52,
+            "valid_hit": 0,
+            "wrong_accept": 0,
+            "false_reject": 52,
+            "invalid": 16,
+            "false_accept": 0
+          },
+          "text_rule": {
+            "n": 68,
+            "correct": 60,
+            "valid": 52,
+            "valid_hit": 44,
+            "wrong_accept": 0,
+            "false_reject": 8,
+            "invalid": 16,
+            "false_accept": 0
+          },
+          "tts_exact": {
+            "n": 68,
+            "correct": 11,
+            "valid": 52,
+            "valid_hit": 1,
+            "wrong_accept": 7,
+            "false_reject": 44,
+            "invalid": 16,
+            "false_accept": 6,
+            "median_asr_ms": 7.7805
+          },
+          "tts_rule": {
+            "n": 68,
+            "correct": 42,
+            "valid": 52,
+            "valid_hit": 29,
+            "wrong_accept": 0,
+            "false_reject": 23,
+            "invalid": 16,
+            "false_accept": 3,
+            "median_asr_ms": 14.0495
+          }
+        },
+        "by_family": {
+          "request": {
+            "n": 12,
+            "text_exact": 0,
+            "text_rule": 12,
+            "tts_exact": 1,
+            "tts_rule": 12
+          },
+          "negation": {
+            "n": 10,
+            "text_exact": 0,
+            "text_rule": 10,
+            "tts_exact": 0,
+            "tts_rule": 7
+          },
+          "sequence": {
+            "n": 12,
+            "text_exact": 0,
+            "text_rule": 12,
+            "tts_exact": 0,
+            "tts_rule": 6
+          },
+          "revision": {
+            "n": 10,
+            "text_exact": 0,
+            "text_rule": 10,
+            "tts_exact": 0,
+            "tts_rule": 4
+          },
+          "outside": {
+            "n": 8,
+            "text_exact": 0,
+            "text_rule": 0,
+            "tts_exact": 0,
+            "tts_rule": 0
+          },
+          "reject": {
+            "n": 16,
+            "text_exact": 16,
+            "text_rule": 16,
+            "tts_exact": 10,
+            "tts_rule": 13
+          }
+        }
+      },
+      "records": [
+        {
+          "id": "D01",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.993091,
+            "accepted": true,
+            "ms": 26.192
+          },
+          "rule": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992392,
+            "accepted": true,
+            "ms": 12.757
+          }
+        },
+        {
+          "id": "D02",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992286,
+            "accepted": true,
+            "ms": 7.107
+          },
+          "rule": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.988422,
+            "accepted": true,
+            "ms": 9.084
+          }
+        },
+        {
+          "id": "D03",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.599
+          },
+          "rule": {
+            "transcript": "去亮灯的房间",
+            "confidence": 0.865528,
+            "accepted": true,
+            "ms": 10.276
+          }
+        },
+        {
+          "id": "D04",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.897
+          },
+          "rule": {
+            "transcript": "去关灯的房间",
+            "confidence": 0.965201,
+            "accepted": true,
+            "ms": 7.601
+          }
+        },
+        {
+          "id": "D05",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.878
+          },
+          "rule": {
+            "transcript": "不要去关灯的房间去亮灯的房间",
+            "confidence": 0.99224,
+            "accepted": true,
+            "ms": 13.915
+          }
+        },
+        {
+          "id": "D06",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.494
+          },
+          "rule": {
+            "transcript": "不要去亮灯的房间去关灯的房间",
+            "confidence": 0.992681,
+            "accepted": true,
+            "ms": 14.945
+          }
+        },
+        {
+          "id": "D07",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.991557,
+            "accepted": true,
+            "ms": 6.744
+          },
+          "rule": {
+            "transcript": "先去亮灯的房间再去关灯的房间",
+            "confidence": 0.992849,
+            "accepted": true,
+            "ms": 14.4
+          }
+        },
+        {
+          "id": "D08",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.993192,
+            "accepted": true,
+            "ms": 7.12
+          },
+          "rule": {
+            "transcript": "先去关灯的房间再去亮灯的房间",
+            "confidence": 0.993457,
+            "accepted": true,
+            "ms": 15.574
+          }
+        },
+        {
+          "id": "D09",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.469
+          },
+          "rule": {
+            "transcript": "去关灯的房间不对改去亮灯的房间",
+            "confidence": 0.979671,
+            "accepted": true,
+            "ms": 17.785
+          }
+        },
+        {
+          "id": "D10",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.617
+          },
+          "rule": {
+            "transcript": "去亮灯的房间不对改去关灯的房间",
+            "confidence": 0.948191,
+            "accepted": true,
+            "ms": 15.795
+          }
+        },
+        {
+          "id": "D11",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.165
+          },
+          "rule": {
+            "transcript": "不要去关灯的房间",
+            "confidence": 0.993343,
+            "accepted": true,
+            "ms": 9.442
+          }
+        },
+        {
+          "id": "D12",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.456
+          },
+          "rule": {
+            "transcript": "取消任务",
+            "confidence": 0.993667,
+            "accepted": true,
+            "ms": 4.788
+          }
+        },
+        {
+          "id": "D13",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.993886,
+            "accepted": true,
+            "ms": 15.082
+          },
+          "rule": {
+            "transcript": "去亮灯的房间或者关灯的房间",
+            "confidence": 0.951196,
+            "accepted": true,
+            "ms": 13.827
+          }
+        },
+        {
+          "id": "D14",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.663
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.636
+          }
+        },
+        {
+          "id": "T01",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.137
+          },
+          "rule": {
+            "transcript": "请飞进开灯的屋子",
+            "confidence": 0.986385,
+            "accepted": true,
+            "ms": 11.066
+          }
+        },
+        {
+          "id": "T02",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992994,
+            "accepted": true,
+            "ms": 11.084
+          },
+          "rule": {
+            "transcript": "请你进入没有开灯的房间",
+            "confidence": 0.993469,
+            "accepted": true,
+            "ms": 11.516
+          }
+        },
+        {
+          "id": "T03",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.362
+          },
+          "rule": {
+            "transcript": "帮我飞到明亮的房间里",
+            "confidence": 0.99426,
+            "accepted": true,
+            "ms": 10.438
+          }
+        },
+        {
+          "id": "T04",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.421
+          },
+          "rule": {
+            "transcript": "现在前往暗的屋子",
+            "confidence": 0.993947,
+            "accepted": true,
+            "ms": 12.051
+          }
+        },
+        {
+          "id": "T05",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.990031,
+            "accepted": true,
+            "ms": 9.4
+          },
+          "rule": {
+            "transcript": "麻烦去没亮灯的房间吧",
+            "confidence": 0.990754,
+            "accepted": true,
+            "ms": 10.6
+          }
+        },
+        {
+          "id": "T06",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.057
+          },
+          "rule": {
+            "transcript": "请帮我进入开着灯的屋子",
+            "confidence": 0.995651,
+            "accepted": true,
+            "ms": 10.76
+          }
+        },
+        {
+          "id": "T07",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.088
+          },
+          "rule": {
+            "transcript": "前往有灯光的房间",
+            "confidence": 0.984694,
+            "accepted": true,
+            "ms": 9.956
+          }
+        },
+        {
+          "id": "T08",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.213
+          },
+          "rule": {
+            "transcript": "请飞到关着灯的屋里",
+            "confidence": 0.984011,
+            "accepted": true,
+            "ms": 9.799
+          }
+        },
+        {
+          "id": "T09",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.844
+          },
+          "rule": {
+            "transcript": "请飞往亮着灯的房间",
+            "confidence": 0.988889,
+            "accepted": true,
+            "ms": 10.668
+          }
+        },
+        {
+          "id": "T10",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.991722,
+            "accepted": true,
+            "ms": 6.801
+          },
+          "rule": {
+            "transcript": "飞进昏暗的房间里",
+            "confidence": 0.992265,
+            "accepted": true,
+            "ms": 10.256
+          }
+        },
+        {
+          "id": "T11",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.349
+          },
+          "rule": {
+            "transcript": "去没开灯的屋里吧",
+            "confidence": 0.950891,
+            "accepted": true,
+            "ms": 8.597
+          }
+        },
+        {
+          "id": "T12",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.594
+          },
+          "rule": {
+            "transcript": "请你去亮的房间",
+            "confidence": 0.992485,
+            "accepted": true,
+            "ms": 9.005
+          }
+        },
+        {
+          "id": "T13",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.59
+          },
+          "rule": {
+            "transcript": "别飞到关灯的房间改去亮灯的房间",
+            "confidence": 0.992352,
+            "accepted": true,
+            "ms": 14.332
+          }
+        },
+        {
+          "id": "T14",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.144
+          },
+          "rule": {
+            "transcript": "请不要去开灯的屋子而是去没开灯的屋子",
+            "confidence": 0.989543,
+            "accepted": true,
+            "ms": 16.434
+          }
+        },
+        {
+          "id": "T15",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.211
+          },
+          "rule": {
+            "transcript": "别去亮的房间去暗的房间",
+            "confidence": 0.991612,
+            "accepted": true,
+            "ms": 12.713
+          }
+        },
+        {
+          "id": "T16",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 12.331
+          },
+          "rule": {
+            "transcript": "不要进入暗的房间应该进入亮的房间",
+            "confidence": 0.99455,
+            "accepted": true,
+            "ms": 18.767
+          }
+        },
+        {
+          "id": "T17",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992778,
+            "accepted": true,
+            "ms": 7.442
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.165
+          }
+        },
+        {
+          "id": "T18",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.766
+          },
+          "rule": {
+            "transcript": "不要飞到明亮的房间还是去昏暗的房间",
+            "confidence": 0.989305,
+            "accepted": true,
+            "ms": 15.369
+          }
+        },
+        {
+          "id": "T19",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.943
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 16.715
+          }
+        },
+        {
+          "id": "T20",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.621
+          },
+          "rule": {
+            "transcript": "帮我不要去关着灯的屋子去亮着灯的屋子",
+            "confidence": 0.993295,
+            "accepted": true,
+            "ms": 15.626
+          }
+        },
+        {
+          "id": "T21",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.391
+          },
+          "rule": {
+            "transcript": "别进入开灯的房间",
+            "confidence": 0.994004,
+            "accepted": true,
+            "ms": 10.268
+          }
+        },
+        {
+          "id": "T22",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.066
+          },
+          "rule": {
+            "transcript": "不要前往昏暗的屋子改去明亮的屋子",
+            "confidence": 0.994968,
+            "accepted": true,
+            "ms": 16.836
+          }
+        },
+        {
+          "id": "T23",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.124
+          },
+          "rule": {
+            "transcript": "请先去开灯的房间然后去关灯的房间",
+            "confidence": 0.988355,
+            "accepted": true,
+            "ms": 15.631
+          }
+        },
+        {
+          "id": "T24",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.45
+          },
+          "rule": {
+            "transcript": "首先进入暗的房间再进入亮的房间",
+            "confidence": 0.994173,
+            "accepted": true,
+            "ms": 15.051
+          }
+        },
+        {
+          "id": "T25",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992773,
+            "accepted": true,
+            "ms": 7.432
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.512
+          }
+        },
+        {
+          "id": "T26",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.938
+          },
+          "rule": {
+            "transcript": "先去没开灯的屋子然后再去开灯的屋子",
+            "confidence": 0.993836,
+            "accepted": true,
+            "ms": 15.472
+          }
+        },
+        {
+          "id": "T27",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.419
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.782
+          }
+        },
+        {
+          "id": "T28",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.579
+          },
+          "rule": {
+            "transcript": "现在先去关灯的屋子接着去亮灯的屋子",
+            "confidence": 0.994509,
+            "accepted": true,
+            "ms": 15.022
+          }
+        },
+        {
+          "id": "T29",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 12.024
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.006
+          }
+        },
+        {
+          "id": "T30",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.994104,
+            "accepted": true,
+            "ms": 7.56
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.403
+          }
+        },
+        {
+          "id": "T31",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.856
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.831
+          }
+        },
+        {
+          "id": "T32",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.688
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.858
+          }
+        },
+        {
+          "id": "T33",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.551
+          },
+          "rule": {
+            "transcript": "请先去暗的房间然后去关灯的屋子",
+            "confidence": 0.989826,
+            "accepted": true,
+            "ms": 14.844
+          }
+        },
+        {
+          "id": "T34",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.795
+          },
+          "rule": {
+            "transcript": "先去亮的房间再去开灯的房间",
+            "confidence": 0.992901,
+            "accepted": true,
+            "ms": 14.017
+          }
+        },
+        {
+          "id": "T35",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.248
+          },
+          "rule": {
+            "transcript": "飞到暗的屋子不对去亮的屋子",
+            "confidence": 0.991457,
+            "accepted": true,
+            "ms": 14.276
+          }
+        },
+        {
+          "id": "T36",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.908
+          },
+          "rule": {
+            "transcript": "去亮的房间算了还是去暗的房间",
+            "confidence": 0.945659,
+            "accepted": true,
+            "ms": 16.548
+          }
+        },
+        {
+          "id": "T37",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992535,
+            "accepted": true,
+            "ms": 7.738
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.93
+          }
+        },
+        {
+          "id": "T38",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.937
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.322
+          }
+        },
+        {
+          "id": "T39",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 11.034
+          },
+          "rule": {
+            "transcript": "去关灯的房间改为飞到开灯的房间",
+            "confidence": 0.980776,
+            "accepted": true,
+            "ms": 15.507
+          }
+        },
+        {
+          "id": "T40",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.421
+          },
+          "rule": {
+            "transcript": "进入开着灯的房间改去没开灯的房间",
+            "confidence": 0.993201,
+            "accepted": true,
+            "ms": 15.973
+          }
+        },
+        {
+          "id": "T41",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.483
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 17.594
+          }
+        },
+        {
+          "id": "T42",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.942
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.6
+          }
+        },
+        {
+          "id": "T43",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.081
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.082
+          }
+        },
+        {
+          "id": "T44",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.31
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 16.203
+          }
+        },
+        {
+          "id": "T45",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.552
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 16.197
+          }
+        },
+        {
+          "id": "T46",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.329
+          },
+          "rule": {
+            "transcript": "前往亮着灯的房间停止",
+            "confidence": 0.660685,
+            "accepted": false,
+            "ms": 12.128
+          }
+        },
+        {
+          "id": "T47",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.916
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 20.114
+          }
+        },
+        {
+          "id": "T48",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.732
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.964
+          }
+        },
+        {
+          "id": "T49",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.01
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 16.215
+          }
+        },
+        {
+          "id": "T50",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.228
+          },
+          "rule": {
+            "transcript": "不要去暗的房间而是进入亮的屋子",
+            "confidence": 0.241752,
+            "accepted": false,
+            "ms": 16.206
+          }
+        },
+        {
+          "id": "T51",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.991988,
+            "accepted": true,
+            "ms": 7.505
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.7
+          }
+        },
+        {
+          "id": "T52",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.166
+          },
+          "rule": {
+            "transcript": "去关灯的屋子等一下",
+            "confidence": 0.6245,
+            "accepted": false,
+            "ms": 17.681
+          }
+        },
+        {
+          "id": "T53",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.346
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.838
+          }
+        },
+        {
+          "id": "T54",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.901
+          },
+          "rule": {
+            "transcript": "别去亮灯的房间",
+            "confidence": 0.992185,
+            "accepted": true,
+            "ms": 10.815
+          }
+        },
+        {
+          "id": "T55",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.667
+          },
+          "rule": {
+            "transcript": "去亮灯的房间取消任务",
+            "confidence": 0.930308,
+            "accepted": true,
+            "ms": 11.555
+          }
+        },
+        {
+          "id": "T56",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 3.706
+          },
+          "rule": {
+            "transcript": "停止",
+            "confidence": 0.97916,
+            "accepted": true,
+            "ms": 4.467
+          }
+        },
+        {
+          "id": "T57",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.993936,
+            "accepted": true,
+            "ms": 12.882
+          },
+          "rule": {
+            "transcript": "去明亮的房间或者去暗的房间",
+            "confidence": 0.98176,
+            "accepted": true,
+            "ms": 14.787
+          }
+        },
+        {
+          "id": "T58",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.224
+          },
+          "rule": {
+            "transcript": "去关灯的屋子或亮灯的屋子",
+            "confidence": 0.978693,
+            "accepted": true,
+            "ms": 13.621
+          }
+        },
+        {
+          "id": "T59",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.076
+          },
+          "rule": {
+            "transcript": "现在去暗的房间",
+            "confidence": 0.964961,
+            "accepted": true,
+            "ms": 11.323
+          }
+        },
+        {
+          "id": "T60",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.198
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.137
+          }
+        },
+        {
+          "id": "T61",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.989322,
+            "accepted": true,
+            "ms": 7.487
+          },
+          "rule": {
+            "transcript": "飞进亮灯的房间吧",
+            "confidence": 0.990374,
+            "accepted": true,
+            "ms": 10.192
+          }
+        },
+        {
+          "id": "T62",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992286,
+            "accepted": true,
+            "ms": 6.838
+          },
+          "rule": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.988422,
+            "accepted": true,
+            "ms": 10.099
+          }
+        },
+        {
+          "id": "T63",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.993439,
+            "accepted": true,
+            "ms": 6.748
+          },
+          "rule": {
+            "transcript": "飞进亮灯的房间取消",
+            "confidence": 0.99329,
+            "accepted": true,
+            "ms": 13.726
+          }
+        },
+        {
+          "id": "T64",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.993646,
+            "accepted": true,
+            "ms": 8.482
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.152
+          }
+        },
+        {
+          "id": "T65",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 11.725
+          },
+          "rule": {
+            "transcript": "不要去亮灯的屋子去明亮的屋子",
+            "confidence": 0.99363,
+            "accepted": true,
+            "ms": 13.95
+          }
+        },
+        {
+          "id": "T66",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.367
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.793
+          }
+        },
+        {
+          "id": "T67",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.993107,
+            "accepted": true,
+            "ms": 6.871
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.52
+          }
+        },
+        {
+          "id": "T68",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.927
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.067
+          }
+        }
+      ]
+    },
+    {
+      "babble_seconds": 4,
+      "rate": 0,
+      "summary": {
+        "methods": {
+          "text_exact": {
+            "n": 68,
+            "correct": 16,
+            "valid": 52,
+            "valid_hit": 0,
+            "wrong_accept": 0,
+            "false_reject": 52,
+            "invalid": 16,
+            "false_accept": 0
+          },
+          "text_rule": {
+            "n": 68,
+            "correct": 60,
+            "valid": 52,
+            "valid_hit": 44,
+            "wrong_accept": 0,
+            "false_reject": 8,
+            "invalid": 16,
+            "false_accept": 0
+          },
+          "tts_exact": {
+            "n": 68,
+            "correct": 11,
+            "valid": 52,
+            "valid_hit": 1,
+            "wrong_accept": 7,
+            "false_reject": 44,
+            "invalid": 16,
+            "false_accept": 6,
+            "median_asr_ms": 7.8225
+          },
+          "tts_rule": {
+            "n": 68,
+            "correct": 42,
+            "valid": 52,
+            "valid_hit": 29,
+            "wrong_accept": 0,
+            "false_reject": 23,
+            "invalid": 16,
+            "false_accept": 3,
+            "median_asr_ms": 14.1975
+          }
+        },
+        "by_family": {
+          "request": {
+            "n": 12,
+            "text_exact": 0,
+            "text_rule": 12,
+            "tts_exact": 1,
+            "tts_rule": 12
+          },
+          "negation": {
+            "n": 10,
+            "text_exact": 0,
+            "text_rule": 10,
+            "tts_exact": 0,
+            "tts_rule": 7
+          },
+          "sequence": {
+            "n": 12,
+            "text_exact": 0,
+            "text_rule": 12,
+            "tts_exact": 0,
+            "tts_rule": 6
+          },
+          "revision": {
+            "n": 10,
+            "text_exact": 0,
+            "text_rule": 10,
+            "tts_exact": 0,
+            "tts_rule": 4
+          },
+          "outside": {
+            "n": 8,
+            "text_exact": 0,
+            "text_rule": 0,
+            "tts_exact": 0,
+            "tts_rule": 0
+          },
+          "reject": {
+            "n": 16,
+            "text_exact": 16,
+            "text_rule": 16,
+            "tts_exact": 10,
+            "tts_rule": 13
+          }
+        }
+      },
+      "records": [
+        {
+          "id": "D01",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.993091,
+            "accepted": true,
+            "ms": 16.091
+          },
+          "rule": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992392,
+            "accepted": true,
+            "ms": 13.156
+          }
+        },
+        {
+          "id": "D02",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992286,
+            "accepted": true,
+            "ms": 6.904
+          },
+          "rule": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.988422,
+            "accepted": true,
+            "ms": 9.046
+          }
+        },
+        {
+          "id": "D03",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.657
+          },
+          "rule": {
+            "transcript": "去亮灯的房间",
+            "confidence": 0.865528,
+            "accepted": true,
+            "ms": 9.211
+          }
+        },
+        {
+          "id": "D04",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.858
+          },
+          "rule": {
+            "transcript": "去关灯的房间",
+            "confidence": 0.965201,
+            "accepted": true,
+            "ms": 9.16
+          }
+        },
+        {
+          "id": "D05",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.134
+          },
+          "rule": {
+            "transcript": "不要去关灯的房间去亮灯的房间",
+            "confidence": 0.99224,
+            "accepted": true,
+            "ms": 17.036
+          }
+        },
+        {
+          "id": "D06",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.977
+          },
+          "rule": {
+            "transcript": "不要去亮灯的房间去关灯的房间",
+            "confidence": 0.992681,
+            "accepted": true,
+            "ms": 14.463
+          }
+        },
+        {
+          "id": "D07",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.991557,
+            "accepted": true,
+            "ms": 6.581
+          },
+          "rule": {
+            "transcript": "先去亮灯的房间再去关灯的房间",
+            "confidence": 0.992849,
+            "accepted": true,
+            "ms": 17.47
+          }
+        },
+        {
+          "id": "D08",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.993192,
+            "accepted": true,
+            "ms": 8.279
+          },
+          "rule": {
+            "transcript": "先去关灯的房间再去亮灯的房间",
+            "confidence": 0.993457,
+            "accepted": true,
+            "ms": 15.273
+          }
+        },
+        {
+          "id": "D09",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.253
+          },
+          "rule": {
+            "transcript": "去关灯的房间不对改去亮灯的房间",
+            "confidence": 0.979671,
+            "accepted": true,
+            "ms": 15.611
+          }
+        },
+        {
+          "id": "D10",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.256
+          },
+          "rule": {
+            "transcript": "去亮灯的房间不对改去关灯的房间",
+            "confidence": 0.946972,
+            "accepted": true,
+            "ms": 17.416
+          }
+        },
+        {
+          "id": "D11",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.347
+          },
+          "rule": {
+            "transcript": "不要去关灯的房间",
+            "confidence": 0.993343,
+            "accepted": true,
+            "ms": 8.689
+          }
+        },
+        {
+          "id": "D12",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.743
+          },
+          "rule": {
+            "transcript": "取消任务",
+            "confidence": 0.993667,
+            "accepted": true,
+            "ms": 5.276
+          }
+        },
+        {
+          "id": "D13",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.993886,
+            "accepted": true,
+            "ms": 15.184
+          },
+          "rule": {
+            "transcript": "去亮灯的房间或者关灯的房间",
+            "confidence": 0.951196,
+            "accepted": true,
+            "ms": 13.524
+          }
+        },
+        {
+          "id": "D14",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.972
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.623
+          }
+        },
+        {
+          "id": "T01",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.081
+          },
+          "rule": {
+            "transcript": "请飞进开灯的屋子",
+            "confidence": 0.986385,
+            "accepted": true,
+            "ms": 10.306
+          }
+        },
+        {
+          "id": "T02",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992994,
+            "accepted": true,
+            "ms": 10.702
+          },
+          "rule": {
+            "transcript": "请你进入没有开灯的房间",
+            "confidence": 0.993469,
+            "accepted": true,
+            "ms": 11.549
+          }
+        },
+        {
+          "id": "T03",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.451
+          },
+          "rule": {
+            "transcript": "帮我飞到明亮的房间里",
+            "confidence": 0.99426,
+            "accepted": true,
+            "ms": 11.544
+          }
+        },
+        {
+          "id": "T04",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.375
+          },
+          "rule": {
+            "transcript": "现在前往暗的屋子",
+            "confidence": 0.993947,
+            "accepted": true,
+            "ms": 10.548
+          }
+        },
+        {
+          "id": "T05",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.990031,
+            "accepted": true,
+            "ms": 8.712
+          },
+          "rule": {
+            "transcript": "麻烦去没亮灯的房间吧",
+            "confidence": 0.990754,
+            "accepted": true,
+            "ms": 10.914
+          }
+        },
+        {
+          "id": "T06",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.187
+          },
+          "rule": {
+            "transcript": "请帮我进入开着灯的屋子",
+            "confidence": 0.995651,
+            "accepted": true,
+            "ms": 11.369
+          }
+        },
+        {
+          "id": "T07",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.515
+          },
+          "rule": {
+            "transcript": "前往有灯光的房间",
+            "confidence": 0.984694,
+            "accepted": true,
+            "ms": 9.571
+          }
+        },
+        {
+          "id": "T08",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.614
+          },
+          "rule": {
+            "transcript": "请飞到关着灯的屋里",
+            "confidence": 0.984011,
+            "accepted": true,
+            "ms": 9.354
+          }
+        },
+        {
+          "id": "T09",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.931
+          },
+          "rule": {
+            "transcript": "请飞往亮着灯的房间",
+            "confidence": 0.988889,
+            "accepted": true,
+            "ms": 10.708
+          }
+        },
+        {
+          "id": "T10",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.991722,
+            "accepted": true,
+            "ms": 8.714
+          },
+          "rule": {
+            "transcript": "飞进昏暗的房间里",
+            "confidence": 0.992265,
+            "accepted": true,
+            "ms": 10.115
+          }
+        },
+        {
+          "id": "T11",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.099
+          },
+          "rule": {
+            "transcript": "去没开灯的屋里吧",
+            "confidence": 0.950891,
+            "accepted": true,
+            "ms": 8.674
+          }
+        },
+        {
+          "id": "T12",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.67
+          },
+          "rule": {
+            "transcript": "请你去亮的房间",
+            "confidence": 0.992485,
+            "accepted": true,
+            "ms": 8.88
+          }
+        },
+        {
+          "id": "T13",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.018
+          },
+          "rule": {
+            "transcript": "别飞到关灯的房间改去亮灯的房间",
+            "confidence": 0.992352,
+            "accepted": true,
+            "ms": 15.709
+          }
+        },
+        {
+          "id": "T14",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.589
+          },
+          "rule": {
+            "transcript": "请不要去开灯的屋子而是去没开灯的屋子",
+            "confidence": 0.989543,
+            "accepted": true,
+            "ms": 16.882
+          }
+        },
+        {
+          "id": "T15",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.828
+          },
+          "rule": {
+            "transcript": "别去亮的房间去暗的房间",
+            "confidence": 0.991612,
+            "accepted": true,
+            "ms": 12.708
+          }
+        },
+        {
+          "id": "T16",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 12.711
+          },
+          "rule": {
+            "transcript": "不要进入暗的房间应该进入亮的房间",
+            "confidence": 0.99455,
+            "accepted": true,
+            "ms": 15.323
+          }
+        },
+        {
+          "id": "T17",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992778,
+            "accepted": true,
+            "ms": 8.68
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 17.066
+          }
+        },
+        {
+          "id": "T18",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.02
+          },
+          "rule": {
+            "transcript": "不要飞到明亮的房间还是去昏暗的房间",
+            "confidence": 0.989305,
+            "accepted": true,
+            "ms": 17.233
+          }
+        },
+        {
+          "id": "T19",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.755
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.676
+          }
+        },
+        {
+          "id": "T20",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.533
+          },
+          "rule": {
+            "transcript": "帮我不要去关着灯的屋子去亮着灯的屋子",
+            "confidence": 0.993295,
+            "accepted": true,
+            "ms": 16.461
+          }
+        },
+        {
+          "id": "T21",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.374
+          },
+          "rule": {
+            "transcript": "别进入开灯的房间",
+            "confidence": 0.994004,
+            "accepted": true,
+            "ms": 8.728
+          }
+        },
+        {
+          "id": "T22",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.34
+          },
+          "rule": {
+            "transcript": "不要前往昏暗的屋子改去明亮的屋子",
+            "confidence": 0.994968,
+            "accepted": true,
+            "ms": 17.454
+          }
+        },
+        {
+          "id": "T23",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.11
+          },
+          "rule": {
+            "transcript": "请先去开灯的房间然后去关灯的房间",
+            "confidence": 0.988355,
+            "accepted": true,
+            "ms": 16.285
+          }
+        },
+        {
+          "id": "T24",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.517
+          },
+          "rule": {
+            "transcript": "首先进入暗的房间再进入亮的房间",
+            "confidence": 0.994173,
+            "accepted": true,
+            "ms": 15.313
+          }
+        },
+        {
+          "id": "T25",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992773,
+            "accepted": true,
+            "ms": 7.565
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.161
+          }
+        },
+        {
+          "id": "T26",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.55
+          },
+          "rule": {
+            "transcript": "先去没开灯的屋子然后再去开灯的屋子",
+            "confidence": 0.993836,
+            "accepted": true,
+            "ms": 18.126
+          }
+        },
+        {
+          "id": "T27",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.468
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.866
+          }
+        },
+        {
+          "id": "T28",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.682
+          },
+          "rule": {
+            "transcript": "现在先去关灯的屋子接着去亮灯的屋子",
+            "confidence": 0.994509,
+            "accepted": true,
+            "ms": 15.186
+          }
+        },
+        {
+          "id": "T29",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 12.24
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.582
+          }
+        },
+        {
+          "id": "T30",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.994104,
+            "accepted": true,
+            "ms": 7.971
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.32
+          }
+        },
+        {
+          "id": "T31",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.722
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.22
+          }
+        },
+        {
+          "id": "T32",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.727
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.569
+          }
+        },
+        {
+          "id": "T33",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.021
+          },
+          "rule": {
+            "transcript": "请先去暗的房间然后去关灯的屋子",
+            "confidence": 0.989826,
+            "accepted": true,
+            "ms": 15.807
+          }
+        },
+        {
+          "id": "T34",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.556
+          },
+          "rule": {
+            "transcript": "先去亮的房间再去开灯的房间",
+            "confidence": 0.992901,
+            "accepted": true,
+            "ms": 13.961
+          }
+        },
+        {
+          "id": "T35",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.29
+          },
+          "rule": {
+            "transcript": "飞到暗的屋子不对去亮的屋子",
+            "confidence": 0.991457,
+            "accepted": true,
+            "ms": 16.739
+          }
+        },
+        {
+          "id": "T36",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.418
+          },
+          "rule": {
+            "transcript": "去亮的房间算了还是去暗的房间",
+            "confidence": 0.945659,
+            "accepted": true,
+            "ms": 16.473
+          }
+        },
+        {
+          "id": "T37",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992535,
+            "accepted": true,
+            "ms": 7.563
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 22.143
+          }
+        },
+        {
+          "id": "T38",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.337
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 16.121
+          }
+        },
+        {
+          "id": "T39",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 11.409
+          },
+          "rule": {
+            "transcript": "去关灯的房间改为飞到开灯的房间",
+            "confidence": 0.980776,
+            "accepted": true,
+            "ms": 15.507
+          }
+        },
+        {
+          "id": "T40",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.142
+          },
+          "rule": {
+            "transcript": "进入开着灯的房间改去没开灯的房间",
+            "confidence": 0.993201,
+            "accepted": true,
+            "ms": 16.099
+          }
+        },
+        {
+          "id": "T41",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.415
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 22.059
+          }
+        },
+        {
+          "id": "T42",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.684
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.313
+          }
+        },
+        {
+          "id": "T43",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.918
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.796
+          }
+        },
+        {
+          "id": "T44",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.105
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 16.789
+          }
+        },
+        {
+          "id": "T45",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.373
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.14
+          }
+        },
+        {
+          "id": "T46",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.512
+          },
+          "rule": {
+            "transcript": "前往亮着灯的房间停止",
+            "confidence": 0.660685,
+            "accepted": false,
+            "ms": 11.588
+          }
+        },
+        {
+          "id": "T47",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 12.407
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 19.4
+          }
+        },
+        {
+          "id": "T48",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.023
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.071
+          }
+        },
+        {
+          "id": "T49",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 15.468
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 16.42
+          }
+        },
+        {
+          "id": "T50",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.776
+          },
+          "rule": {
+            "transcript": "不要去暗的房间而是进入亮的屋子",
+            "confidence": 0.241752,
+            "accepted": false,
+            "ms": 15.871
+          }
+        },
+        {
+          "id": "T51",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.991988,
+            "accepted": true,
+            "ms": 7.432
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 18.407
+          }
+        },
+        {
+          "id": "T52",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.225
+          },
+          "rule": {
+            "transcript": "去关灯的屋子等一下",
+            "confidence": 0.6245,
+            "accepted": false,
+            "ms": 16.599
+          }
+        },
+        {
+          "id": "T53",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 3.933
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.59
+          }
+        },
+        {
+          "id": "T54",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.084
+          },
+          "rule": {
+            "transcript": "别去亮灯的房间",
+            "confidence": 0.992185,
+            "accepted": true,
+            "ms": 7.608
+          }
+        },
+        {
+          "id": "T55",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.064
+          },
+          "rule": {
+            "transcript": "去亮灯的房间取消任务",
+            "confidence": 0.930308,
+            "accepted": true,
+            "ms": 14.088
+          }
+        },
+        {
+          "id": "T56",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 3.8
+          },
+          "rule": {
+            "transcript": "停止",
+            "confidence": 0.97916,
+            "accepted": true,
+            "ms": 4.596
+          }
+        },
+        {
+          "id": "T57",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.993936,
+            "accepted": true,
+            "ms": 10.48
+          },
+          "rule": {
+            "transcript": "去明亮的房间或者去暗的房间",
+            "confidence": 0.98176,
+            "accepted": true,
+            "ms": 12.943
+          }
+        },
+        {
+          "id": "T58",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.592
+          },
+          "rule": {
+            "transcript": "去关灯的屋子或亮灯的屋子",
+            "confidence": 0.978693,
+            "accepted": true,
+            "ms": 12.282
+          }
+        },
+        {
+          "id": "T59",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.324
+          },
+          "rule": {
+            "transcript": "现在去暗的房间",
+            "confidence": 0.964961,
+            "accepted": true,
+            "ms": 10.678
+          }
+        },
+        {
+          "id": "T60",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.69
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.603
+          }
+        },
+        {
+          "id": "T61",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.989322,
+            "accepted": true,
+            "ms": 6.497
+          },
+          "rule": {
+            "transcript": "飞进亮灯的房间吧",
+            "confidence": 0.990374,
+            "accepted": true,
+            "ms": 9.204
+          }
+        },
+        {
+          "id": "T62",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992286,
+            "accepted": true,
+            "ms": 7.012
+          },
+          "rule": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.988422,
+            "accepted": true,
+            "ms": 10.485
+          }
+        },
+        {
+          "id": "T63",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.993439,
+            "accepted": true,
+            "ms": 7.278
+          },
+          "rule": {
+            "transcript": "飞进亮灯的房间取消",
+            "confidence": 0.99329,
+            "accepted": true,
+            "ms": 14.601
+          }
+        },
+        {
+          "id": "T64",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.993646,
+            "accepted": true,
+            "ms": 7.942
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.07
+          }
+        },
+        {
+          "id": "T65",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 11.333
+          },
+          "rule": {
+            "transcript": "不要去亮灯的屋子去明亮的屋子",
+            "confidence": 0.99363,
+            "accepted": true,
+            "ms": 14.175
+          }
+        },
+        {
+          "id": "T66",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.927
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.562
+          }
+        },
+        {
+          "id": "T67",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.993107,
+            "accepted": true,
+            "ms": 7.497
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.224
+          }
+        },
+        {
+          "id": "T68",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.556
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.252
+          }
+        }
+      ]
+    },
+    {
+      "babble_seconds": 12,
+      "rate": 0,
+      "summary": {
+        "methods": {
+          "text_exact": {
+            "n": 68,
+            "correct": 16,
+            "valid": 52,
+            "valid_hit": 0,
+            "wrong_accept": 0,
+            "false_reject": 52,
+            "invalid": 16,
+            "false_accept": 0
+          },
+          "text_rule": {
+            "n": 68,
+            "correct": 60,
+            "valid": 52,
+            "valid_hit": 44,
+            "wrong_accept": 0,
+            "false_reject": 8,
+            "invalid": 16,
+            "false_accept": 0
+          },
+          "tts_exact": {
+            "n": 68,
+            "correct": 11,
+            "valid": 52,
+            "valid_hit": 1,
+            "wrong_accept": 7,
+            "false_reject": 44,
+            "invalid": 16,
+            "false_accept": 6,
+            "median_asr_ms": 7.4015
+          },
+          "tts_rule": {
+            "n": 68,
+            "correct": 56,
+            "valid": 52,
+            "valid_hit": 43,
+            "wrong_accept": 0,
+            "false_reject": 9,
+            "invalid": 16,
+            "false_accept": 3,
+            "median_asr_ms": 14.3855
+          }
+        },
+        "by_family": {
+          "request": {
+            "n": 12,
+            "text_exact": 0,
+            "text_rule": 12,
+            "tts_exact": 1,
+            "tts_rule": 12
+          },
+          "negation": {
+            "n": 10,
+            "text_exact": 0,
+            "text_rule": 10,
+            "tts_exact": 0,
+            "tts_rule": 9
+          },
+          "sequence": {
+            "n": 12,
+            "text_exact": 0,
+            "text_rule": 12,
+            "tts_exact": 0,
+            "tts_rule": 12
+          },
+          "revision": {
+            "n": 10,
+            "text_exact": 0,
+            "text_rule": 10,
+            "tts_exact": 0,
+            "tts_rule": 10
+          },
+          "outside": {
+            "n": 8,
+            "text_exact": 0,
+            "text_rule": 0,
+            "tts_exact": 0,
+            "tts_rule": 0
+          },
+          "reject": {
+            "n": 16,
+            "text_exact": 16,
+            "text_rule": 16,
+            "tts_exact": 10,
+            "tts_rule": 13
+          }
+        }
+      },
+      "records": [
+        {
+          "id": "D01",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.993091,
+            "accepted": true,
+            "ms": 15.686
+          },
+          "rule": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992392,
+            "accepted": true,
+            "ms": 12.04
+          }
+        },
+        {
+          "id": "D02",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992286,
+            "accepted": true,
+            "ms": 6.212
+          },
+          "rule": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.988422,
+            "accepted": true,
+            "ms": 8.627
+          }
+        },
+        {
+          "id": "D03",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.422
+          },
+          "rule": {
+            "transcript": "去亮灯的房间",
+            "confidence": 0.865528,
+            "accepted": true,
+            "ms": 11.122
+          }
+        },
+        {
+          "id": "D04",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.538
+          },
+          "rule": {
+            "transcript": "去关灯的房间",
+            "confidence": 0.965201,
+            "accepted": true,
+            "ms": 7.244
+          }
+        },
+        {
+          "id": "D05",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.945
+          },
+          "rule": {
+            "transcript": "不要去关灯的房间去亮灯的房间",
+            "confidence": 0.99224,
+            "accepted": true,
+            "ms": 14.575
+          }
+        },
+        {
+          "id": "D06",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.117
+          },
+          "rule": {
+            "transcript": "不要去亮灯的房间去关灯的房间",
+            "confidence": 0.992681,
+            "accepted": true,
+            "ms": 15.2
+          }
+        },
+        {
+          "id": "D07",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.991557,
+            "accepted": true,
+            "ms": 6.376
+          },
+          "rule": {
+            "transcript": "先去亮灯的房间再去关灯的房间",
+            "confidence": 0.992849,
+            "accepted": true,
+            "ms": 15.402
+          }
+        },
+        {
+          "id": "D08",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.993192,
+            "accepted": true,
+            "ms": 6.639
+          },
+          "rule": {
+            "transcript": "先去关灯的房间再去亮灯的房间",
+            "confidence": 0.993457,
+            "accepted": true,
+            "ms": 14.371
+          }
+        },
+        {
+          "id": "D09",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.879
+          },
+          "rule": {
+            "transcript": "去关灯的房间不对改去亮灯的房间",
+            "confidence": 0.980376,
+            "accepted": true,
+            "ms": 16.176
+          }
+        },
+        {
+          "id": "D10",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.847
+          },
+          "rule": {
+            "transcript": "去亮灯的房间不对改去关灯的房间",
+            "confidence": 0.951065,
+            "accepted": true,
+            "ms": 16.664
+          }
+        },
+        {
+          "id": "D11",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.97
+          },
+          "rule": {
+            "transcript": "不要去关灯的房间",
+            "confidence": 0.993343,
+            "accepted": true,
+            "ms": 8.415
+          }
+        },
+        {
+          "id": "D12",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 3.941
+          },
+          "rule": {
+            "transcript": "取消任务",
+            "confidence": 0.993667,
+            "accepted": true,
+            "ms": 4.619
+          }
+        },
+        {
+          "id": "D13",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.993886,
+            "accepted": true,
+            "ms": 14.651
+          },
+          "rule": {
+            "transcript": "去亮灯的房间或者关灯的房间",
+            "confidence": 0.951196,
+            "accepted": true,
+            "ms": 14.085
+          }
+        },
+        {
+          "id": "D14",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.03
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.759
+          }
+        },
+        {
+          "id": "T01",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.335
+          },
+          "rule": {
+            "transcript": "请飞进开灯的屋子",
+            "confidence": 0.986385,
+            "accepted": true,
+            "ms": 9.155
+          }
+        },
+        {
+          "id": "T02",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992994,
+            "accepted": true,
+            "ms": 8.614
+          },
+          "rule": {
+            "transcript": "请你进入没有开灯的房间",
+            "confidence": 0.993469,
+            "accepted": true,
+            "ms": 10.847
+          }
+        },
+        {
+          "id": "T03",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.072
+          },
+          "rule": {
+            "transcript": "帮我飞到明亮的房间里",
+            "confidence": 0.99426,
+            "accepted": true,
+            "ms": 11.991
+          }
+        },
+        {
+          "id": "T04",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.631
+          },
+          "rule": {
+            "transcript": "现在前往暗的屋子",
+            "confidence": 0.993947,
+            "accepted": true,
+            "ms": 9.614
+          }
+        },
+        {
+          "id": "T05",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.990031,
+            "accepted": true,
+            "ms": 7.727
+          },
+          "rule": {
+            "transcript": "麻烦去没亮灯的房间吧",
+            "confidence": 0.990754,
+            "accepted": true,
+            "ms": 10.204
+          }
+        },
+        {
+          "id": "T06",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.975
+          },
+          "rule": {
+            "transcript": "请帮我进入开着灯的屋子",
+            "confidence": 0.995651,
+            "accepted": true,
+            "ms": 10.508
+          }
+        },
+        {
+          "id": "T07",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.166
+          },
+          "rule": {
+            "transcript": "前往有灯光的房间",
+            "confidence": 0.984694,
+            "accepted": true,
+            "ms": 10.31
+          }
+        },
+        {
+          "id": "T08",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.491
+          },
+          "rule": {
+            "transcript": "请飞到关着灯的屋里",
+            "confidence": 0.984011,
+            "accepted": true,
+            "ms": 9.312
+          }
+        },
+        {
+          "id": "T09",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.771
+          },
+          "rule": {
+            "transcript": "请飞往亮着灯的房间",
+            "confidence": 0.988889,
+            "accepted": true,
+            "ms": 10.219
+          }
+        },
+        {
+          "id": "T10",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.991722,
+            "accepted": true,
+            "ms": 6.189
+          },
+          "rule": {
+            "transcript": "飞进昏暗的房间里",
+            "confidence": 0.992265,
+            "accepted": true,
+            "ms": 9.173
+          }
+        },
+        {
+          "id": "T11",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 3.83
+          },
+          "rule": {
+            "transcript": "去没开灯的屋里吧",
+            "confidence": 0.950891,
+            "accepted": true,
+            "ms": 7.428
+          }
+        },
+        {
+          "id": "T12",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.255
+          },
+          "rule": {
+            "transcript": "请你去亮的房间",
+            "confidence": 0.992485,
+            "accepted": true,
+            "ms": 8.358
+          }
+        },
+        {
+          "id": "T13",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.716
+          },
+          "rule": {
+            "transcript": "别飞到关灯的房间改去亮灯的房间",
+            "confidence": 0.992352,
+            "accepted": true,
+            "ms": 14.509
+          }
+        },
+        {
+          "id": "T14",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.817
+          },
+          "rule": {
+            "transcript": "请不要去开灯的屋子而是去没开灯的屋子",
+            "confidence": 0.989839,
+            "accepted": true,
+            "ms": 16.278
+          }
+        },
+        {
+          "id": "T15",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.518
+          },
+          "rule": {
+            "transcript": "别去亮的房间去暗的房间",
+            "confidence": 0.991612,
+            "accepted": true,
+            "ms": 14.705
+          }
+        },
+        {
+          "id": "T16",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 12.752
+          },
+          "rule": {
+            "transcript": "不要进入暗的房间应该进入亮的房间",
+            "confidence": 0.99455,
+            "accepted": true,
+            "ms": 15.273
+          }
+        },
+        {
+          "id": "T17",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992778,
+            "accepted": true,
+            "ms": 6.94
+          },
+          "rule": {
+            "transcript": "请别去关灯的房间请飞往开着灯的屋子",
+            "confidence": 0.989768,
+            "accepted": true,
+            "ms": 16.626
+          }
+        },
+        {
+          "id": "T18",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.183
+          },
+          "rule": {
+            "transcript": "不要飞到明亮的房间还是去昏暗的房间吧",
+            "confidence": 0.992945,
+            "accepted": true,
+            "ms": 17.133
+          }
+        },
+        {
+          "id": "T19",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.183
+          },
+          "rule": {
+            "transcript": "现在别去亮灯的房间改飞进关灯的房间",
+            "confidence": 0.993451,
+            "accepted": true,
+            "ms": 17.268
+          }
+        },
+        {
+          "id": "T20",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.237
+          },
+          "rule": {
+            "transcript": "帮我不要去关着灯的屋子去亮着灯的屋子",
+            "confidence": 0.993295,
+            "accepted": true,
+            "ms": 15.676
+          }
+        },
+        {
+          "id": "T21",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.787
+          },
+          "rule": {
+            "transcript": "别进入开灯的房间",
+            "confidence": 0.994004,
+            "accepted": true,
+            "ms": 8.226
+          }
+        },
+        {
+          "id": "T22",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.391
+          },
+          "rule": {
+            "transcript": "不要前往昏暗的屋子改去明亮的屋子",
+            "confidence": 0.994968,
+            "accepted": true,
+            "ms": 15.042
+          }
+        },
+        {
+          "id": "T23",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 3.991
+          },
+          "rule": {
+            "transcript": "请先去开灯的房间然后去关灯的房间",
+            "confidence": 0.988489,
+            "accepted": true,
+            "ms": 16.423
+          }
+        },
+        {
+          "id": "T24",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 12.292
+          },
+          "rule": {
+            "transcript": "首先进入暗的房间再进入亮的房间",
+            "confidence": 0.994173,
+            "accepted": true,
+            "ms": 14.643
+          }
+        },
+        {
+          "id": "T25",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992773,
+            "accepted": true,
+            "ms": 7.468
+          },
+          "rule": {
+            "transcript": "先飞进亮灯的房间接着飞进关灯的房间",
+            "confidence": 0.992789,
+            "accepted": true,
+            "ms": 16.6
+          }
+        },
+        {
+          "id": "T26",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.858
+          },
+          "rule": {
+            "transcript": "先去没开灯的屋子然后再去开灯的屋子",
+            "confidence": 0.994441,
+            "accepted": true,
+            "ms": 15.519
+          }
+        },
+        {
+          "id": "T27",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.089
+          },
+          "rule": {
+            "transcript": "请你先去亮着灯的房间再去没亮灯的房间",
+            "confidence": 0.993775,
+            "accepted": true,
+            "ms": 19.207
+          }
+        },
+        {
+          "id": "T28",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.907
+          },
+          "rule": {
+            "transcript": "现在先去关灯的屋子接着去亮灯的屋子",
+            "confidence": 0.994699,
+            "accepted": true,
+            "ms": 20.347
+          }
+        },
+        {
+          "id": "T29",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 11.752
+          },
+          "rule": {
+            "transcript": "帮我先进入亮的屋子然后再进入开灯的房间",
+            "confidence": 0.99468,
+            "accepted": true,
+            "ms": 17.478
+          }
+        },
+        {
+          "id": "T30",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.994104,
+            "accepted": true,
+            "ms": 7.256
+          },
+          "rule": {
+            "transcript": "先前往关灯的房间然后去昏暗的屋子",
+            "confidence": 0.994355,
+            "accepted": true,
+            "ms": 15.396
+          }
+        },
+        {
+          "id": "T31",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.881
+          },
+          "rule": {
+            "transcript": "请先飞往暗的房间再飞到明亮的房间",
+            "confidence": 0.991189,
+            "accepted": true,
+            "ms": 15.878
+          }
+        },
+        {
+          "id": "T32",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.303
+          },
+          "rule": {
+            "transcript": "首先飞到开着灯的屋里再去没有开灯的房间",
+            "confidence": 0.991204,
+            "accepted": true,
+            "ms": 16.961
+          }
+        },
+        {
+          "id": "T33",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.42
+          },
+          "rule": {
+            "transcript": "请先去暗的房间然后去关灯的屋子",
+            "confidence": 0.989826,
+            "accepted": true,
+            "ms": 15.837
+          }
+        },
+        {
+          "id": "T34",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.265
+          },
+          "rule": {
+            "transcript": "先去亮的房间再去开灯的房间",
+            "confidence": 0.992901,
+            "accepted": true,
+            "ms": 13.723
+          }
+        },
+        {
+          "id": "T35",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.799
+          },
+          "rule": {
+            "transcript": "飞到暗的屋子不对去亮的屋子",
+            "confidence": 0.991457,
+            "accepted": true,
+            "ms": 13.941
+          }
+        },
+        {
+          "id": "T36",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.439
+          },
+          "rule": {
+            "transcript": "去亮的房间算了还是去暗的房间",
+            "confidence": 0.946733,
+            "accepted": true,
+            "ms": 16.095
+          }
+        },
+        {
+          "id": "T37",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992535,
+            "accepted": true,
+            "ms": 8.378
+          },
+          "rule": {
+            "transcript": "请前往关灯的房间等等改去亮灯的房间",
+            "confidence": 0.988485,
+            "accepted": true,
+            "ms": 25.55
+          }
+        },
+        {
+          "id": "T38",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.292
+          },
+          "rule": {
+            "transcript": "请去开灯的屋子不对还是去关灯的屋子",
+            "confidence": 0.987271,
+            "accepted": true,
+            "ms": 16.947
+          }
+        },
+        {
+          "id": "T39",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 12.705
+          },
+          "rule": {
+            "transcript": "去关灯的房间改为飞到开灯的房间",
+            "confidence": 0.980776,
+            "accepted": true,
+            "ms": 16.085
+          }
+        },
+        {
+          "id": "T40",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.331
+          },
+          "rule": {
+            "transcript": "进入开着灯的房间改去没开灯的房间",
+            "confidence": 0.993191,
+            "accepted": true,
+            "ms": 17.124
+          }
+        },
+        {
+          "id": "T41",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.397
+          },
+          "rule": {
+            "transcript": "请你飞进亮灯的屋子还是飞到关灯的屋子吧",
+            "confidence": 0.993257,
+            "accepted": true,
+            "ms": 18.081
+          }
+        },
+        {
+          "id": "T42",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.536
+          },
+          "rule": {
+            "transcript": "现在去昏暗的房间不对改去明亮的房间",
+            "confidence": 0.993569,
+            "accepted": true,
+            "ms": 18.629
+          }
+        },
+        {
+          "id": "T43",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.337
+          },
+          "rule": {
+            "transcript": "飞往没亮灯的屋子算了还是飞进亮灯的屋子",
+            "confidence": 0.994843,
+            "accepted": true,
+            "ms": 18.361
+          }
+        },
+        {
+          "id": "T44",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.212
+          },
+          "rule": {
+            "transcript": "去亮着灯的房间等等改去关着灯的房间",
+            "confidence": 0.964345,
+            "accepted": true,
+            "ms": 18.773
+          }
+        },
+        {
+          "id": "T45",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.391
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.528
+          }
+        },
+        {
+          "id": "T46",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.57
+          },
+          "rule": {
+            "transcript": "前往亮着灯的房间停止",
+            "confidence": 0.660685,
+            "accepted": false,
+            "ms": 13.465
+          }
+        },
+        {
+          "id": "T47",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.764
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.262
+          }
+        },
+        {
+          "id": "T48",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.383
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.812
+          }
+        },
+        {
+          "id": "T49",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.499
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 16.867
+          }
+        },
+        {
+          "id": "T50",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.915
+          },
+          "rule": {
+            "transcript": "不要去暗的房间而是进入亮的屋子",
+            "confidence": 0.28762,
+            "accepted": false,
+            "ms": 17.573
+          }
+        },
+        {
+          "id": "T51",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.991988,
+            "accepted": true,
+            "ms": 7.134
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 21.405
+          }
+        },
+        {
+          "id": "T52",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.111
+          },
+          "rule": {
+            "transcript": "去关灯的屋子等一下",
+            "confidence": 0.6245,
+            "accepted": false,
+            "ms": 16.844
+          }
+        },
+        {
+          "id": "T53",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 3.982
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.292
+          }
+        },
+        {
+          "id": "T54",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.844
+          },
+          "rule": {
+            "transcript": "别去亮灯的房间",
+            "confidence": 0.992185,
+            "accepted": true,
+            "ms": 7.636
+          }
+        },
+        {
+          "id": "T55",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.198
+          },
+          "rule": {
+            "transcript": "去亮灯的房间取消任务",
+            "confidence": 0.930308,
+            "accepted": true,
+            "ms": 11.356
+          }
+        },
+        {
+          "id": "T56",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 3.703
+          },
+          "rule": {
+            "transcript": "停止",
+            "confidence": 0.97916,
+            "accepted": true,
+            "ms": 4.09
+          }
+        },
+        {
+          "id": "T57",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.993936,
+            "accepted": true,
+            "ms": 9.976
+          },
+          "rule": {
+            "transcript": "去明亮的房间或者去暗的房间",
+            "confidence": 0.98176,
+            "accepted": true,
+            "ms": 12.706
+          }
+        },
+        {
+          "id": "T58",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.192
+          },
+          "rule": {
+            "transcript": "去关灯的屋子或亮灯的屋子",
+            "confidence": 0.978693,
+            "accepted": true,
+            "ms": 10.804
+          }
+        },
+        {
+          "id": "T59",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.876
+          },
+          "rule": {
+            "transcript": "现在去暗的房间",
+            "confidence": 0.964961,
+            "accepted": true,
+            "ms": 10.642
+          }
+        },
+        {
+          "id": "T60",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.781
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.941
+          }
+        },
+        {
+          "id": "T61",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.989322,
+            "accepted": true,
+            "ms": 6.438
+          },
+          "rule": {
+            "transcript": "飞进亮灯的房间吧",
+            "confidence": 0.990374,
+            "accepted": true,
+            "ms": 9.574
+          }
+        },
+        {
+          "id": "T62",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992286,
+            "accepted": true,
+            "ms": 6.864
+          },
+          "rule": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.988422,
+            "accepted": true,
+            "ms": 9.159
+          }
+        },
+        {
+          "id": "T63",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.993439,
+            "accepted": true,
+            "ms": 6.728
+          },
+          "rule": {
+            "transcript": "飞进亮灯的房间取消",
+            "confidence": 0.99329,
+            "accepted": true,
+            "ms": 13.362
+          }
+        },
+        {
+          "id": "T64",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.993646,
+            "accepted": true,
+            "ms": 7.792
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.85
+          }
+        },
+        {
+          "id": "T65",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 12.38
+          },
+          "rule": {
+            "transcript": "不要去亮灯的屋子去明亮的屋子",
+            "confidence": 0.99363,
+            "accepted": true,
+            "ms": 13.581
+          }
+        },
+        {
+          "id": "T66",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.976
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.11
+          }
+        },
+        {
+          "id": "T67",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.993107,
+            "accepted": true,
+            "ms": 6.74
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.216
+          }
+        },
+        {
+          "id": "T68",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.467
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.436
+          }
+        }
+      ]
+    },
+    {
+      "babble_seconds": 12,
+      "rate": -2,
+      "summary": {
+        "methods": {
+          "text_exact": {
+            "n": 68,
+            "correct": 16,
+            "valid": 52,
+            "valid_hit": 0,
+            "wrong_accept": 0,
+            "false_reject": 52,
+            "invalid": 16,
+            "false_accept": 0
+          },
+          "text_rule": {
+            "n": 68,
+            "correct": 60,
+            "valid": 52,
+            "valid_hit": 44,
+            "wrong_accept": 0,
+            "false_reject": 8,
+            "invalid": 16,
+            "false_accept": 0
+          },
+          "tts_exact": {
+            "n": 68,
+            "correct": 16,
+            "valid": 52,
+            "valid_hit": 5,
+            "wrong_accept": 7,
+            "false_reject": 40,
+            "invalid": 16,
+            "false_accept": 5,
+            "median_asr_ms": 8.757
+          },
+          "tts_rule": {
+            "n": 68,
+            "correct": 35,
+            "valid": 52,
+            "valid_hit": 24,
+            "wrong_accept": 12,
+            "false_reject": 16,
+            "invalid": 16,
+            "false_accept": 5,
+            "median_asr_ms": 11.8465
+          }
+        },
+        "by_family": {
+          "request": {
+            "n": 12,
+            "text_exact": 0,
+            "text_rule": 12,
+            "tts_exact": 2,
+            "tts_rule": 12
+          },
+          "negation": {
+            "n": 10,
+            "text_exact": 0,
+            "text_rule": 10,
+            "tts_exact": 1,
+            "tts_rule": 0
+          },
+          "sequence": {
+            "n": 12,
+            "text_exact": 0,
+            "text_rule": 12,
+            "tts_exact": 0,
+            "tts_rule": 12
+          },
+          "revision": {
+            "n": 10,
+            "text_exact": 0,
+            "text_rule": 10,
+            "tts_exact": 2,
+            "tts_rule": 0
+          },
+          "outside": {
+            "n": 8,
+            "text_exact": 0,
+            "text_rule": 0,
+            "tts_exact": 0,
+            "tts_rule": 0
+          },
+          "reject": {
+            "n": 16,
+            "text_exact": 16,
+            "text_rule": 16,
+            "tts_exact": 11,
+            "tts_rule": 11
+          }
+        }
+      },
+      "records": [
+        {
+          "id": "D01",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992741,
+            "accepted": true,
+            "ms": 16.863
+          },
+          "rule": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.991255,
+            "accepted": true,
+            "ms": 14.088
+          }
+        },
+        {
+          "id": "D02",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992822,
+            "accepted": true,
+            "ms": 8.237
+          },
+          "rule": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.987978,
+            "accepted": true,
+            "ms": 11.862
+          }
+        },
+        {
+          "id": "D03",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.382
+          },
+          "rule": {
+            "transcript": "去亮灯的房间",
+            "confidence": 0.927142,
+            "accepted": true,
+            "ms": 9.706
+          }
+        },
+        {
+          "id": "D04",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.796
+          },
+          "rule": {
+            "transcript": "去关灯的房间",
+            "confidence": 0.97841,
+            "accepted": true,
+            "ms": 9.083
+          }
+        },
+        {
+          "id": "D05",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.644
+          },
+          "rule": {
+            "transcript": "不要去关灯的房间",
+            "confidence": 0.993105,
+            "accepted": true,
+            "ms": 9.451
+          }
+        },
+        {
+          "id": "D06",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.816
+          },
+          "rule": {
+            "transcript": "不要去亮灯的房间",
+            "confidence": 0.992646,
+            "accepted": true,
+            "ms": 10.102
+          }
+        },
+        {
+          "id": "D07",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.99085,
+            "accepted": true,
+            "ms": 8.115
+          },
+          "rule": {
+            "transcript": "先去亮灯的房间再去关灯的房间",
+            "confidence": 0.992299,
+            "accepted": true,
+            "ms": 17.369
+          }
+        },
+        {
+          "id": "D08",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992516,
+            "accepted": true,
+            "ms": 8.096
+          },
+          "rule": {
+            "transcript": "先去关灯的房间再去亮灯的房间",
+            "confidence": 0.993032,
+            "accepted": true,
+            "ms": 17.145
+          }
+        },
+        {
+          "id": "D09",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.64
+          },
+          "rule": {
+            "transcript": "去关灯的房间",
+            "confidence": 0.969502,
+            "accepted": true,
+            "ms": 9.509
+          }
+        },
+        {
+          "id": "D10",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.74
+          },
+          "rule": {
+            "transcript": "去亮灯的房间",
+            "confidence": 0.924115,
+            "accepted": true,
+            "ms": 9.775
+          }
+        },
+        {
+          "id": "D11",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.781
+          },
+          "rule": {
+            "transcript": "不要去关灯的房间",
+            "confidence": 0.993093,
+            "accepted": true,
+            "ms": 9.871
+          }
+        },
+        {
+          "id": "D12",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.548
+          },
+          "rule": {
+            "transcript": "取消任务",
+            "confidence": 0.994021,
+            "accepted": true,
+            "ms": 5.507
+          }
+        },
+        {
+          "id": "D13",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992835,
+            "accepted": true,
+            "ms": 12.445
+          },
+          "rule": {
+            "transcript": "去亮灯的房间或者关灯的房间",
+            "confidence": 0.962954,
+            "accepted": true,
+            "ms": 17.847
+          }
+        },
+        {
+          "id": "D14",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.581
+          },
+          "rule": {
+            "transcript": "飞进亮着灯的屋子",
+            "confidence": 0.688268,
+            "accepted": false,
+            "ms": 11.941
+          }
+        },
+        {
+          "id": "T01",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.385254,
+            "accepted": false,
+            "ms": 8.658
+          },
+          "rule": {
+            "transcript": "请飞进开灯的屋子",
+            "confidence": 0.983702,
+            "accepted": true,
+            "ms": 11.827
+          }
+        },
+        {
+          "id": "T02",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992777,
+            "accepted": true,
+            "ms": 10.599
+          },
+          "rule": {
+            "transcript": "请你进入没有开灯的房间",
+            "confidence": 0.993351,
+            "accepted": true,
+            "ms": 14.206
+          }
+        },
+        {
+          "id": "T03",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 11.803
+          },
+          "rule": {
+            "transcript": "帮我飞到明亮的房间里",
+            "confidence": 0.994559,
+            "accepted": true,
+            "ms": 12.433
+          }
+        },
+        {
+          "id": "T04",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.071
+          },
+          "rule": {
+            "transcript": "现在前往暗的屋子",
+            "confidence": 0.993669,
+            "accepted": true,
+            "ms": 10.825
+          }
+        },
+        {
+          "id": "T05",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.990934,
+            "accepted": true,
+            "ms": 9.351
+          },
+          "rule": {
+            "transcript": "麻烦去没亮灯的房间吧",
+            "confidence": 0.990139,
+            "accepted": true,
+            "ms": 13.331
+          }
+        },
+        {
+          "id": "T06",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.349903,
+            "accepted": false,
+            "ms": 10.735
+          },
+          "rule": {
+            "transcript": "请帮我进入开着灯的屋子",
+            "confidence": 0.996079,
+            "accepted": true,
+            "ms": 13.105
+          }
+        },
+        {
+          "id": "T07",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.435
+          },
+          "rule": {
+            "transcript": "前往有灯光的房间",
+            "confidence": 0.991511,
+            "accepted": true,
+            "ms": 10.461
+          }
+        },
+        {
+          "id": "T08",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.059
+          },
+          "rule": {
+            "transcript": "请飞到关着灯的屋里",
+            "confidence": 0.982538,
+            "accepted": true,
+            "ms": 11.224
+          }
+        },
+        {
+          "id": "T09",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.993039,
+            "accepted": true,
+            "ms": 9.6
+          },
+          "rule": {
+            "transcript": "请飞往亮着灯的房间",
+            "confidence": 0.986462,
+            "accepted": true,
+            "ms": 12.658
+          }
+        },
+        {
+          "id": "T10",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.991778,
+            "accepted": true,
+            "ms": 8.756
+          },
+          "rule": {
+            "transcript": "飞进昏暗的房间里",
+            "confidence": 0.989833,
+            "accepted": true,
+            "ms": 11.288
+          }
+        },
+        {
+          "id": "T11",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.714
+          },
+          "rule": {
+            "transcript": "去没开灯的屋里吧",
+            "confidence": 0.986475,
+            "accepted": true,
+            "ms": 8.937
+          }
+        },
+        {
+          "id": "T12",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.356
+          },
+          "rule": {
+            "transcript": "请你去亮的房间",
+            "confidence": 0.992453,
+            "accepted": true,
+            "ms": 11.866
+          }
+        },
+        {
+          "id": "T13",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.374
+          },
+          "rule": {
+            "transcript": "别飞到关灯的房间",
+            "confidence": 0.991675,
+            "accepted": true,
+            "ms": 10.237
+          }
+        },
+        {
+          "id": "T14",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.236
+          },
+          "rule": {
+            "transcript": "请不要去开灯的屋子",
+            "confidence": 0.977469,
+            "accepted": true,
+            "ms": 10.846
+          }
+        },
+        {
+          "id": "T15",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.878
+          },
+          "rule": {
+            "transcript": "别去亮的房间",
+            "confidence": 0.992322,
+            "accepted": true,
+            "ms": 9.145
+          }
+        },
+        {
+          "id": "T16",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.635
+          },
+          "rule": {
+            "transcript": "不要进入暗的房间",
+            "confidence": 0.993984,
+            "accepted": true,
+            "ms": 10.122
+          }
+        },
+        {
+          "id": "T17",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992209,
+            "accepted": true,
+            "ms": 8.758
+          },
+          "rule": {
+            "transcript": "请别去关灯的房间",
+            "confidence": 0.975731,
+            "accepted": true,
+            "ms": 11.15
+          }
+        },
+        {
+          "id": "T18",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.029
+          },
+          "rule": {
+            "transcript": "不要飞到明亮的房间",
+            "confidence": 0.993492,
+            "accepted": true,
+            "ms": 10.371
+          }
+        },
+        {
+          "id": "T19",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992243,
+            "accepted": true,
+            "ms": 10.179
+          },
+          "rule": {
+            "transcript": "现在别去亮灯的房间",
+            "confidence": 0.992159,
+            "accepted": true,
+            "ms": 12.839
+          }
+        },
+        {
+          "id": "T20",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.889
+          },
+          "rule": {
+            "transcript": "帮我不要去关着灯的屋子",
+            "confidence": 0.993205,
+            "accepted": true,
+            "ms": 12.122
+          }
+        },
+        {
+          "id": "T21",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.991868,
+            "accepted": true,
+            "ms": 8.83
+          },
+          "rule": {
+            "transcript": "别进入开灯的房间",
+            "confidence": 0.993059,
+            "accepted": true,
+            "ms": 11.568
+          }
+        },
+        {
+          "id": "T22",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 16.001
+          },
+          "rule": {
+            "transcript": "不要前往昏暗的屋子",
+            "confidence": 0.994895,
+            "accepted": true,
+            "ms": 10.76
+          }
+        },
+        {
+          "id": "T23",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.222
+          },
+          "rule": {
+            "transcript": "请先去开灯的房间然后去关灯的房间",
+            "confidence": 0.987863,
+            "accepted": true,
+            "ms": 20.226
+          }
+        },
+        {
+          "id": "T24",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.138
+          },
+          "rule": {
+            "transcript": "首先进入暗的房间再进入亮的房间",
+            "confidence": 0.993947,
+            "accepted": true,
+            "ms": 18.04
+          }
+        },
+        {
+          "id": "T25",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992877,
+            "accepted": true,
+            "ms": 9.257
+          },
+          "rule": {
+            "transcript": "先飞进亮灯的房间接着飞进关灯的房间",
+            "confidence": 0.992486,
+            "accepted": true,
+            "ms": 19.974
+          }
+        },
+        {
+          "id": "T26",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.664
+          },
+          "rule": {
+            "transcript": "先去没开灯的屋子然后再去开灯的屋子",
+            "confidence": 0.994289,
+            "accepted": true,
+            "ms": 19.513
+          }
+        },
+        {
+          "id": "T27",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.991778,
+            "accepted": true,
+            "ms": 10.249
+          },
+          "rule": {
+            "transcript": "请你先去亮着灯的房间再去没亮灯的房间",
+            "confidence": 0.992857,
+            "accepted": true,
+            "ms": 21.384
+          }
+        },
+        {
+          "id": "T28",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.28616,
+            "accepted": false,
+            "ms": 9.789
+          },
+          "rule": {
+            "transcript": "现在先去关灯的屋子接着去亮灯的屋子",
+            "confidence": 0.993966,
+            "accepted": true,
+            "ms": 21.628
+          }
+        },
+        {
+          "id": "T29",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.429669,
+            "accepted": false,
+            "ms": 14.198
+          },
+          "rule": {
+            "transcript": "帮我先进入亮的屋子然后再进入开灯的房间",
+            "confidence": 0.994353,
+            "accepted": true,
+            "ms": 21.563
+          }
+        },
+        {
+          "id": "T30",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992844,
+            "accepted": true,
+            "ms": 9.665
+          },
+          "rule": {
+            "transcript": "先前往关灯的房间然后去昏暗的屋子",
+            "confidence": 0.993687,
+            "accepted": true,
+            "ms": 20.538
+          }
+        },
+        {
+          "id": "T31",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.435
+          },
+          "rule": {
+            "transcript": "请先飞往暗的房间再飞到明亮的房间",
+            "confidence": 0.959503,
+            "accepted": true,
+            "ms": 20.215
+          }
+        },
+        {
+          "id": "T32",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.73
+          },
+          "rule": {
+            "transcript": "首先飞到开着灯的屋里再去没有开灯的房间",
+            "confidence": 0.993132,
+            "accepted": true,
+            "ms": 20.962
+          }
+        },
+        {
+          "id": "T33",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.269
+          },
+          "rule": {
+            "transcript": "请先去暗的房间然后去关灯的屋子",
+            "confidence": 0.987999,
+            "accepted": true,
+            "ms": 18.951
+          }
+        },
+        {
+          "id": "T34",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.206
+          },
+          "rule": {
+            "transcript": "先去亮的房间再去开灯的房间",
+            "confidence": 0.991691,
+            "accepted": true,
+            "ms": 20.758
+          }
+        },
+        {
+          "id": "T35",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.464
+          },
+          "rule": {
+            "transcript": "飞到暗的屋子",
+            "confidence": 0.992833,
+            "accepted": true,
+            "ms": 8.408
+          }
+        },
+        {
+          "id": "T36",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.19
+          },
+          "rule": {
+            "transcript": "去亮的房间",
+            "confidence": 0.936588,
+            "accepted": true,
+            "ms": 10.139
+          }
+        },
+        {
+          "id": "T37",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.991508,
+            "accepted": true,
+            "ms": 9.184
+          },
+          "rule": {
+            "transcript": "请前往关灯的房间",
+            "confidence": 0.982446,
+            "accepted": true,
+            "ms": 11.671
+          }
+        },
+        {
+          "id": "T38",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.68
+          },
+          "rule": {
+            "transcript": "请去开灯的屋子",
+            "confidence": 0.977444,
+            "accepted": true,
+            "ms": 9.99
+          }
+        },
+        {
+          "id": "T39",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.577
+          },
+          "rule": {
+            "transcript": "去关灯的房间",
+            "confidence": 0.968869,
+            "accepted": true,
+            "ms": 9.792
+          }
+        },
+        {
+          "id": "T40",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992595,
+            "accepted": true,
+            "ms": 15.943
+          },
+          "rule": {
+            "transcript": "进入开着灯的房间",
+            "confidence": 0.992375,
+            "accepted": true,
+            "ms": 10.937
+          }
+        },
+        {
+          "id": "T41",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.016
+          },
+          "rule": {
+            "transcript": "请你飞进亮灯的屋子",
+            "confidence": 0.99462,
+            "accepted": true,
+            "ms": 13.537
+          }
+        },
+        {
+          "id": "T42",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.642
+          },
+          "rule": {
+            "transcript": "现在去昏暗的房间",
+            "confidence": 0.992142,
+            "accepted": true,
+            "ms": 11.002
+          }
+        },
+        {
+          "id": "T43",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.349275,
+            "accepted": false,
+            "ms": 8.57
+          },
+          "rule": {
+            "transcript": "飞往没亮灯的屋子",
+            "confidence": 0.995377,
+            "accepted": true,
+            "ms": 12.695
+          }
+        },
+        {
+          "id": "T44",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.797
+          },
+          "rule": {
+            "transcript": "去亮着灯的房间",
+            "confidence": 0.975018,
+            "accepted": true,
+            "ms": 11.466
+          }
+        },
+        {
+          "id": "T45",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.538
+          },
+          "rule": {
+            "transcript": "飞往亮着灯的房间",
+            "confidence": 0.752592,
+            "accepted": true,
+            "ms": 12.796
+          }
+        },
+        {
+          "id": "T46",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.468
+          },
+          "rule": {
+            "transcript": "前往亮着灯的房间去",
+            "confidence": 0.666395,
+            "accepted": false,
+            "ms": 16.905
+          }
+        },
+        {
+          "id": "T47",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.184
+          },
+          "rule": {
+            "transcript": "不要前往暗的房间",
+            "confidence": 0.661876,
+            "accepted": false,
+            "ms": 10.054
+          }
+        },
+        {
+          "id": "T48",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.196
+          },
+          "rule": {
+            "transcript": "不要前往关灯的房间",
+            "confidence": 0.441347,
+            "accepted": false,
+            "ms": 16.682
+          }
+        },
+        {
+          "id": "T49",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 18.92
+          },
+          "rule": {
+            "transcript": "先前往有灯光的屋里然后去有灯光的房间",
+            "confidence": 0.476866,
+            "accepted": false,
+            "ms": 20.356
+          }
+        },
+        {
+          "id": "T50",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.816
+          },
+          "rule": {
+            "transcript": "不要去暗的房间而是进入亮的屋子",
+            "confidence": 0.40017,
+            "accepted": false,
+            "ms": 20.664
+          }
+        },
+        {
+          "id": "T51",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.841
+          },
+          "rule": {
+            "transcript": "请首先去亮灯的房间然后去开着灯的房间",
+            "confidence": 0.663289,
+            "accepted": false,
+            "ms": 26.206
+          }
+        },
+        {
+          "id": "T52",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.499
+          },
+          "rule": {
+            "transcript": "去关灯的屋子",
+            "confidence": 0.968196,
+            "accepted": true,
+            "ms": 8.582
+          }
+        },
+        {
+          "id": "T53",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.927
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.16
+          }
+        },
+        {
+          "id": "T54",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.342
+          },
+          "rule": {
+            "transcript": "别去亮灯的房间",
+            "confidence": 0.99239,
+            "accepted": true,
+            "ms": 9.75
+          }
+        },
+        {
+          "id": "T55",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.678
+          },
+          "rule": {
+            "transcript": "去亮灯的房间",
+            "confidence": 0.923591,
+            "accepted": true,
+            "ms": 10.713
+          }
+        },
+        {
+          "id": "T56",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.921
+          },
+          "rule": {
+            "transcript": "停止",
+            "confidence": 0.990717,
+            "accepted": true,
+            "ms": 5.036
+          }
+        },
+        {
+          "id": "T57",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.753
+          },
+          "rule": {
+            "transcript": "去明亮的房间或者去暗的房间",
+            "confidence": 0.988618,
+            "accepted": true,
+            "ms": 20.203
+          }
+        },
+        {
+          "id": "T58",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 11.72
+          },
+          "rule": {
+            "transcript": "去关灯的屋子或亮灯的屋子",
+            "confidence": 0.984482,
+            "accepted": true,
+            "ms": 14.011
+          }
+        },
+        {
+          "id": "T59",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.47
+          },
+          "rule": {
+            "transcript": "现在去暗的房间",
+            "confidence": 0.973071,
+            "accepted": true,
+            "ms": 13.06
+          }
+        },
+        {
+          "id": "T60",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.977
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.221
+          }
+        },
+        {
+          "id": "T61",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.989899,
+            "accepted": true,
+            "ms": 8.844
+          },
+          "rule": {
+            "transcript": "飞进亮灯的房间吧",
+            "confidence": 0.989668,
+            "accepted": true,
+            "ms": 12.968
+          }
+        },
+        {
+          "id": "T62",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992822,
+            "accepted": true,
+            "ms": 8.818
+          },
+          "rule": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.987978,
+            "accepted": true,
+            "ms": 11.027
+          }
+        },
+        {
+          "id": "T63",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992495,
+            "accepted": true,
+            "ms": 11.012
+          },
+          "rule": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.991373,
+            "accepted": true,
+            "ms": 10.886
+          }
+        },
+        {
+          "id": "T64",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.993436,
+            "accepted": true,
+            "ms": 9.811
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.843
+          }
+        },
+        {
+          "id": "T65",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.389
+          },
+          "rule": {
+            "transcript": "不要去亮灯的屋子",
+            "confidence": 0.994438,
+            "accepted": true,
+            "ms": 9.875
+          }
+        },
+        {
+          "id": "T66",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.473
+          },
+          "rule": {
+            "transcript": "飞到没亮灯的屋子",
+            "confidence": 0.548012,
+            "accepted": false,
+            "ms": 11.74
+          }
+        },
+        {
+          "id": "T67",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.991841,
+            "accepted": true,
+            "ms": 8.384
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 16.417
+          }
+        },
+        {
+          "id": "T68",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.91
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.324
+          }
+        }
+      ]
+    },
+    {
+      "babble_seconds": 12,
+      "rate": 2,
+      "summary": {
+        "methods": {
+          "text_exact": {
+            "n": 68,
+            "correct": 16,
+            "valid": 52,
+            "valid_hit": 0,
+            "wrong_accept": 0,
+            "false_reject": 52,
+            "invalid": 16,
+            "false_accept": 0
+          },
+          "text_rule": {
+            "n": 68,
+            "correct": 60,
+            "valid": 52,
+            "valid_hit": 44,
+            "wrong_accept": 0,
+            "false_reject": 8,
+            "invalid": 16,
+            "false_accept": 0
+          },
+          "tts_exact": {
+            "n": 68,
+            "correct": 12,
+            "valid": 52,
+            "valid_hit": 1,
+            "wrong_accept": 7,
+            "false_reject": 44,
+            "invalid": 16,
+            "false_accept": 5,
+            "median_asr_ms": 7.103
+          },
+          "tts_rule": {
+            "n": 68,
+            "correct": 56,
+            "valid": 52,
+            "valid_hit": 43,
+            "wrong_accept": 0,
+            "false_reject": 9,
+            "invalid": 16,
+            "false_accept": 3,
+            "median_asr_ms": 12.1885
+          }
+        },
+        "by_family": {
+          "request": {
+            "n": 12,
+            "text_exact": 0,
+            "text_rule": 12,
+            "tts_exact": 1,
+            "tts_rule": 11
+          },
+          "negation": {
+            "n": 10,
+            "text_exact": 0,
+            "text_rule": 10,
+            "tts_exact": 0,
+            "tts_rule": 10
+          },
+          "sequence": {
+            "n": 12,
+            "text_exact": 0,
+            "text_rule": 12,
+            "tts_exact": 0,
+            "tts_rule": 12
+          },
+          "revision": {
+            "n": 10,
+            "text_exact": 0,
+            "text_rule": 10,
+            "tts_exact": 0,
+            "tts_rule": 10
+          },
+          "outside": {
+            "n": 8,
+            "text_exact": 0,
+            "text_rule": 0,
+            "tts_exact": 0,
+            "tts_rule": 0
+          },
+          "reject": {
+            "n": 16,
+            "text_exact": 16,
+            "text_rule": 16,
+            "tts_exact": 11,
+            "tts_rule": 13
+          }
+        }
+      },
+      "records": [
+        {
+          "id": "D01",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.991779,
+            "accepted": true,
+            "ms": 14.833
+          },
+          "rule": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.989443,
+            "accepted": true,
+            "ms": 11.182
+          }
+        },
+        {
+          "id": "D02",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992253,
+            "accepted": true,
+            "ms": 6.701
+          },
+          "rule": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.954766,
+            "accepted": true,
+            "ms": 8.335
+          }
+        },
+        {
+          "id": "D03",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.37
+          },
+          "rule": {
+            "transcript": "去亮灯的房间",
+            "confidence": 0.701656,
+            "accepted": true,
+            "ms": 7.712
+          }
+        },
+        {
+          "id": "D04",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.936
+          },
+          "rule": {
+            "transcript": "去关灯的房间",
+            "confidence": 0.686256,
+            "accepted": false,
+            "ms": 6.513
+          }
+        },
+        {
+          "id": "D05",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.057
+          },
+          "rule": {
+            "transcript": "不要去关灯的房间去亮灯的房间",
+            "confidence": 0.987934,
+            "accepted": true,
+            "ms": 12.435
+          }
+        },
+        {
+          "id": "D06",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.085
+          },
+          "rule": {
+            "transcript": "不要去亮灯的房间去关灯的房间",
+            "confidence": 0.992604,
+            "accepted": true,
+            "ms": 12.879
+          }
+        },
+        {
+          "id": "D07",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992772,
+            "accepted": true,
+            "ms": 5.794
+          },
+          "rule": {
+            "transcript": "先去亮灯的房间再去关灯的房间",
+            "confidence": 0.893449,
+            "accepted": true,
+            "ms": 12.832
+          }
+        },
+        {
+          "id": "D08",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992532,
+            "accepted": true,
+            "ms": 6.345
+          },
+          "rule": {
+            "transcript": "先去关灯的房间再去亮灯的房间",
+            "confidence": 0.888024,
+            "accepted": true,
+            "ms": 13.969
+          }
+        },
+        {
+          "id": "D09",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992929,
+            "accepted": true,
+            "ms": 11.369
+          },
+          "rule": {
+            "transcript": "去关灯的房间不对改去亮灯的房间",
+            "confidence": 0.840615,
+            "accepted": true,
+            "ms": 14.619
+          }
+        },
+        {
+          "id": "D10",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.993927,
+            "accepted": true,
+            "ms": 10.938
+          },
+          "rule": {
+            "transcript": "去亮灯的房间不对改去关灯的房间",
+            "confidence": 0.848225,
+            "accepted": true,
+            "ms": 14.688
+          }
+        },
+        {
+          "id": "D11",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.14
+          },
+          "rule": {
+            "transcript": "不要去关灯的房间",
+            "confidence": 0.991847,
+            "accepted": true,
+            "ms": 9.213
+          }
+        },
+        {
+          "id": "D12",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 3.9
+          },
+          "rule": {
+            "transcript": "取消任务",
+            "confidence": 0.992185,
+            "accepted": true,
+            "ms": 4.413
+          }
+        },
+        {
+          "id": "D13",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.105
+          },
+          "rule": {
+            "transcript": "去亮灯的房间或者关灯的房间",
+            "confidence": 0.852876,
+            "accepted": true,
+            "ms": 11.838
+          }
+        },
+        {
+          "id": "D14",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.166
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.334
+          }
+        },
+        {
+          "id": "T01",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.531
+          },
+          "rule": {
+            "transcript": "请飞进开灯的屋子",
+            "confidence": 0.983789,
+            "accepted": true,
+            "ms": 8.158
+          }
+        },
+        {
+          "id": "T02",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992323,
+            "accepted": true,
+            "ms": 8.012
+          },
+          "rule": {
+            "transcript": "请你进入没有开灯的房间",
+            "confidence": 0.992191,
+            "accepted": true,
+            "ms": 9.923
+          }
+        },
+        {
+          "id": "T03",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.459
+          },
+          "rule": {
+            "transcript": "帮我飞到明亮的房间里",
+            "confidence": 0.993002,
+            "accepted": true,
+            "ms": 10.214
+          }
+        },
+        {
+          "id": "T04",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.328
+          },
+          "rule": {
+            "transcript": "现在前往暗的屋子",
+            "confidence": 0.982311,
+            "accepted": true,
+            "ms": 8.079
+          }
+        },
+        {
+          "id": "T05",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.98904,
+            "accepted": true,
+            "ms": 6.703
+          },
+          "rule": {
+            "transcript": "麻烦去没亮灯的房间吧",
+            "confidence": 0.992424,
+            "accepted": true,
+            "ms": 9.063
+          }
+        },
+        {
+          "id": "T06",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.266
+          },
+          "rule": {
+            "transcript": "请帮我进入开着灯的屋子",
+            "confidence": 0.993823,
+            "accepted": true,
+            "ms": 9.687
+          }
+        },
+        {
+          "id": "T07",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.032
+          },
+          "rule": {
+            "transcript": "前往有灯光的房间",
+            "confidence": 0.989369,
+            "accepted": true,
+            "ms": 7.866
+          }
+        },
+        {
+          "id": "T08",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.329
+          },
+          "rule": {
+            "transcript": "请飞到关着灯的屋里",
+            "confidence": 0.971977,
+            "accepted": true,
+            "ms": 7.769
+          }
+        },
+        {
+          "id": "T09",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.291
+          },
+          "rule": {
+            "transcript": "请飞往亮着灯的房间",
+            "confidence": 0.99128,
+            "accepted": true,
+            "ms": 9.078
+          }
+        },
+        {
+          "id": "T10",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.98927,
+            "accepted": true,
+            "ms": 6.228
+          },
+          "rule": {
+            "transcript": "飞进昏暗的房间里",
+            "confidence": 0.976401,
+            "accepted": true,
+            "ms": 9.22
+          }
+        },
+        {
+          "id": "T11",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.3
+          },
+          "rule": {
+            "transcript": "去没开灯的屋里吧",
+            "confidence": 0.581744,
+            "accepted": false,
+            "ms": 7.66
+          }
+        },
+        {
+          "id": "T12",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.385
+          },
+          "rule": {
+            "transcript": "请你去亮的房间",
+            "confidence": 0.990635,
+            "accepted": true,
+            "ms": 8.129
+          }
+        },
+        {
+          "id": "T13",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.484
+          },
+          "rule": {
+            "transcript": "别飞到关灯的房间改去亮灯的房间",
+            "confidence": 0.991202,
+            "accepted": true,
+            "ms": 12.897
+          }
+        },
+        {
+          "id": "T14",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 12.246
+          },
+          "rule": {
+            "transcript": "请不要去开灯的屋子而是去没开灯的屋子",
+            "confidence": 0.985042,
+            "accepted": true,
+            "ms": 15.385
+          }
+        },
+        {
+          "id": "T15",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.216
+          },
+          "rule": {
+            "transcript": "别去亮的房间去暗的房间",
+            "confidence": 0.983739,
+            "accepted": true,
+            "ms": 10.53
+          }
+        },
+        {
+          "id": "T16",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.187
+          },
+          "rule": {
+            "transcript": "不要进入暗的房间应该进入亮的房间",
+            "confidence": 0.994315,
+            "accepted": true,
+            "ms": 12.803
+          }
+        },
+        {
+          "id": "T17",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.176
+          },
+          "rule": {
+            "transcript": "请别去关灯的房间请飞往开着灯的屋子",
+            "confidence": 0.989235,
+            "accepted": true,
+            "ms": 14.729
+          }
+        },
+        {
+          "id": "T18",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.7
+          },
+          "rule": {
+            "transcript": "不要飞到明亮的房间还是去昏暗的房间吧",
+            "confidence": 0.989486,
+            "accepted": true,
+            "ms": 14.616
+          }
+        },
+        {
+          "id": "T19",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.993857,
+            "accepted": true,
+            "ms": 6.721
+          },
+          "rule": {
+            "transcript": "现在别去亮灯的房间改飞进关灯的房间",
+            "confidence": 0.978328,
+            "accepted": true,
+            "ms": 15.251
+          }
+        },
+        {
+          "id": "T20",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.759
+          },
+          "rule": {
+            "transcript": "帮我不要去关着灯的屋子去亮着灯的屋子",
+            "confidence": 0.989353,
+            "accepted": true,
+            "ms": 13.722
+          }
+        },
+        {
+          "id": "T21",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 11.422
+          },
+          "rule": {
+            "transcript": "别进入开灯的房间飞到没有开灯的房间",
+            "confidence": 0.993965,
+            "accepted": true,
+            "ms": 14.648
+          }
+        },
+        {
+          "id": "T22",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.526
+          },
+          "rule": {
+            "transcript": "不要前往昏暗的屋子改去明亮的屋子",
+            "confidence": 0.994225,
+            "accepted": true,
+            "ms": 12.741
+          }
+        },
+        {
+          "id": "T23",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.56
+          },
+          "rule": {
+            "transcript": "请先去开灯的房间然后去关灯的房间",
+            "confidence": 0.987337,
+            "accepted": true,
+            "ms": 13.672
+          }
+        },
+        {
+          "id": "T24",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.109
+          },
+          "rule": {
+            "transcript": "首先进入暗的房间再进入亮的房间",
+            "confidence": 0.972668,
+            "accepted": true,
+            "ms": 12.385
+          }
+        },
+        {
+          "id": "T25",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.993002,
+            "accepted": true,
+            "ms": 7.062
+          },
+          "rule": {
+            "transcript": "先飞进亮灯的房间接着飞进关灯的房间",
+            "confidence": 0.879302,
+            "accepted": true,
+            "ms": 15.013
+          }
+        },
+        {
+          "id": "T26",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.796
+          },
+          "rule": {
+            "transcript": "先去没开灯的屋子然后再去开灯的屋子",
+            "confidence": 0.885044,
+            "accepted": true,
+            "ms": 13.591
+          }
+        },
+        {
+          "id": "T27",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.992329,
+            "accepted": true,
+            "ms": 7.144
+          },
+          "rule": {
+            "transcript": "请你先去亮着灯的房间再去没亮灯的房间",
+            "confidence": 0.993119,
+            "accepted": true,
+            "ms": 15.733
+          }
+        },
+        {
+          "id": "T28",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.695
+          },
+          "rule": {
+            "transcript": "现在先去关灯的屋子接着去亮灯的屋子",
+            "confidence": 0.987149,
+            "accepted": true,
+            "ms": 14.175
+          }
+        },
+        {
+          "id": "T29",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.751
+          },
+          "rule": {
+            "transcript": "帮我先进入亮的屋子然后再进入开灯的房间",
+            "confidence": 0.993689,
+            "accepted": true,
+            "ms": 16.276
+          }
+        },
+        {
+          "id": "T30",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.994113,
+            "accepted": true,
+            "ms": 6.445
+          },
+          "rule": {
+            "transcript": "先前往关灯的房间然后去昏暗的屋子",
+            "confidence": 0.905815,
+            "accepted": true,
+            "ms": 14.69
+          }
+        },
+        {
+          "id": "T31",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.432
+          },
+          "rule": {
+            "transcript": "请先飞往暗的房间再飞到明亮的房间",
+            "confidence": 0.990438,
+            "accepted": true,
+            "ms": 18.664
+          }
+        },
+        {
+          "id": "T32",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.813
+          },
+          "rule": {
+            "transcript": "首先飞到开着灯的屋里再去没有开灯的房间",
+            "confidence": 0.956689,
+            "accepted": true,
+            "ms": 13.812
+          }
+        },
+        {
+          "id": "T33",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.848
+          },
+          "rule": {
+            "transcript": "请先去暗的房间然后去关灯的屋子",
+            "confidence": 0.988845,
+            "accepted": true,
+            "ms": 13.053
+          }
+        },
+        {
+          "id": "T34",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.118
+          },
+          "rule": {
+            "transcript": "先去亮的房间再去开灯的房间",
+            "confidence": 0.883174,
+            "accepted": true,
+            "ms": 11.848
+          }
+        },
+        {
+          "id": "T35",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.312
+          },
+          "rule": {
+            "transcript": "飞到暗的屋子不对去亮的屋子",
+            "confidence": 0.98897,
+            "accepted": true,
+            "ms": 11.992
+          }
+        },
+        {
+          "id": "T36",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 12.962
+          },
+          "rule": {
+            "transcript": "去亮的房间算了还是去暗的房间",
+            "confidence": 0.861563,
+            "accepted": true,
+            "ms": 14.051
+          }
+        },
+        {
+          "id": "T37",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992781,
+            "accepted": true,
+            "ms": 7.576
+          },
+          "rule": {
+            "transcript": "请前往关灯的房间等等改去亮灯的房间",
+            "confidence": 0.99069,
+            "accepted": true,
+            "ms": 16.57
+          }
+        },
+        {
+          "id": "T38",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 11.91
+          },
+          "rule": {
+            "transcript": "请去开灯的屋子不对还是去关灯的屋子",
+            "confidence": 0.988567,
+            "accepted": true,
+            "ms": 17.114
+          }
+        },
+        {
+          "id": "T39",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.042
+          },
+          "rule": {
+            "transcript": "去关灯的房间改为飞到开灯的房间",
+            "confidence": 0.851112,
+            "accepted": true,
+            "ms": 12.757
+          }
+        },
+        {
+          "id": "T40",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 10.409
+          },
+          "rule": {
+            "transcript": "进入开着灯的房间改去没开灯的房间",
+            "confidence": 0.994242,
+            "accepted": true,
+            "ms": 13.685
+          }
+        },
+        {
+          "id": "T41",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.284
+          },
+          "rule": {
+            "transcript": "请你飞进亮灯的屋子还是飞到关灯的屋子吧",
+            "confidence": 0.964134,
+            "accepted": true,
+            "ms": 17.32
+          }
+        },
+        {
+          "id": "T42",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 14.039
+          },
+          "rule": {
+            "transcript": "现在去昏暗的房间不对改去明亮的房间",
+            "confidence": 0.987246,
+            "accepted": true,
+            "ms": 15.894
+          }
+        },
+        {
+          "id": "T43",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 8.138
+          },
+          "rule": {
+            "transcript": "飞往没亮灯的屋子算了还是飞进亮灯的屋子",
+            "confidence": 0.99206,
+            "accepted": true,
+            "ms": 16.04
+          }
+        },
+        {
+          "id": "T44",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 12.564
+          },
+          "rule": {
+            "transcript": "去亮着灯的房间等等改去关着灯的房间",
+            "confidence": 0.844,
+            "accepted": true,
+            "ms": 15.806
+          }
+        },
+        {
+          "id": "T45",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.598
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 16.138
+          }
+        },
+        {
+          "id": "T46",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.951
+          },
+          "rule": {
+            "transcript": "前往亮着灯的房间停止",
+            "confidence": 0.382341,
+            "accepted": false,
+            "ms": 9.96
+          }
+        },
+        {
+          "id": "T47",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.52
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 11.888
+          }
+        },
+        {
+          "id": "T48",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.209
+          },
+          "rule": {
+            "transcript": "不要去关灯的房间",
+            "confidence": 0.622418,
+            "accepted": false,
+            "ms": 10.923
+          }
+        },
+        {
+          "id": "T49",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 12.2
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 16.575
+          }
+        },
+        {
+          "id": "T50",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 11.17
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.401
+          }
+        },
+        {
+          "id": "T51",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.441
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 16.698
+          }
+        },
+        {
+          "id": "T52",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 13.623
+          },
+          "rule": {
+            "transcript": "去关灯的屋子等等改去开灯的屋子",
+            "confidence": 0.691999,
+            "accepted": false,
+            "ms": 17.905
+          }
+        },
+        {
+          "id": "T53",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 3.214
+          },
+          "rule": {
+            "transcript": "请别动",
+            "confidence": 0.503726,
+            "accepted": false,
+            "ms": 4.691
+          }
+        },
+        {
+          "id": "T54",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 5.155
+          },
+          "rule": {
+            "transcript": "别去亮灯的房间",
+            "confidence": 0.98814,
+            "accepted": true,
+            "ms": 6.698
+          }
+        },
+        {
+          "id": "T55",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.337
+          },
+          "rule": {
+            "transcript": "去亮灯的房间取消任务",
+            "confidence": 0.780576,
+            "accepted": true,
+            "ms": 9.793
+          }
+        },
+        {
+          "id": "T56",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 2.975
+          },
+          "rule": {
+            "transcript": "停止",
+            "confidence": 0.98795,
+            "accepted": true,
+            "ms": 3.675
+          }
+        },
+        {
+          "id": "T57",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.04
+          },
+          "rule": {
+            "transcript": "去明亮的房间或者去暗的房间",
+            "confidence": 0.855514,
+            "accepted": true,
+            "ms": 11.667
+          }
+        },
+        {
+          "id": "T58",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.177
+          },
+          "rule": {
+            "transcript": "去关灯的屋子或亮灯的屋子",
+            "confidence": 0.796147,
+            "accepted": true,
+            "ms": 9.37
+          }
+        },
+        {
+          "id": "T59",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.096
+          },
+          "rule": {
+            "transcript": "现在去暗的房间",
+            "confidence": 0.781638,
+            "accepted": true,
+            "ms": 9.742
+          }
+        },
+        {
+          "id": "T60",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 3.891
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 6.162
+          }
+        },
+        {
+          "id": "T61",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.978878,
+            "accepted": true,
+            "ms": 5.469
+          },
+          "rule": {
+            "transcript": "飞进亮灯的房间吧",
+            "confidence": 0.987677,
+            "accepted": true,
+            "ms": 7.737
+          }
+        },
+        {
+          "id": "T62",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992253,
+            "accepted": true,
+            "ms": 5.679
+          },
+          "rule": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.954766,
+            "accepted": true,
+            "ms": 9.12
+          }
+        },
+        {
+          "id": "T63",
+          "exact": {
+            "transcript": "飞进亮灯的房间",
+            "confidence": 0.993015,
+            "accepted": true,
+            "ms": 5.897
+          },
+          "rule": {
+            "transcript": "飞进亮灯的房间取消",
+            "confidence": 0.990637,
+            "accepted": true,
+            "ms": 11.811
+          }
+        },
+        {
+          "id": "T64",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.992345,
+            "accepted": true,
+            "ms": 6.977
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.244
+          }
+        },
+        {
+          "id": "T65",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 9.25
+          },
+          "rule": {
+            "transcript": "不要去亮灯的屋子去明亮的屋子",
+            "confidence": 0.993486,
+            "accepted": true,
+            "ms": 11.61
+          }
+        },
+        {
+          "id": "T66",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.709
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.054
+          }
+        },
+        {
+          "id": "T67",
+          "exact": {
+            "transcript": "飞进关灯的房间",
+            "confidence": 0.993056,
+            "accepted": true,
+            "ms": 5.748
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 11.252
+          }
+        },
+        {
+          "id": "T68",
+          "exact": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 4.656
+          },
+          "rule": {
+            "transcript": "",
+            "confidence": 0,
+            "accepted": false,
+            "ms": 7.643
+          }
+        }
+      ]
+    }
+  ]
+}

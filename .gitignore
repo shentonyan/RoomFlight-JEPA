@@ -25,3 +25,6 @@ runs-*/
 .DS_Store
 Thumbs.db
 !docs/JEPA.html
+!trials/results/recovery.html
+!trials/results/command.html
+!trials/results/dashboard.html

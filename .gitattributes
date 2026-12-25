@@ -4,3 +4,5 @@
 *.wav binary
 *.png binary
 demos/*.html -diff
+*.npz binary
+trials/results/*.html -diff

@@ -1,0 +1,42 @@
+{
+  "threads": 3,
+  "batch": 1,
+  "samples": 300,
+  "warmup": 30,
+  "platform": "Windows",
+  "torch": "2.9.1+cpu",
+  "times": {
+    "direct": {
+      "median_ms": 2.0351,
+      "p95_ms": 2.6632
+    },
+    "hold": {
+      "median_ms": 2.0572,
+      "p95_ms": 2.8098
+    },
+    "track": {
+      "median_ms": 2.0886,
+      "p95_ms": 2.7082
+    },
+    "gru": {
+      "median_ms": 2.2521,
+      "p95_ms": 2.7293
+    },
+    "analytic": {
+      "median_ms": 2.1374,
+      "p95_ms": 2.8516
+    },
+    "original": {
+      "median_ms": 2.3723,
+      "p95_ms": 3.0784
+    },
+    "one": {
+      "median_ms": 2.3321,
+      "p95_ms": 2.9747
+    },
+    "three": {
+      "median_ms": 2.3917,
+      "p95_ms": 3.1131
+    }
+  }
+}

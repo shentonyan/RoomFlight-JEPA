@@ -1,0 +1,173 @@
+{
+  "exact": {
+    "lit": "飞进亮灯的房间",
+    "dark": "飞进关灯的房间"
+  },
+  "confidence": 0.7,
+  "slots": {
+    "prefix": [
+      "请",
+      "请你",
+      "麻烦",
+      "帮我",
+      "现在",
+      "请帮我"
+    ],
+    "verb": [
+      "飞进",
+      "飞到",
+      "进入",
+      "飞往",
+      "去",
+      "前往"
+    ],
+    "lit": [
+      "亮灯的",
+      "开灯的",
+      "亮着灯的",
+      "开着灯的",
+      "明亮的",
+      "亮的",
+      "有灯光的"
+    ],
+    "dark": [
+      "关灯的",
+      "没开灯的",
+      "关着灯的",
+      "没有开灯的",
+      "昏暗的",
+      "暗的",
+      "没亮灯的"
+    ],
+    "room": [
+      "房间",
+      "屋子",
+      "房间里",
+      "屋里"
+    ],
+    "end": [
+      "吧",
+      "去"
+    ],
+    "first": [
+      "先",
+      "首先"
+    ],
+    "next": [
+      "再",
+      "接着",
+      "然后",
+      "然后再"
+    ],
+    "no": [
+      "不要",
+      "别"
+    ],
+    "instead": [
+      "而是",
+      "应该",
+      "改",
+      "请",
+      "还是"
+    ],
+    "revise": [
+      "不对改",
+      "不对还是",
+      "不对",
+      "等等改",
+      "算了还是",
+      "改",
+      "改为",
+      "还是"
+    ],
+    "or": [
+      "或",
+      "或者",
+      "还是要"
+    ],
+    "stop": [
+      "停止",
+      "停下",
+      "别动",
+      "取消",
+      "取消任务",
+      "别飞了",
+      "不要起飞",
+      "留在原地",
+      "等一下"
+    ]
+  },
+  "forms": {
+    "single": [
+      "prefix?",
+      "verb",
+      "target",
+      "room",
+      "end?"
+    ],
+    "sequence": [
+      "prefix?",
+      "first",
+      "verb",
+      "target",
+      "room",
+      "next",
+      "verb",
+      "target",
+      "room",
+      "end?"
+    ],
+    "negate_choose": [
+      "prefix?",
+      "no",
+      "verb",
+      "target",
+      "room",
+      "instead?",
+      "verb",
+      "target",
+      "room",
+      "end?"
+    ],
+    "revise": [
+      "prefix?",
+      "verb",
+      "target",
+      "room",
+      "revise",
+      "verb",
+      "target",
+      "room",
+      "end?"
+    ],
+    "reject_negative": [
+      "prefix?",
+      "no",
+      "verb",
+      "target",
+      "room",
+      "end?"
+    ],
+    "reject_either": [
+      "prefix?",
+      "verb",
+      "target",
+      "room",
+      "or",
+      "verb?",
+      "target",
+      "room"
+    ],
+    "reject_cancel": [
+      "prefix?",
+      "verb",
+      "target",
+      "room",
+      "stop"
+    ],
+    "reject_stop": [
+      "prefix?",
+      "stop"
+    ]
+  }
+}

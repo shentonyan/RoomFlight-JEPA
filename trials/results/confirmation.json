@@ -1,0 +1,61 @@
+{
+  "weights": {
+    "bc-11.pt": "19319ed249ed84f74986a6ada6d5519e6d5389927ec30011a35838707c55eb58",
+    "jepa-11.pt": "5462da485729c7381581f3efea4f9819612116440e6e58f124aca13dd00156f2",
+    "bc-22.pt": "db4f2e26e4dab13d4ca15fc3fa15e5540786d905ede6d85ae500c0b643c8a468",
+    "jepa-22.pt": "9f7f4796de93999a4493de48a86a78287c3d7ceb327db00a529d79a31e2bbbef",
+    "bc-33.pt": "e0781b5c17aea3cf3fc4848fd6d3fb48c744cfebcf4e89f2b6ca687519e6e1aa",
+    "jepa-33.pt": "14574a6823cd3e279626358a09117ffea05ee49314bcfd167806b8d748381eea"
+  },
+  "rows": 3072,
+  "bc": {
+    "n": 768,
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "direct": [
+      244,
+      241,
+      241
+    ],
+    "track": [
+      246,
+      243,
+      244
+    ],
+    "gained": 9,
+    "lost": 2,
+    "delta_pp": 0.911,
+    "ci95_pp": [
+      0.0,
+      2.083
+    ]
+  },
+  "jepa": {
+    "n": 768,
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "direct": [
+      209,
+      219,
+      213
+    ],
+    "track": [
+      207,
+      220,
+      211
+    ],
+    "gained": 10,
+    "lost": 13,
+    "delta_pp": -0.391,
+    "ci95_pp": [
+      -3.255,
+      2.083
+    ]
+  }
+}

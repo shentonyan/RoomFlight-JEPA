@@ -1,0 +1,26 @@
+{
+  "torch": "2.9.1+cpu",
+  "numpy": "2.2.6",
+  "seed": 407,
+  "training_seed": 823770,
+  "diagnostic_seed": 823771,
+  "parameters": 2113,
+  "trajectories": 24576,
+  "steps": 48,
+  "batch": 128,
+  "epochs": 4,
+  "weighted_mse": [
+    0.08424754141985129,
+    0.03470904558586577,
+    0.031994485296308994,
+    0.029084148690647755
+  ],
+  "training_seconds": 8.394568999996409,
+  "diagnostic_trajectories": 2048,
+  "diagnostic_hidden_ticks": 32462,
+  "diagnostic_hidden_mae_mps": {
+    "zero": 0.5614770650863647,
+    "hold": 0.3281897306442261,
+    "gru": 0.19904035329818726
+  }
+}

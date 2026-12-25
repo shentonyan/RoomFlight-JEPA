@@ -30,7 +30,7 @@ def png(img):
     return 'data:image/png;base64,'+base64.b64encode(f.getvalue()).decode()
 
 @torch.inference_mode()
-def fly(net,sc,device,record=False,masked=False):
+def fly(net,sc,device,record=False,masked=False,controller=None):
     # Direct velocities from the model are lateral only. The common autopilot
     # uses a known start and ideal odometry; it never accesses the correct side.
     env=[Quad(float(s[4]),float(s[5]),doors(s)) for s in sc]
@@ -47,7 +47,15 @@ def fly(net,sc,device,record=False,masked=False):
         pose=np.array([[q.x,q.y,q.z] for q in env],dtype='f')
         p=torch.tensor(pose,device=device)
         rgb=render(obs,p[:,0],p[:,1],z=p[:,2])
-        vx=net(rgb,cmd).cpu().numpy()*1.8
+        if controller is None:
+            vx=net(rgb,cmd).cpu().numpy()*1.8
+        else:
+            # A simulated transport outage withholds the image from the controller.
+            visible=controller.available(k)
+            velocity=np.array([q.vx for q in env])
+            vx=controller.act(net, rgb if visible else None, cmd, velocity)
+            if vx.shape != (n,) or not np.isfinite(vx).all():
+                raise ValueError("Invalid controller output")
         if record:
             viz=render(obs,p[:,0],p[:,1],h=288,w=384,z=p[:,2])
         for i,q in enumerate(env):

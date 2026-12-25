@@ -1,0 +1,182 @@
+{
+  "dev": {
+    "methods": {
+      "text_exact": {
+        "n": 14,
+        "correct": 6,
+        "valid": 10,
+        "valid_hit": 2,
+        "wrong_accept": 0,
+        "false_reject": 8,
+        "invalid": 4,
+        "false_accept": 0
+      },
+      "text_rule": {
+        "n": 14,
+        "correct": 14,
+        "valid": 10,
+        "valid_hit": 10,
+        "wrong_accept": 0,
+        "false_reject": 0,
+        "invalid": 4,
+        "false_accept": 0
+      },
+      "tts_exact": {
+        "n": 14,
+        "correct": 5,
+        "valid": 10,
+        "valid_hit": 2,
+        "wrong_accept": 2,
+        "false_reject": 6,
+        "invalid": 4,
+        "false_accept": 1,
+        "median_asr_ms": 6.698
+      },
+      "tts_rule": {
+        "n": 14,
+        "correct": 14,
+        "valid": 10,
+        "valid_hit": 10,
+        "wrong_accept": 0,
+        "false_reject": 0,
+        "invalid": 4,
+        "false_accept": 0,
+        "median_asr_ms": 12.876
+      }
+    },
+    "by_family": {
+      "control": {
+        "n": 2,
+        "text_exact": 2,
+        "text_rule": 2,
+        "tts_exact": 2,
+        "tts_rule": 2
+      },
+      "verb": {
+        "n": 2,
+        "text_exact": 0,
+        "text_rule": 2,
+        "tts_exact": 0,
+        "tts_rule": 2
+      },
+      "negate": {
+        "n": 2,
+        "text_exact": 0,
+        "text_rule": 2,
+        "tts_exact": 0,
+        "tts_rule": 2
+      },
+      "sequence": {
+        "n": 2,
+        "text_exact": 0,
+        "text_rule": 2,
+        "tts_exact": 0,
+        "tts_rule": 2
+      },
+      "revision": {
+        "n": 2,
+        "text_exact": 0,
+        "text_rule": 2,
+        "tts_exact": 0,
+        "tts_rule": 2
+      },
+      "reject": {
+        "n": 4,
+        "text_exact": 4,
+        "text_rule": 4,
+        "tts_exact": 3,
+        "tts_rule": 4
+      }
+    }
+  },
+  "test": {
+    "methods": {
+      "text_exact": {
+        "n": 68,
+        "correct": 16,
+        "valid": 52,
+        "valid_hit": 0,
+        "wrong_accept": 0,
+        "false_reject": 52,
+        "invalid": 16,
+        "false_accept": 0
+      },
+      "text_rule": {
+        "n": 68,
+        "correct": 60,
+        "valid": 52,
+        "valid_hit": 44,
+        "wrong_accept": 0,
+        "false_reject": 8,
+        "invalid": 16,
+        "false_accept": 0
+      },
+      "tts_exact": {
+        "n": 68,
+        "correct": 11,
+        "valid": 52,
+        "valid_hit": 1,
+        "wrong_accept": 7,
+        "false_reject": 44,
+        "invalid": 16,
+        "false_accept": 6,
+        "median_asr_ms": 7.652
+      },
+      "tts_rule": {
+        "n": 68,
+        "correct": 42,
+        "valid": 52,
+        "valid_hit": 29,
+        "wrong_accept": 0,
+        "false_reject": 23,
+        "invalid": 16,
+        "false_accept": 3,
+        "median_asr_ms": 13.8515
+      }
+    },
+    "by_family": {
+      "request": {
+        "n": 12,
+        "text_exact": 0,
+        "text_rule": 12,
+        "tts_exact": 1,
+        "tts_rule": 12
+      },
+      "negation": {
+        "n": 10,
+        "text_exact": 0,
+        "text_rule": 10,
+        "tts_exact": 0,
+        "tts_rule": 7
+      },
+      "sequence": {
+        "n": 12,
+        "text_exact": 0,
+        "text_rule": 12,
+        "tts_exact": 0,
+        "tts_rule": 6
+      },
+      "revision": {
+        "n": 10,
+        "text_exact": 0,
+        "text_rule": 10,
+        "tts_exact": 0,
+        "tts_rule": 4
+      },
+      "outside": {
+        "n": 8,
+        "text_exact": 0,
+        "text_rule": 0,
+        "tts_exact": 0,
+        "tts_rule": 0
+      },
+      "reject": {
+        "n": 16,
+        "text_exact": 16,
+        "text_rule": 16,
+        "tts_exact": 10,
+        "tts_rule": 13
+      }
+    }
+  }
+}

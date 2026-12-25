@@ -1,0 +1,102 @@
+{
+  "test": {
+    "n": 68,
+    "correct": 59,
+    "valid": 52,
+    "valid_hit": 47,
+    "wrong_accept": 2,
+    "false_reject": 3,
+    "invalid": 16,
+    "false_accept": 4
+  },
+  "unseen": {
+    "n": 63,
+    "correct": 54,
+    "valid": 48,
+    "valid_hit": 43,
+    "wrong_accept": 2,
+    "false_reject": 3,
+    "invalid": 15,
+    "false_accept": 4
+  },
+  "overlap_ids": [
+    "T02",
+    "T07",
+    "T10",
+    "T11",
+    "T56"
+  ],
+  "dev": {
+    "n": 14,
+    "correct": 14,
+    "valid": 10,
+    "valid_hit": 10,
+    "wrong_accept": 0,
+    "false_reject": 0,
+    "invalid": 4,
+    "false_accept": 0
+  },
+  "median_parse_ms": 0.35099999513477087,
+  "test_by_family": {
+    "negation": {
+      "n": 10,
+      "correct": 10,
+      "valid": 10,
+      "valid_hit": 10,
+      "wrong_accept": 0,
+      "false_reject": 0,
+      "invalid": 0,
+      "false_accept": 0
+    },
+    "outside": {
+      "n": 8,
+      "correct": 3,
+      "valid": 8,
+      "valid_hit": 3,
+      "wrong_accept": 2,
+      "false_reject": 3,
+      "invalid": 0,
+      "false_accept": 0
+    },
+    "reject": {
+      "n": 16,
+      "correct": 12,
+      "valid": 0,
+      "valid_hit": 0,
+      "wrong_accept": 0,
+      "false_reject": 0,
+      "invalid": 16,
+      "false_accept": 4
+    },
+    "request": {
+      "n": 12,
+      "correct": 12,
+      "valid": 12,
+      "valid_hit": 12,
+      "wrong_accept": 0,
+      "false_reject": 0,
+      "invalid": 0,
+      "false_accept": 0
+    },
+    "revision": {
+      "n": 10,
+      "correct": 10,
+      "valid": 10,
+      "valid_hit": 10,
+      "wrong_accept": 0,
+      "false_reject": 0,
+      "invalid": 0,
+      "false_accept": 0
+    },
+    "sequence": {
+      "n": 12,
+      "correct": 12,
+      "valid": 12,
+      "valid_hit": 12,
+      "wrong_accept": 0,
+      "false_reject": 0,
+      "invalid": 0,
+      "false_accept": 0
+    }
+  }
+}

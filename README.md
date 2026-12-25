@@ -1,5 +1,7 @@
 # RoomFlight-JEPA ｜ 中文语音选门与室内飞行仿真
 
+**[四个方向的对照实验](trials/README.md)** · [实验设计](trials/PROTOCOL.md) · [交互结果](trials/results/dashboard.html) · [丢帧恢复回放](trials/results/recovery.html) · [两阶段任务](trials/results/command.html)
+
 [阅读 JEPA 发展与实验报告](docs/REPORT.md) · [离线交互版](docs/JEPA.html) · [分类来源索引](docs/SOURCES.md) · [57 篇文稿题录](docs/PAPERS.md) · [BibTeX](docs/references.bib) · [复现指南](docs/REPRODUCE.md)
 
 2026-12-25 · 本地仿真 · Windows 11 · MuJoCo 3.3.7 · PyTorch 2.9.1+cu128
@@ -9,6 +11,18 @@
 **结果要点**　普通场景过于容易，五种方法全部通过。在门更窄、曝光更低的场景中，行为克隆（BC）通过 564/576 次，BC 加联合嵌入预测（JEPA）和分布正则化通过 486/576 次。与已有相同正则化的对照相比，单独加入未来特征预测后，成功率下降 5.38 个百分点。本轮没有发现它对过门任务有正向增益。
 
 **更新**　只用仓库自带的两份权重，CPU 复跑种子 11 的 960 次闭环飞行，结局变化 0 次。新增的[多步实验](docs/chapters/06-roomflight.md)观察到，预测头在部分较大位移下能胜过复制当前特征，但这种优势不能直接换算成控制收益。
+
+## 新实验入口
+
+新增 12,096 次模拟飞行。三步头在 1.2 秒的特征预测误差比单步头低 20.65%，用它在线选择动作后，普通条件下完成 184/192，原 JEPA 组直接策略为 192/192。三种子复核中，按速度推算对行为克隆净增 7/768，对 JEPA 净减 3/768。语言方向已能按顺序运行两段独立仿真。详见[比较方法和局限](trials/README.md)。
+
+已安装下方的 CPU 环境后，从仓库根目录运行。命令中的 python 指项目解释器。两条命令分别生成丢帧对照回放与分段任务，网页默认写入 runs/。回放和仪表板需先下载到本机再用浏览器打开。
+
+```bash
+python -m trials.showcase --output runs/recovery.html
+python -m trials.showcase --scene clean --visual bc --methods track --sentence "先飞进亮灯的房间，然后再去关灯的房间" --output runs/command.html
+python -m trials.summary
+```
 
 ## 先看回放
 

@@ -26,6 +26,9 @@ jobs:
       - name: Recompute and test
         run: |
           python -m unittest -v test_physics test_project
+          python -m unittest -v trials.test_memory trials.test_recurrent trials.test_trials
+          python trials/language/test_language.py
+          python -m trials.summary
           python stats.py matched
           python rerun.py --first 2 --strict
           python learn.py --device cpu --n 2 --batch 32 --epochs 1 --seeds 11 --modes jepa --folder runs/smoke

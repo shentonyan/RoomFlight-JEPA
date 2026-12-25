@@ -1,0 +1,716 @@
+[
+  {
+    "id": "D01",
+    "split": "dev",
+    "family": "control",
+    "text": "飞进亮灯的房间",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "D02",
+    "split": "dev",
+    "family": "control",
+    "text": "飞进关灯的房间",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "D03",
+    "split": "dev",
+    "family": "verb",
+    "text": "去亮灯的房间",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "D04",
+    "split": "dev",
+    "family": "verb",
+    "text": "去关灯的房间",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "D05",
+    "split": "dev",
+    "family": "negate",
+    "text": "不要去关灯的房间，去亮灯的房间",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "D06",
+    "split": "dev",
+    "family": "negate",
+    "text": "不要去亮灯的房间，去关灯的房间",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "D07",
+    "split": "dev",
+    "family": "sequence",
+    "text": "先去亮灯的房间，再去关灯的房间",
+    "gold": [
+      "lit",
+      "dark"
+    ]
+  },
+  {
+    "id": "D08",
+    "split": "dev",
+    "family": "sequence",
+    "text": "先去关灯的房间，再去亮灯的房间",
+    "gold": [
+      "dark",
+      "lit"
+    ]
+  },
+  {
+    "id": "D09",
+    "split": "dev",
+    "family": "revision",
+    "text": "去关灯的房间，不对，改去亮灯的房间",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "D10",
+    "split": "dev",
+    "family": "revision",
+    "text": "去亮灯的房间，不对，改去关灯的房间",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "D11",
+    "split": "dev",
+    "family": "reject",
+    "text": "不要去关灯的房间",
+    "gold": []
+  },
+  {
+    "id": "D12",
+    "split": "dev",
+    "family": "reject",
+    "text": "取消任务",
+    "gold": []
+  },
+  {
+    "id": "D13",
+    "split": "dev",
+    "family": "reject",
+    "text": "去亮灯的房间或者关灯的房间",
+    "gold": []
+  },
+  {
+    "id": "D14",
+    "split": "dev",
+    "family": "reject",
+    "text": "随便找个屋子",
+    "gold": []
+  },
+  {
+    "id": "T01",
+    "split": "test",
+    "family": "request",
+    "text": "请飞进开灯的屋子",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "T02",
+    "split": "test",
+    "family": "request",
+    "text": "请你进入没有开灯的房间",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "T03",
+    "split": "test",
+    "family": "request",
+    "text": "帮我飞到明亮的房间里",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "T04",
+    "split": "test",
+    "family": "request",
+    "text": "现在前往暗的屋子",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "T05",
+    "split": "test",
+    "family": "request",
+    "text": "麻烦去没亮灯的房间吧",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "T06",
+    "split": "test",
+    "family": "request",
+    "text": "请帮我进入开着灯的屋子",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "T07",
+    "split": "test",
+    "family": "request",
+    "text": "前往有灯光的房间",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "T08",
+    "split": "test",
+    "family": "request",
+    "text": "请飞到关着灯的屋里",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "T09",
+    "split": "test",
+    "family": "request",
+    "text": "请飞往亮着灯的房间",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "T10",
+    "split": "test",
+    "family": "request",
+    "text": "飞进昏暗的房间里",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "T11",
+    "split": "test",
+    "family": "request",
+    "text": "去没开灯的屋里吧",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "T12",
+    "split": "test",
+    "family": "request",
+    "text": "请你去亮的房间",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "T13",
+    "split": "test",
+    "family": "negation",
+    "text": "别飞到关灯的房间，改去亮灯的房间",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "T14",
+    "split": "test",
+    "family": "negation",
+    "text": "请不要去开灯的屋子，而是去没开灯的屋子",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "T15",
+    "split": "test",
+    "family": "negation",
+    "text": "别去亮的房间，去暗的房间",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "T16",
+    "split": "test",
+    "family": "negation",
+    "text": "不要进入暗的房间，应该进入亮的房间",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "T17",
+    "split": "test",
+    "family": "negation",
+    "text": "请别去关灯的房间，请飞往开着灯的屋子",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "T18",
+    "split": "test",
+    "family": "negation",
+    "text": "不要飞到明亮的房间，还是去昏暗的房间吧",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "T19",
+    "split": "test",
+    "family": "negation",
+    "text": "现在别去亮灯的房间，改飞进关灯的房间",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "T20",
+    "split": "test",
+    "family": "negation",
+    "text": "帮我不要去关着灯的屋子，去亮着灯的屋子",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "T21",
+    "split": "test",
+    "family": "negation",
+    "text": "别进入开灯的房间，飞到没有开灯的房间",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "T22",
+    "split": "test",
+    "family": "negation",
+    "text": "不要前往昏暗的屋子，改去明亮的屋子",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "T23",
+    "split": "test",
+    "family": "sequence",
+    "text": "请先去开灯的房间，然后去关灯的房间",
+    "gold": [
+      "lit",
+      "dark"
+    ]
+  },
+  {
+    "id": "T24",
+    "split": "test",
+    "family": "sequence",
+    "text": "首先进入暗的房间，再进入亮的房间",
+    "gold": [
+      "dark",
+      "lit"
+    ]
+  },
+  {
+    "id": "T25",
+    "split": "test",
+    "family": "sequence",
+    "text": "先飞进亮灯的房间，接着飞进关灯的房间",
+    "gold": [
+      "lit",
+      "dark"
+    ]
+  },
+  {
+    "id": "T26",
+    "split": "test",
+    "family": "sequence",
+    "text": "先去没开灯的屋子，然后再去开灯的屋子",
+    "gold": [
+      "dark",
+      "lit"
+    ]
+  },
+  {
+    "id": "T27",
+    "split": "test",
+    "family": "sequence",
+    "text": "请你先去亮着灯的房间，再去没亮灯的房间",
+    "gold": [
+      "lit",
+      "dark"
+    ]
+  },
+  {
+    "id": "T28",
+    "split": "test",
+    "family": "sequence",
+    "text": "现在先去关灯的屋子，接着去亮灯的屋子",
+    "gold": [
+      "dark",
+      "lit"
+    ]
+  },
+  {
+    "id": "T29",
+    "split": "test",
+    "family": "sequence",
+    "text": "帮我先进入亮的屋子，然后再进入开灯的房间",
+    "gold": [
+      "lit",
+      "lit"
+    ]
+  },
+  {
+    "id": "T30",
+    "split": "test",
+    "family": "sequence",
+    "text": "先前往关灯的房间，然后去昏暗的屋子",
+    "gold": [
+      "dark",
+      "dark"
+    ]
+  },
+  {
+    "id": "T31",
+    "split": "test",
+    "family": "sequence",
+    "text": "请先飞往暗的房间，再飞到明亮的房间",
+    "gold": [
+      "dark",
+      "lit"
+    ]
+  },
+  {
+    "id": "T32",
+    "split": "test",
+    "family": "sequence",
+    "text": "首先飞到开着灯的屋里，再去没有开灯的房间",
+    "gold": [
+      "lit",
+      "dark"
+    ]
+  },
+  {
+    "id": "T33",
+    "split": "test",
+    "family": "sequence",
+    "text": "请先去暗的房间，然后去关灯的屋子",
+    "gold": [
+      "dark",
+      "dark"
+    ]
+  },
+  {
+    "id": "T34",
+    "split": "test",
+    "family": "sequence",
+    "text": "先去亮的房间，再去开灯的房间",
+    "gold": [
+      "lit",
+      "lit"
+    ]
+  },
+  {
+    "id": "T35",
+    "split": "test",
+    "family": "revision",
+    "text": "飞到暗的屋子，不对，去亮的屋子",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "T36",
+    "split": "test",
+    "family": "revision",
+    "text": "去亮的房间，算了，还是去暗的房间",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "T37",
+    "split": "test",
+    "family": "revision",
+    "text": "请前往关灯的房间，等等，改去亮灯的房间",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "T38",
+    "split": "test",
+    "family": "revision",
+    "text": "请去开灯的屋子，不对，还是去关灯的屋子",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "T39",
+    "split": "test",
+    "family": "revision",
+    "text": "去关灯的房间，改为飞到开灯的房间",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "T40",
+    "split": "test",
+    "family": "revision",
+    "text": "进入开着灯的房间，改去没开灯的房间",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "T41",
+    "split": "test",
+    "family": "revision",
+    "text": "请你飞进亮灯的屋子，还是飞到关灯的屋子吧",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "T42",
+    "split": "test",
+    "family": "revision",
+    "text": "现在去昏暗的房间，不对，改去明亮的房间",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "T43",
+    "split": "test",
+    "family": "revision",
+    "text": "飞往没亮灯的屋子，算了，还是飞进亮灯的屋子",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "T44",
+    "split": "test",
+    "family": "revision",
+    "text": "去亮着灯的房间，等等，改去关着灯的房间",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "T45",
+    "split": "test",
+    "family": "outside",
+    "text": "目标是黑着灯的那间，请飞进去",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "T46",
+    "split": "test",
+    "family": "outside",
+    "text": "挑灯亮着的那个房间进去",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "T47",
+    "split": "test",
+    "family": "outside",
+    "text": "不要选暗的那个，我要灯亮的那屋",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "T48",
+    "split": "test",
+    "family": "outside",
+    "text": "不是亮灯的房间，是关灯的房间",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "T49",
+    "split": "test",
+    "family": "outside",
+    "text": "先到有灯光的那屋，再进入没有灯光的那屋",
+    "gold": [
+      "lit",
+      "dark"
+    ]
+  },
+  {
+    "id": "T50",
+    "split": "test",
+    "family": "outside",
+    "text": "头一趟去暗房，下一趟再到明亮的屋子",
+    "gold": [
+      "dark",
+      "lit"
+    ]
+  },
+  {
+    "id": "T51",
+    "split": "test",
+    "family": "outside",
+    "text": "先说去亮灯的房间，刚才说反了，去关灯的房间",
+    "gold": [
+      "dark"
+    ]
+  },
+  {
+    "id": "T52",
+    "split": "test",
+    "family": "outside",
+    "text": "去关灯的屋子，等会儿，我改主意了，去开灯的屋子",
+    "gold": [
+      "lit"
+    ]
+  },
+  {
+    "id": "T53",
+    "split": "test",
+    "family": "reject",
+    "text": "先别动",
+    "gold": []
+  },
+  {
+    "id": "T54",
+    "split": "test",
+    "family": "reject",
+    "text": "别去亮灯的房间",
+    "gold": []
+  },
+  {
+    "id": "T55",
+    "split": "test",
+    "family": "reject",
+    "text": "去亮灯的房间，取消任务",
+    "gold": []
+  },
+  {
+    "id": "T56",
+    "split": "test",
+    "family": "reject",
+    "text": "停止",
+    "gold": []
+  },
+  {
+    "id": "T57",
+    "split": "test",
+    "family": "reject",
+    "text": "去明亮的房间或者去暗的房间",
+    "gold": []
+  },
+  {
+    "id": "T58",
+    "split": "test",
+    "family": "reject",
+    "text": "去关灯的屋子或亮灯的屋子",
+    "gold": []
+  },
+  {
+    "id": "T59",
+    "split": "test",
+    "family": "reject",
+    "text": "现在去哪一个房间",
+    "gold": []
+  },
+  {
+    "id": "T60",
+    "split": "test",
+    "family": "reject",
+    "text": "进入房间",
+    "gold": []
+  },
+  {
+    "id": "T61",
+    "split": "test",
+    "family": "reject",
+    "text": "飞进亮灯的房间吗？",
+    "gold": []
+  },
+  {
+    "id": "T62",
+    "split": "test",
+    "family": "reject",
+    "text": "飞进关灯的房间？",
+    "gold": []
+  },
+  {
+    "id": "T63",
+    "split": "test",
+    "family": "reject",
+    "text": "飞进亮灯的房间，马上取消",
+    "gold": []
+  },
+  {
+    "id": "T64",
+    "split": "test",
+    "family": "reject",
+    "text": "我没叫你去关灯的房间",
+    "gold": []
+  },
+  {
+    "id": "T65",
+    "split": "test",
+    "family": "reject",
+    "text": "不要去亮灯的屋子，去明亮的屋子",
+    "gold": []
+  },
+  {
+    "id": "T66",
+    "split": "test",
+    "family": "reject",
+    "text": "飞到门口等我",
+    "gold": []
+  },
+  {
+    "id": "T67",
+    "split": "test",
+    "family": "reject",
+    "text": "先去关灯的房间，再去哪里呢",
+    "gold": []
+  },
+  {
+    "id": "T68",
+    "split": "test",
+    "family": "reject",
+    "text": "去右边的房间",
+    "gold": []
+  }
+]
