@@ -1,0 +1,1388 @@
+{
+  "https://github.com/facebookresearch/ijepa/blob/52c1ae95d05f743e000e8f10a1f3a79b10cff048/src/train.py#L293-L338": {
+    "group": "项目、源码与版本",
+    "label": "I-JEPA 的训练实现",
+    "section": "导读与结论",
+    "chapters": [
+      "00",
+      "01"
+    ]
+  },
+  "https://arxiv.org/html/2506.09985v1#S4.T2": {
+    "group": "论文与预印本",
+    "label": "V-JEPA 2-AC 的机械臂实验",
+    "section": "导读与结论",
+    "chapters": [
+      "00",
+      "01"
+    ],
+    "paper": "2506.09985"
+  },
+  "https://openreview.net/pdf/315d43ba26f55357a84cec9a7ed15a6610094f79.pdf": {
+    "group": "论文与预印本",
+    "label": "LeCun 在 2022 年提出的自主机器智能构想",
+    "section": "从遮住一块图像，到比较多个动作的后果",
+    "chapters": [
+      "00",
+      "01",
+      "02"
+    ],
+    "paper": "LeCun2022"
+  },
+  "https://arxiv.org/abs/2301.08243": {
+    "group": "论文与预印本",
+    "label": "I-JEPA",
+    "section": "从遮住一块图像，到比较多个动作的后果",
+    "chapters": [
+      "00",
+      "01",
+      "02"
+    ],
+    "paper": "2301.08243"
+  },
+  "https://arxiv.org/abs/2404.08471": {
+    "group": "论文与预印本",
+    "label": "V-JEPA",
+    "section": "从遮住一块图像，到比较多个动作的后果",
+    "chapters": [
+      "00",
+      "01"
+    ],
+    "paper": "2404.08471"
+  },
+  "https://arxiv.org/abs/2506.09985": {
+    "group": "论文与预印本",
+    "label": "V-JEPA 2",
+    "section": "从遮住一块图像，到比较多个动作的后果",
+    "chapters": [
+      "00",
+      "01"
+    ],
+    "paper": "2506.09985"
+  },
+  "https://arxiv.org/html/2603.14482v3#S3.T6": {
+    "group": "论文与预印本",
+    "label": "V-JEPA 2.1",
+    "section": "从遮住一块图像，到比较多个动作的后果",
+    "chapters": [
+      "00",
+      "01"
+    ],
+    "paper": "2603.14482"
+  },
+  "https://arxiv.org/pdf/2512.10942v2": {
+    "group": "论文与预印本",
+    "label": "视觉与语言",
+    "section": "从遮住一块图像，到比较多个动作的后果",
+    "chapters": [
+      "00",
+      "04"
+    ],
+    "paper": "2512.10942"
+  },
+  "https://github.com/labhamlet/SpeechJEPA": {
+    "group": "项目、源码与版本",
+    "label": "语音",
+    "section": "从遮住一块图像，到比较多个动作的后果",
+    "chapters": [
+      "00",
+      "04"
+    ]
+  },
+  "https://github.com/Ayumu-J-S/Point-JEPA": {
+    "group": "项目、源码与版本",
+    "label": "三维点云",
+    "section": "从遮住一块图像，到比较多个动作的后果",
+    "chapters": [
+      "00",
+      "04"
+    ]
+  },
+  "https://arxiv.org/html/2511.08544v3": {
+    "group": "论文与预印本",
+    "label": "LeJEPA",
+    "section": "能区分两种后果，仍可能输给直接复制当前特征",
+    "chapters": [
+      "00",
+      "02"
+    ],
+    "paper": "2511.08544"
+  },
+  "https://arxiv.org/pdf/2611.15082#page=4": {
+    "group": "论文与预印本",
+    "label": "独立的视频检索研究",
+    "section": "能区分两种后果，仍可能输给直接复制当前特征",
+    "chapters": [
+      "00",
+      "05"
+    ],
+    "paper": "2611.15082"
+  },
+  "https://github.com/aersent/aersent-sdk/blob/29f758cc48b2bd9254e33bc9d014b80dc024138c/README.zh-CN.md": {
+    "group": "项目、源码与版本",
+    "label": "Aersent 的公开说明",
+    "section": "从代码中找出 JEPA 究竟参与了哪一步",
+    "chapters": [
+      "00",
+      "03"
+    ]
+  },
+  "https://x.com/Aersent/status/2136161904632668327": {
+    "group": "讨论和变更记录",
+    "label": "作者回复",
+    "section": "从代码中找出 JEPA 究竟参与了哪一步",
+    "chapters": [
+      "00",
+      "03"
+    ]
+  },
+  "https://teapawt.net/Aersent/status/2136161904632668327": {
+    "group": "讨论和变更记录",
+    "label": "讨论镜像",
+    "section": "从代码中找出 JEPA 究竟参与了哪一步",
+    "chapters": [
+      "00",
+      "03"
+    ]
+  },
+  "https://arxiv.org/html/2506.09985v1": {
+    "group": "论文与预印本",
+    "label": "V-JEPA 2-AC",
+    "section": "一条时间线，四种实验",
+    "chapters": [
+      "01",
+      "03"
+    ],
+    "paper": "2506.09985"
+  },
+  "https://arxiv.org/html/2603.14482v3": {
+    "group": "论文与预印本",
+    "label": "V-JEPA 2.1",
+    "section": "一条时间线，四种实验",
+    "chapters": [
+      "01"
+    ],
+    "paper": "2603.14482"
+  },
+  "https://github.com/facebookresearch/vjepa2/tree/204698b45b3712590f06245fbfba32d3be539812": {
+    "group": "项目、源码与版本",
+    "label": "官方仓库的发布记录及权重表",
+    "section": "一条时间线，四种实验",
+    "chapters": [
+      "01"
+    ]
+  },
+  "https://arxiv.org/pdf/2301.08243": {
+    "group": "论文与预印本",
+    "label": "Assran 等的论文第 3 节及图 3",
+    "section": "2023　I-JEPA 从一张图学习空间关系",
+    "chapters": [
+      "01"
+    ],
+    "paper": "2301.08243"
+  },
+  "https://arxiv.org/pdf/2301.08243#page=5": {
+    "group": "论文与预印本",
+    "label": "论文表 1",
+    "section": "2023　I-JEPA 从一张图学习空间关系",
+    "chapters": [
+      "01"
+    ],
+    "paper": "2301.08243"
+  },
+  "https://arxiv.org/pdf/2404.08471#page=4": {
+    "group": "论文与预印本",
+    "label": "Bardes 等的第 3 节",
+    "section": "2024　V-JEPA 里的「预测」可能用到了同一时段的其他画面信息",
+    "chapters": [
+      "01"
+    ],
+    "paper": "2404.08471"
+  },
+  "https://github.com/facebookresearch/jepa/tree/51c59d518fc63c08464af6de585f78ac0c7ed4d5": {
+    "group": "项目、源码与版本",
+    "label": "官方模型与注意力探针表",
+    "section": "2024　V-JEPA 里的「预测」可能用到了同一时段的其他画面信息",
+    "chapters": [
+      "01"
+    ]
+  },
+  "https://arxiv.org/html/2506.09985v1#S2.T1": {
+    "group": "论文与预印本",
+    "label": "V-JEPA 2 的数据表 1",
+    "section": "第一阶段，扩大被动观察的范围",
+    "chapters": [
+      "01"
+    ],
+    "paper": "2506.09985"
+  },
+  "https://github.com/facebookresearch/vjepa2/blob/204698b45b3712590f06245fbfba32d3be539812/README.md#evaluation-attentive-probes": {
+    "group": "项目、源码与版本",
+    "label": "作者发布的探针结果",
+    "section": "第一阶段，扩大被动观察的范围",
+    "chapters": [
+      "01"
+    ]
+  },
+  "https://arxiv.org/html/2506.09985v1#S3": {
+    "group": "论文与预印本",
+    "label": "原文第 3 节与图 6",
+    "section": "第二阶段，让已执行动作进入训练记录",
+    "chapters": [
+      "01"
+    ],
+    "paper": "2506.09985"
+  },
+  "https://github.com/facebookresearch/vjepa2/blob/204698b45b3712590f06245fbfba32d3be539812/configs/train/vitg16/droid-256px-8f.yaml": {
+    "group": "项目、源码与版本",
+    "label": "官方 DROID 配置",
+    "section": "第二阶段，让已执行动作进入训练记录",
+    "chapters": [
+      "01"
+    ]
+  },
+  "https://arxiv.org/html/2506.09985v1#S4": {
+    "group": "论文与预印本",
+    "label": "原文第 4 节",
+    "section": "第三阶段，把预测转成决策",
+    "chapters": [
+      "01"
+    ],
+    "paper": "2506.09985"
+  },
+  "https://arxiv.org/html/2603.14482v3#S2": {
+    "group": "论文与预印本",
+    "label": "2.1 论文第 2 节",
+    "section": "2026　V-JEPA 2.1 为局部几何增加学习信号",
+    "chapters": [
+      "01"
+    ],
+    "paper": "2603.14482"
+  },
+  "https://arxiv.org/html/2603.14482v3#S2.E2": {
+    "group": "论文与预印本",
+    "label": "原文式 1 至 3",
+    "section": "2026　V-JEPA 2.1 为局部几何增加学习信号",
+    "chapters": [
+      "01"
+    ],
+    "paper": "2603.14482"
+  },
+  "https://arxiv.org/html/2603.14482v3#S2.T1": {
+    "group": "论文与预印本",
+    "label": "原论文表 1",
+    "section": "2026　V-JEPA 2.1 为局部几何增加学习信号",
+    "chapters": [
+      "01"
+    ],
+    "paper": "2603.14482"
+  },
+  "https://arxiv.org/html/2603.14482v3#S3.T4": {
+    "group": "论文与预印本",
+    "label": "原文表 4",
+    "section": "2026　V-JEPA 2.1 为局部几何增加学习信号",
+    "chapters": [
+      "01"
+    ],
+    "paper": "2603.14482"
+  },
+  "https://arxiv.org/html/2603.14482v3#S3.T5": {
+    "group": "论文与预印本",
+    "label": "表 5",
+    "section": "2026　V-JEPA 2.1 为局部几何增加学习信号",
+    "chapters": [
+      "01"
+    ],
+    "paper": "2603.14482"
+  },
+  "https://arxiv.org/html/2603.14482v3#S3.T7": {
+    "group": "论文与预印本",
+    "label": "表 7 的地面机器人导航",
+    "section": "2026　V-JEPA 2.1 为局部几何增加学习信号",
+    "chapters": [
+      "01"
+    ],
+    "paper": "2603.14482"
+  },
+  "https://github.com/facebookresearch/ijepa/blob/52c1ae95d05f743e000e8f10a1f3a79b10cff048/README.md#pretrained-models": {
+    "group": "项目、源码与版本",
+    "label": "官方权重表",
+    "section": "获得源码、模型与权重",
+    "chapters": [
+      "01"
+    ]
+  },
+  "https://github.com/facebookresearch/ijepa/blob/52c1ae95d05f743e000e8f10a1f3a79b10cff048/LICENSE": {
+    "group": "项目、源码与版本",
+    "label": "仓库许可 CC BY-NC 4.0",
+    "section": "获得源码、模型与权重",
+    "chapters": [
+      "01"
+    ]
+  },
+  "https://github.com/facebookresearch/jepa/blob/51c59d518fc63c08464af6de585f78ac0c7ed4d5/README.md#pretrained-models": {
+    "group": "项目、源码与版本",
+    "label": "视频主干与探针",
+    "section": "获得源码、模型与权重",
+    "chapters": [
+      "01"
+    ]
+  },
+  "https://github.com/facebookresearch/jepa/blob/51c59d518fc63c08464af6de585f78ac0c7ed4d5/LICENSE": {
+    "group": "项目、源码与版本",
+    "label": "仓库许可 CC BY-NC 4.0",
+    "section": "获得源码、模型与权重",
+    "chapters": [
+      "01"
+    ]
+  },
+  "https://huggingface.co/collections/facebook/v-jepa-2-6841bad8413014e185b497a6": {
+    "group": "模型库与数据卡",
+    "label": "Meta 发布的 Hugging Face 模型集合",
+    "section": "获得源码、模型与权重",
+    "chapters": [
+      "01"
+    ]
+  },
+  "https://huggingface.co/facebook/vjepa2-vitl-fpc64-256": {
+    "group": "模型库与数据卡",
+    "label": "L 模型卡标注 MIT",
+    "section": "获得源码、模型与权重",
+    "chapters": [
+      "01"
+    ]
+  },
+  "https://github.com/facebookresearch/vjepa2/blob/204698b45b3712590f06245fbfba32d3be539812/README.md#pretrained-action-conditioned-backbone-via-pytorch-hub": {
+    "group": "项目、源码与版本",
+    "label": "动作条件权重与配置",
+    "section": "获得源码、模型与权重",
+    "chapters": [
+      "01"
+    ]
+  },
+  "https://github.com/facebookresearch/vjepa2/blob/204698b45b3712590f06245fbfba32d3be539812/notebooks/energy_landscape_example.ipynb": {
+    "group": "项目、源码与版本",
+    "label": "能量曲面示例",
+    "section": "获得源码、模型与权重",
+    "chapters": [
+      "01"
+    ]
+  },
+  "https://github.com/facebookresearch/vjepa2/blob/204698b45b3712590f06245fbfba32d3be539812/README.md#v-jepa-21-pretrained-checkpoints": {
+    "group": "项目、源码与版本",
+    "label": "官方权重表",
+    "section": "获得源码、模型与权重",
+    "chapters": [
+      "01"
+    ]
+  },
+  "https://github.com/facebookresearch/vjepa2/blob/204698b45b3712590f06245fbfba32d3be539812/src/hub/backbones.py": {
+    "group": "项目、源码与版本",
+    "label": "加载函数",
+    "section": "获得源码、模型与权重",
+    "chapters": [
+      "01"
+    ]
+  },
+  "https://github.com/facebookresearch/vjepa2/blob/204698b45b3712590f06245fbfba32d3be539812/README.md#license": {
+    "group": "项目、源码与版本",
+    "label": "2 系列许可说明",
+    "section": "获得源码、模型与权重",
+    "chapters": [
+      "01"
+    ]
+  },
+  "https://huggingface.co/docs/transformers/en/model_doc/vjepa2": {
+    "group": "模型库与数据卡",
+    "label": "Transformers 的 V-JEPA 2 文档",
+    "section": "最小加载示例",
+    "chapters": [
+      "01"
+    ]
+  },
+  "https://arxiv.org/abs/2603.20111": {
+    "group": "论文与预印本",
+    "label": "Var-JEPA",
+    "section": "1　把 JEPA 写成一个能量函数",
+    "chapters": [
+      "02"
+    ],
+    "paper": "2603.20111"
+  },
+  "https://arxiv.org/abs/2006.07733": {
+    "group": "论文与预印本",
+    "label": "BYOL，2020",
+    "section": "2　哪些技术早于 I-JEPA",
+    "chapters": [
+      "02"
+    ],
+    "paper": "2006.07733"
+  },
+  "https://arxiv.org/abs/2011.10566": {
+    "group": "论文与预印本",
+    "label": "SimSiam，2020 预印本",
+    "section": "2　哪些技术早于 I-JEPA",
+    "chapters": [
+      "02"
+    ],
+    "paper": "2011.10566"
+  },
+  "https://arxiv.org/abs/2105.04906": {
+    "group": "论文与预印本",
+    "label": "VICReg，2021 预印本",
+    "section": "2　哪些技术早于 I-JEPA",
+    "chapters": [
+      "02"
+    ],
+    "paper": "2105.04906"
+  },
+  "https://arxiv.org/abs/2202.03555": {
+    "group": "论文与预印本",
+    "label": "data2vec，2022",
+    "section": "2　哪些技术早于 I-JEPA",
+    "chapters": [
+      "02"
+    ],
+    "paper": "2202.03555"
+  },
+  "https://arxiv.org/abs/2511.08544": {
+    "group": "论文与预印本",
+    "label": "LeJEPA，2025",
+    "section": "2　哪些技术早于 I-JEPA",
+    "chapters": [
+      "02",
+      "05"
+    ],
+    "paper": "2511.08544"
+  },
+  "https://arxiv.org/abs/2102.06810": {
+    "group": "论文与预印本",
+    "label": "Tian 等的线性动力学分析",
+    "section": "3　平方误差奖励的是可预测性",
+    "chapters": [
+      "02"
+    ],
+    "paper": "2102.06810"
+  },
+  "https://github.com/lucas-maes/le-wm/blob/8edfeb336732b5f3ce7b8b210d0ba370a09e2cac/module.py": {
+    "group": "项目、源码与版本",
+    "label": "LeWorldModel",
+    "section": "5　逐项复核本项目的 SIGReg",
+    "chapters": [
+      "02"
+    ]
+  },
+  "https://arxiv.org/abs/2407.03475": {
+    "group": "论文与预印本",
+    "label": "How JEPA Avoids Noisy Features，2024",
+    "section": "6　哪些理论结果可以支持或反驳更强的结论",
+    "chapters": [
+      "02"
+    ],
+    "paper": "2407.03475"
+  },
+  "https://arxiv.org/abs/2610.02344": {
+    "group": "论文与预印本",
+    "label": "Drive vs. Decay，2026 年 10 月",
+    "section": "6　哪些理论结果可以支持或反驳更强的结论",
+    "chapters": [
+      "02"
+    ],
+    "paper": "2610.02344"
+  },
+  "https://arxiv.org/abs/2611.31216": {
+    "group": "论文与预印本",
+    "label": "LeJEPA Features Are Not Isotropic, and Should Not Be，2026 年 11 月",
+    "section": "6　哪些理论结果可以支持或反驳更强的结论",
+    "chapters": [
+      "02"
+    ],
+    "paper": "2611.31216"
+  },
+  "https://arxiv.org/html/2606.27014v2": {
+    "group": "论文与预印本",
+    "label": "A Generalization Theory for JEPA-Based World Models，2026 年 9 月修订",
+    "section": "6　哪些理论结果可以支持或反驳更强的结论",
+    "chapters": [
+      "02"
+    ],
+    "paper": "2606.27014"
+  },
+  "https://arxiv.org/pdf/2612.26987#page=3": {
+    "group": "论文与预印本",
+    "label": "2026 年 12 月 16 日预印本",
+    "section": "一个保留背景、丢掉目标的反例",
+    "chapters": [
+      "02"
+    ],
+    "paper": "2612.26987"
+  },
+  "https://x.com/Aersent/status/2136126391687250148": {
+    "group": "讨论和变更记录",
+    "label": "Aersent 演示原帖",
+    "section": "1　先核对 Aer-JEPA 18M 的证据",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://x.com/ylecun/status/2136312689697685583": {
+    "group": "讨论和变更记录",
+    "label": "指向 SkyJEPA 论文",
+    "section": "1　先核对 Aer-JEPA 18M 的证据",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://teapawt.net/Aersent/status/2136126391687250148": {
+    "group": "讨论和变更记录",
+    "label": "公开讨论镜像",
+    "section": "1　先核对 Aer-JEPA 18M 的证据",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://x.com/Aersent/status/2136179078671781942": {
+    "group": "讨论和变更记录",
+    "label": "原回复",
+    "section": "1　先核对 Aer-JEPA 18M 的证据",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://teapawt.net/Aersent/status/2136179078671781942": {
+    "group": "讨论和变更记录",
+    "label": "镜像",
+    "section": "1　先核对 Aer-JEPA 18M 的证据",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://x.com/Aersent/status/2136325968876970361": {
+    "group": "讨论和变更记录",
+    "label": "作者说明",
+    "section": "1　先核对 Aer-JEPA 18M 的证据",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://teapawt.net/Aersent/status/2136325968876970361": {
+    "group": "讨论和变更记录",
+    "label": "镜像",
+    "section": "1　先核对 Aer-JEPA 18M 的证据",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://arxiv.org/html/2603.19312v3": {
+    "group": "论文与预印本",
+    "label": "LeWorldModel 第 3.2 节",
+    "section": "2　从预测损失到规划，还差一个目标函数",
+    "chapters": [
+      "03",
+      "05"
+    ],
+    "paper": "2603.19312"
+  },
+  "https://arxiv.org/html/2411.04983v2": {
+    "group": "论文与预印本",
+    "label": "DINO-WM 原文第 3、4 节",
+    "section": "DINO-WM　冻结视觉表征，保留空间信息",
+    "chapters": [
+      "03"
+    ],
+    "paper": "2411.04983"
+  },
+  "https://github.com/gaoyuezhou/dino_wm": {
+    "group": "项目、源码与版本",
+    "label": "作者仓库",
+    "section": "DINO-WM　冻结视觉表征，保留空间信息",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://droid-dataset.github.io/": {
+    "group": "研究机构、项目页及其他",
+    "label": "DROID",
+    "section": "V-JEPA 2-AC　让机械臂在候选动作之间选择",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://arxiv.org/abs/2512.24497": {
+    "group": "论文与预印本",
+    "label": "Terver 等的研究",
+    "section": "JEPA-WMs　把模型与规划器放进同一套评估",
+    "chapters": [
+      "03"
+    ],
+    "paper": "2512.24497"
+  },
+  "https://github.com/facebookresearch/jepa-wms": {
+    "group": "项目、源码与版本",
+    "label": "FAIR 代码库",
+    "section": "JEPA-WMs　把模型与规划器放进同一套评估",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://huggingface.co/facebook/jepa-wms": {
+    "group": "模型库与数据卡",
+    "label": "模型卡",
+    "section": "JEPA-WMs　把模型与规划器放进同一套评估",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://github.com/lucas-maes/le-wm": {
+    "group": "项目、源码与版本",
+    "label": "LeWM 源码与复现说明",
+    "section": "LeWorldModel　从像素端到端训练紧凑表征",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://huggingface.co/quentinll/lewm-pusht": {
+    "group": "模型库与数据卡",
+    "label": "Push-T 权重",
+    "section": "LeWorldModel　从像素端到端训练紧凑表征",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://huggingface.co/datasets/quentinll/lewm-pusht": {
+    "group": "模型库与数据卡",
+    "label": "数据",
+    "section": "LeWorldModel　从像素端到端训练紧凑表征",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://arxiv.org/html/2606.23444v1": {
+    "group": "论文与预印本",
+    "label": "SkyJEPA",
+    "section": "4　无人机项目各自证明了什么",
+    "chapters": [
+      "03"
+    ],
+    "paper": "2606.23444"
+  },
+  "https://github.com/arplaboratory/SkyJEPA": {
+    "group": "项目、源码与版本",
+    "label": "作者仓库",
+    "section": "4　无人机项目各自证明了什么",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://github.com/ylee-sling/Aero-VPA": {
+    "group": "项目、源码与版本",
+    "label": "Aero-VPA",
+    "section": "4　无人机项目各自证明了什么",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://huggingface.co/ylee-sling/aero-vpa": {
+    "group": "模型库与数据卡",
+    "label": "模型卡",
+    "section": "4　无人机项目各自证明了什么",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://huggingface.co/datasets/ylee-sling/aero-vpa-benchmark": {
+    "group": "模型库与数据卡",
+    "label": "实测记录集",
+    "section": "4　无人机项目各自证明了什么",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://arxiv.org/abs/2609.33148": {
+    "group": "论文与预印本",
+    "label": "DroneWAM",
+    "section": "4　无人机项目各自证明了什么",
+    "chapters": [
+      "03"
+    ],
+    "paper": "2609.33148"
+  },
+  "https://github.com/1e12Leon/DroneWAM": {
+    "group": "项目、源码与版本",
+    "label": "仓库",
+    "section": "4　无人机项目各自证明了什么",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://arxiv.org/abs/2611.20593": {
+    "group": "论文与预印本",
+    "label": "JEPTERA",
+    "section": "4　无人机项目各自证明了什么",
+    "chapters": [
+      "03"
+    ],
+    "paper": "2611.20593"
+  },
+  "https://arxiv.org/abs/2610.06805": {
+    "group": "论文与预印本",
+    "label": "H-JEPA",
+    "section": "5　2026 年后续进展怎样改变实验设计",
+    "chapters": [
+      "03"
+    ],
+    "paper": "2610.06805"
+  },
+  "https://github.com/kevinghst/H-JEPA": {
+    "group": "项目、源码与版本",
+    "label": "源码和评估任务",
+    "section": "5　2026 年后续进展怎样改变实验设计",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://arxiv.org/abs/2610.23896": {
+    "group": "论文与预印本",
+    "label": "InJepa",
+    "section": "5　2026 年后续进展怎样改变实验设计",
+    "chapters": [
+      "03"
+    ],
+    "paper": "2610.23896"
+  },
+  "https://github.com/zhuxun132/InJepa": {
+    "group": "项目、源码与版本",
+    "label": "Clean150 任务与 E12 检查点",
+    "section": "5　2026 年后续进展怎样改变实验设计",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://arxiv.org/abs/2612.06637": {
+    "group": "论文与预印本",
+    "label": "Frozen Eyes",
+    "section": "5　2026 年后续进展怎样改变实验设计",
+    "chapters": [
+      "03"
+    ],
+    "paper": "2612.06637"
+  },
+  "https://arxiv.org/abs/2612.01869": {
+    "group": "论文与预印本",
+    "label": "学习 LeWM 目标度量",
+    "section": "5　2026 年后续进展怎样改变实验设计",
+    "chapters": [
+      "03"
+    ],
+    "paper": "2612.01869"
+  },
+  "https://arxiv.org/abs/2611.41001": {
+    "group": "论文与预印本",
+    "label": "Measuring the Planner",
+    "section": "5　2026 年后续进展怎样改变实验设计",
+    "chapters": [
+      "03"
+    ],
+    "paper": "2611.41001"
+  },
+  "https://arxiv.org/abs/2612.32755": {
+    "group": "论文与预印本",
+    "label": "How World Models Misjudge Actions",
+    "section": "5　2026 年后续进展怎样改变实验设计",
+    "chapters": [
+      "03"
+    ],
+    "paper": "2612.32755"
+  },
+  "https://github.com/lucas-maes/le-wm/issues/13": {
+    "group": "讨论和变更记录",
+    "label": "LeWM Issue 13",
+    "section": "6　社区复现记录与最小检验",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://github.com/lucas-maes/le-wm/issues/62": {
+    "group": "讨论和变更记录",
+    "label": "LeWM Issue 62",
+    "section": "6　社区复现记录与最小检验",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://github.com/facebookresearch/vjepa2/issues/169": {
+    "group": "讨论和变更记录",
+    "label": "V-JEPA 2 Issue 169",
+    "section": "6　社区复现记录与最小检验",
+    "chapters": [
+      "03"
+    ]
+  },
+  "https://arxiv.org/abs/2512.10942": {
+    "group": "论文与预印本",
+    "label": "VL-JEPA",
+    "section": "1　先区分三种跨模态任务",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2512.10942"
+  },
+  "https://proceedings.mlr.press/v162/baevski22a.html": {
+    "group": "论文与预印本",
+    "label": "Baevski 等的 data2vec，ICML 2022",
+    "section": "1　先区分三种跨模态任务",
+    "chapters": [
+      "04"
+    ]
+  },
+  "https://arxiv.org/pdf/2512.10942v2#page=3": {
+    "group": "论文与预印本",
+    "label": "论文第 2 节",
+    "section": "VL-JEPA 的输入、训练和推理",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2512.10942"
+  },
+  "https://arxiv.org/pdf/2512.10942v2#page=7": {
+    "group": "论文与预印本",
+    "label": "第 4.5 节，嵌入预测与逐词生成",
+    "section": "三个容易读错的数字",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2512.10942"
+  },
+  "https://arxiv.org/pdf/2512.10942v2#page=6": {
+    "group": "论文与预印本",
+    "label": "表 3，WorldPrediction-WM",
+    "section": "三个容易读错的数字",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2512.10942"
+  },
+  "https://arxiv.org/pdf/2512.10942v2#page=8": {
+    "group": "论文与预印本",
+    "label": "图 4，EgoExo4D 选择性解码",
+    "section": "三个容易读错的数字",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2512.10942"
+  },
+  "https://github.com/dion-jy/open-vljepa": {
+    "group": "项目、源码与版本",
+    "label": "社区实现 Open-VLJEPA",
+    "section": "三个容易读错的数字",
+    "chapters": [
+      "04"
+    ]
+  },
+  "https://huggingface.co/cun-bjy/open-vljepa": {
+    "group": "模型库与数据卡",
+    "label": "对应检查点",
+    "section": "三个容易读错的数字",
+    "chapters": [
+      "04"
+    ]
+  },
+  "https://arxiv.org/abs/2607.00784": {
+    "group": "论文与预印本",
+    "label": "LeVLJEPA 论文",
+    "section": "LeVLJEPA 与 U-JEPA 的两种做法",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2607.00784"
+  },
+  "https://github.com/MLO-lab/LeVLJEPA": {
+    "group": "项目、源码与版本",
+    "label": "作者代码及实验表",
+    "section": "LeVLJEPA 与 U-JEPA 的两种做法",
+    "chapters": [
+      "04"
+    ]
+  },
+  "https://huggingface.co/lukaskuhn/LeVLJEPA-ViT-B-DataComp-200k": {
+    "group": "模型库与数据卡",
+    "label": "公开 ViT-B/16 与文本权重",
+    "section": "LeVLJEPA 与 U-JEPA 的两种做法",
+    "chapters": [
+      "04"
+    ]
+  },
+  "https://github.com/MLO-lab/LeVLJEPA#results": {
+    "group": "项目、源码与版本",
+    "label": "相同仓库的对照实验",
+    "section": "LeVLJEPA 与 U-JEPA 的两种做法",
+    "chapters": [
+      "04"
+    ]
+  },
+  "https://arxiv.org/abs/2611.41048": {
+    "group": "论文与预印本",
+    "label": "U-JEPA，2026 年 12 月修订的预印本",
+    "section": "LeVLJEPA 与 U-JEPA 的两种做法",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2611.41048"
+  },
+  "https://arxiv.org/pdf/2611.41048#page=4": {
+    "group": "论文与预印本",
+    "label": "原文表 1 和公式 3–5",
+    "section": "LeVLJEPA 与 U-JEPA 的两种做法",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2611.41048"
+  },
+  "https://arxiv.org/pdf/2509.14252v2#page=3": {
+    "group": "论文与预印本",
+    "label": "LLM-JEPA 论文公式 2",
+    "section": "3　语言中有多个正确答案怎么办",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2509.14252"
+  },
+  "https://github.com/galilai-group/llm-jepa": {
+    "group": "项目、源码与版本",
+    "label": "作者实现",
+    "section": "3　语言中有多个正确答案怎么办",
+    "chapters": [
+      "04"
+    ]
+  },
+  "https://arxiv.org/pdf/2509.14252v2#page=6": {
+    "group": "论文与预印本",
+    "label": "论文表 2",
+    "section": "3　语言中有多个正确答案怎么办",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2509.14252"
+  },
+  "https://github.com/alrahit/LLM-JEPA#results-summary": {
+    "group": "项目、源码与版本",
+    "label": "社区项目 alrahit/LLM-JEPA",
+    "section": "3　语言中有多个正确答案怎么办",
+    "chapters": [
+      "04"
+    ]
+  },
+  "https://arxiv.org/abs/2607.23531": {
+    "group": "论文与预印本",
+    "label": "The JEPA Paradox in Language",
+    "section": "3　语言中有多个正确答案怎么办",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2607.23531"
+  },
+  "https://arxiv.org/pdf/2610.39302#page=3": {
+    "group": "论文与预印本",
+    "label": "Proving and Improving the Platonic Representation Hypothesis with JEPAs 的定理 1、命题 1",
+    "section": "3　语言中有多个正确答案怎么办",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2610.39302"
+  },
+  "https://arxiv.org/abs/2311.15830": {
+    "group": "论文与预印本",
+    "label": "A-JEPA，2023",
+    "section": "4　声音、语音和视听联合学习",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2311.15830"
+  },
+  "https://arxiv.org/pdf/2507.02915#page=4": {
+    "group": "论文与预印本",
+    "label": "Audio-JEPA，ICME 2025 论文表 II、III",
+    "section": "4　声音、语音和视听联合学习",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2507.02915"
+  },
+  "https://github.com/LudovicTuncay/Audio-JEPA": {
+    "group": "项目、源码与版本",
+    "label": "作者代码",
+    "section": "4　声音、语音和视听联合学习",
+    "chapters": [
+      "04"
+    ]
+  },
+  "https://huggingface.co/labhamlet/speech-jepa-base": {
+    "group": "模型库与数据卡",
+    "label": "基础权重",
+    "section": "4　声音、语音和视听联合学习",
+    "chapters": [
+      "04"
+    ]
+  },
+  "https://huggingface.co/labhamlet/speech-jepa-base-asr-100h": {
+    "group": "模型库与数据卡",
+    "label": "加入连接时序分类（CTC）的 100 小时微调版",
+    "section": "4　声音、语音和视听联合学习",
+    "chapters": [
+      "04"
+    ]
+  },
+  "https://arxiv.org/abs/2609.37798": {
+    "group": "论文与预印本",
+    "label": "GLaS-JEPA 预印本",
+    "section": "4　声音、语音和视听联合学习",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2609.37798"
+  },
+  "https://arxiv.org/abs/2606.25225": {
+    "group": "论文与预印本",
+    "label": "MJEPA",
+    "section": "两路输入应该保留多少共同信息",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2606.25225"
+  },
+  "https://arxiv.org/abs/2607.15295": {
+    "group": "论文与预印本",
+    "label": "AV-JEPA",
+    "section": "两路输入应该保留多少共同信息",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2607.15295"
+  },
+  "https://arxiv.org/abs/2609.34407": {
+    "group": "论文与预印本",
+    "label": "JELAR",
+    "section": "两路输入应该保留多少共同信息",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2609.34407"
+  },
+  "https://arxiv.org/pdf/2610.24681#page=3": {
+    "group": "论文与预印本",
+    "label": "MM-LeJEPA 图 2",
+    "section": "两路输入应该保留多少共同信息",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2610.24681"
+  },
+  "https://arxiv.org/pdf/2509.25449#page=4": {
+    "group": "论文与预印本",
+    "label": "TS-JEPA 论文",
+    "section": "5　时间、点云、图和科学观测",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2509.25449"
+  },
+  "https://github.com/Sennadir/TS_JEPA": {
+    "group": "项目、源码与版本",
+    "label": "代码",
+    "section": "5　时间、点云、图和科学观测",
+    "chapters": [
+      "04"
+    ]
+  },
+  "https://arxiv.org/abs/2404.16432": {
+    "group": "论文与预印本",
+    "label": "Point-JEPA",
+    "section": "5　时间、点云、图和科学观测",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2404.16432"
+  },
+  "https://arxiv.org/abs/2608.04381": {
+    "group": "论文与预印本",
+    "label": "NodeJEPA",
+    "section": "5　时间、点云、图和科学观测",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2608.04381"
+  },
+  "https://github.com/OliverZ-dot/Node-Jepa": {
+    "group": "项目、源码与版本",
+    "label": "代码及坍塌检查脚本",
+    "section": "5　时间、点云、图和科学观测",
+    "chapters": [
+      "04"
+    ]
+  },
+  "https://arxiv.org/abs/2412.14123": {
+    "group": "论文与预印本",
+    "label": "AnySat",
+    "section": "5　时间、点云、图和科学观测",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2412.14123"
+  },
+  "https://gastruc.github.io/anysat": {
+    "group": "研究机构、项目页及其他",
+    "label": "项目页",
+    "section": "5　时间、点云、图和科学观测",
+    "chapters": [
+      "04"
+    ]
+  },
+  "https://github.com/gastruc/AnySat": {
+    "group": "项目、源码与版本",
+    "label": "训练和模型入口",
+    "section": "5　时间、点云、图和科学观测",
+    "chapters": [
+      "04"
+    ]
+  },
+  "https://arxiv.org/abs/2608.00114": {
+    "group": "论文与预印本",
+    "label": "EEG-JEPA",
+    "section": "5　时间、点云、图和科学观测",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2608.00114"
+  },
+  "https://github.com/SWF-hao/EEG-JEPA-official": {
+    "group": "项目、源码与版本",
+    "label": "作者代码",
+    "section": "5　时间、点云、图和科学观测",
+    "chapters": [
+      "04"
+    ]
+  },
+  "https://arxiv.org/abs/2606.14813": {
+    "group": "论文与预印本",
+    "label": "JetParticle-JEPA",
+    "section": "5　时间、点云、图和科学观测",
+    "chapters": [
+      "04"
+    ],
+    "paper": "2606.14813"
+  },
+  "https://arxiv.org/pdf/2502.11831#page=4": {
+    "group": "论文与预印本",
+    "label": "Garrido 等的原始研究",
+    "section": "1　“感到意外”和理解物理规律相隔多远",
+    "chapters": [
+      "05"
+    ],
+    "paper": "2502.11831"
+  },
+  "https://github.com/facebookresearch/jepa-intuitive-physics": {
+    "group": "项目、源码与版本",
+    "label": "官方复现库",
+    "section": "1　“感到意外”和理解物理规律相隔多远",
+    "chapters": [
+      "05"
+    ]
+  },
+  "https://2026.visionsciences.org/presentation/?id=3631": {
+    "group": "研究机构、项目页及其他",
+    "label": "Hu、Kanwisher 与 Pramod 的 VSS 2026 会议摘要",
+    "section": "1　“感到意外”和理解物理规律相隔多远",
+    "chapters": [
+      "05"
+    ]
+  },
+  "https://github.com/facebookresearch/IntPhys2": {
+    "group": "项目、源码与版本",
+    "label": "更复杂的 IntPhys 2 基准与评测代码",
+    "section": "1　“感到意外”和理解物理规律相隔多远",
+    "chapters": [
+      "05"
+    ]
+  },
+  "https://arxiv.org/pdf/2512.06232#page=3": {
+    "group": "论文与预印本",
+    "label": "Su 等的研究第 3 节",
+    "section": "1　“感到意外”和理解物理规律相隔多远",
+    "chapters": [
+      "05"
+    ],
+    "paper": "2512.06232"
+  },
+  "https://arxiv.org/pdf/2611.15082#page=3": {
+    "group": "论文与预印本",
+    "label": "Maheshwari 的未来片段检索实验",
+    "section": "2　拿掉预测器，保留同一双“眼睛”",
+    "chapters": [
+      "05"
+    ],
+    "paper": "2611.15082"
+  },
+  "https://arxiv.org/pdf/2611.39709#page=3": {
+    "group": "论文与预印本",
+    "label": "Surazhsky 等的持续性基准分析，式 2–3",
+    "section": "2　拿掉预测器，保留同一双“眼睛”",
+    "chapters": [
+      "05"
+    ],
+    "paper": "2611.39709"
+  },
+  "https://arxiv.org/pdf/2608.10145#page=11": {
+    "group": "论文与预印本",
+    "label": "Singh 的独立复现论文第 4.2 节",
+    "section": "3　独立复现中的版本差异，TwoRoom 的 84% 和 8%",
+    "chapters": [
+      "05"
+    ],
+    "paper": "2608.10145"
+  },
+  "https://github.com/joyjeet-singh/tinylab": {
+    "group": "项目、源码与版本",
+    "label": "源码",
+    "section": "3　独立复现中的版本差异，TwoRoom 的 84% 和 8%",
+    "chapters": [
+      "05"
+    ]
+  },
+  "https://arxiv.org/html/2603.19312v1": {
+    "group": "论文与预印本",
+    "label": "第一版",
+    "section": "3　独立复现中的版本差异，TwoRoom 的 84% 和 8%",
+    "chapters": [
+      "05"
+    ],
+    "paper": "2603.19312"
+  },
+  "https://arxiv.org/html/2603.19312v2": {
+    "group": "论文与预印本",
+    "label": "第二版",
+    "section": "3　独立复现中的版本差异，TwoRoom 的 84% 和 8%",
+    "chapters": [
+      "05"
+    ],
+    "paper": "2603.19312"
+  },
+  "https://github.com/lucas-maes/le-wm/blob/main/config/eval/tworoom.yaml": {
+    "group": "项目、源码与版本",
+    "label": "作者的评测配置",
+    "section": "3　独立复现中的版本差异，TwoRoom 的 84% 和 8%",
+    "chapters": [
+      "05"
+    ]
+  },
+  "https://arxiv.org/pdf/2608.10145#page=12": {
+    "group": "论文与预印本",
+    "label": "复现论文正文第 12 页",
+    "section": "3　独立复现中的版本差异，TwoRoom 的 84% 和 8%",
+    "chapters": [
+      "05"
+    ],
+    "paper": "2608.10145"
+  },
+  "https://arxiv.org/pdf/2608.10145#page=4": {
+    "group": "论文与预印本",
+    "label": "复现者自行训练的模型",
+    "section": "3　独立复现中的版本差异，TwoRoom 的 84% 和 8%",
+    "chapters": [
+      "05"
+    ],
+    "paper": "2608.10145"
+  },
+  "https://arxiv.org/pdf/2606.07687v2#page=6": {
+    "group": "论文与预印本",
+    "label": "Yeom 等的论文表 2",
+    "section": "4　能读出动作、能预测结果、能完成任务",
+    "chapters": [
+      "05"
+    ],
+    "paper": "2606.07687"
+  },
+  "https://github.com/k1seul/corl2026-action-relevant-latents": {
+    "group": "项目、源码与版本",
+    "label": "复现实验代码",
+    "section": "4　能读出动作、能预测结果、能完成任务",
+    "chapters": [
+      "05"
+    ]
+  },
+  "https://arxiv.org/pdf/2609.39235#page=6": {
+    "group": "论文与预印本",
+    "label": "Alrasheed 等第 5.5 节",
+    "section": "4　能读出动作、能预测结果、能完成任务",
+    "chapters": [
+      "05"
+    ],
+    "paper": "2609.39235"
+  },
+  "https://arxiv.org/pdf/2612.33834#page=5": {
+    "group": "论文与预印本",
+    "label": "Jin 等 2026 年 12 月 21 日发布的预印本表 1",
+    "section": "4　能读出动作、能预测结果、能完成任务",
+    "chapters": [
+      "05"
+    ],
+    "paper": "2612.33834"
+  },
+  "https://arxiv.org/pdf/2611.31216#page=2": {
+    "group": "论文与预印本",
+    "label": "Das 和 Chaudhari 的预印本",
+    "section": "5　正则化能防止坍塌，能否保住有用的线索",
+    "chapters": [
+      "05"
+    ],
+    "paper": "2611.31216"
+  },
+  "https://arxiv.org/abs/2612.16728": {
+    "group": "论文与预印本",
+    "label": "Kappiyath 等的特征抑制研究",
+    "section": "5　正则化能防止坍塌，能否保住有用的线索",
+    "chapters": [
+      "05"
+    ],
+    "paper": "2612.16728"
+  },
+  "https://news.ycombinator.com/item?id=44248165": {
+    "group": "讨论和变更记录",
+    "label": "Hacker News 的 V-JEPA 2 发布讨论",
+    "section": "6　社区究竟在争论什么",
+    "chapters": [
+      "05"
+    ]
+  },
+  "https://news.ycombinator.com/item?id=44249128": {
+    "group": "讨论和变更记录",
+    "label": "ricardobeat 的回复",
+    "section": "6　社区究竟在争论什么",
+    "chapters": [
+      "05"
+    ]
+  },
+  "https://news.ycombinator.com/item?id=50488606": {
+    "group": "讨论和变更记录",
+    "label": "robotresearcher 在 Push-T 实验讨论中的留言",
+    "section": "6　社区究竟在争论什么",
+    "chapters": [
+      "05"
+    ]
+  },
+  "https://github.com/facebookresearch/vjepa2/issues/155": {
+    "group": "讨论和变更记录",
+    "label": "V-JEPA 2 仓库议题 155",
+    "section": "6　社区究竟在争论什么",
+    "chapters": [
+      "05"
+    ]
+  },
+  "https://github.com/shentonyan/RoomFlight-JEPA/tree/f499b7527dfa2b14b0d02b21d790f76dcb5dc883": {
+    "group": "项目、源码与版本",
+    "label": "原始实验版本",
+    "section": "RoomFlight 的三个问题，选对门、预测得准、飞得过去",
+    "chapters": [
+      "06"
+    ]
+  }
+}

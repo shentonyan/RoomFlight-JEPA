@@ -239,6 +239,7 @@ function select(index){
   $('result').textContent=reasonNames[episode.reason]||(episode.success?'成功':'未完成');
   $('result').className='result '+(episode.success?'ok':'fail');
   $('audioBtn').disabled=!episode.wav;
+  $('audioBtn').style.display=episode.wav?'':'none';
   if(episode.wav)audio.src=episode.wav;else audio.removeAttribute('src');
   $('audioLabel').textContent='播放合成语音';
   drawRooms();show(0);updatePhase();

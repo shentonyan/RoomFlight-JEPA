@@ -99,6 +99,8 @@ def evaluate(args):
             print(path.name,kind,len(rows),[sum(r['reason']==j for r in rows) for j in ('success','collision','wrong','timeout')],round(time.perf_counter()-t,2),flush=True)
 
 def speech(opt):
+    if sys.platform != 'win32':
+        raise RuntimeError('Speech needs Windows and the zh-CN desktop recognizer. Use --intent lit or --intent dark on any platform.')
     cmd=['powershell.exe','-NoProfile','-NonInteractive','-File',str(ROOT/'voice'/'voice.ps1')]+opt
     proc=subprocess.run(cmd,stdout=subprocess.PIPE,check=False)
     msg=json.loads(proc.stdout.decode('utf-8-sig'))
@@ -106,11 +108,20 @@ def speech(opt):
     return msg
 
 def replay(args):
-    run_folder(args.output)
-    if args.mic: sources=[None]
+    output=run_folder(args.output)
+    if output.suffix.lower() != '.html' or output in {
+        ROOT/'template.html', ROOT/'demos/RoomFlight.html', ROOT/'demos/RoomFlight-Compare.html'
+    }:
+        raise ValueError('Use a new HTML filename, e.g. runs/replay.html')
+    output.parent.mkdir(parents=True,exist_ok=True)
+    voices=[]
+    if args.intent:
+        sources=[]
+        voices.append(dict(goal=args.intent, text='飞进亮灯的房间' if args.intent=='lit' else '飞进关灯的房间',
+                           confidence=None, wav=''))
+    elif args.mic: sources=[None]
     elif args.wav: sources=[args.wav]
     else: sources=[ROOT/'voice'/(j+'.wav') for j in (['lit'] if args.compare else ['lit','dark'])]
-    voices=[]
     for src in sources:
         voice=speech(['-Mic'] if src is None else ['-Wav',str(Path(src).resolve())])
         voice['wav']='' if src is None else 'data:audio/wav;base64,'+base64.b64encode(Path(src).read_bytes()).decode()
@@ -119,7 +130,7 @@ def replay(args):
     cases=scenario(48,args.condition)
     samples=[]
     for v in voices:
-        row=cases[4*args.layout+int(v['goal']=='lit')].copy()
+        row=cases[4*args.layout+2*int(args.left_lit)+int(v['goal']=='lit')].copy()
         samples.append(row)
     episodes=[]
     for path in ([args.checkpoint,args.compare] if args.compare else [args.checkpoint]):
@@ -134,10 +145,13 @@ def replay(args):
     summary='布局 '+str(args.layout)+' · 10 Hz · 默认显示同位姿重绘，可切换至实际输入'
     if args.condition=='shift': summary='加暗与窄门 · '+summary
     blob=json.dumps(dict(episodes=episodes,summary=summary),ensure_ascii=False,default=float,allow_nan=False)
-    html=(ROOT/'template.html').read_text(encoding='utf-8').replace('__REPLAY_JSON__',blob)
+    html=(ROOT/'template.html').read_text(encoding='utf-8').replace('__REPLAY_JSON__',blob.replace('<', r'\u003c'))
     if args.wav or args.mic: html=html.replace('合成语音','输入语音')
+    if args.intent:
+        html=html.replace('合成语音 ·', '直接指定意图 · 跳过语音识别 ·').replace('语音识别结果','目标意图').replace('识别口令','指定口令')
     if args.compare: html=html.replace('室内飞行仿真回放','同一口令的对照回放')
-    args.output.write_text(html,encoding='utf8')
+    output.write_text(html,encoding='utf8')
+    print('Saved', output)
     if args.open:
         import webbrowser
         webbrowser.open(args.output.resolve().as_uri())
@@ -150,8 +164,8 @@ if __name__=='__main__':
     p.add_argument('--folder',type=Path,default=Path('runs'))
     p.add_argument('--count',type=int,default=48)
     p.add_argument('--seeds',nargs='+',type=int,default=[11,22,33])
-    p.add_argument('--methods',nargs='+',default=['bc','jepa','reg','pixel','shuffle'])
-    p.add_argument('--checkpoint',type=Path,default=Path('matched/jepa-11.pt'))
+    p.add_argument('--methods',nargs='+',choices=['bc','jepa','reg','pixel','shuffle'],default=['bc','jepa','reg','pixel','shuffle'])
+    p.add_argument('--checkpoint',type=Path,default=ROOT/Path('matched/jepa-11.pt'))
     p.add_argument('--compare',type=Path)
     p.add_argument('--condition',choices=['id','shift'],default='id')
     p.add_argument('--layout',type=int,choices=range(48),default=0)
@@ -160,6 +174,12 @@ if __name__=='__main__':
     v=p.add_mutually_exclusive_group()
     v.add_argument('--mic',action='store_true')
     v.add_argument('--wav',type=Path)
+    v.add_argument('--intent',choices=['lit','dark'],help='Pass a known goal instead of recognizing speech')
+    p.add_argument('--left-lit',action='store_true',help='Place the light on the left instead of right')
     args=p.parse_args()
+    if args.count < 1 or min(args.seeds)<0 or len(set(args.seeds))!=len(args.seeds) or len(set(args.methods))!=len(args.methods):
+        p.error('Use a positive layout count, nonnegative seeds and distinct seeds and methods.')
+    if args.evaluate and (args.intent or args.mic or args.wav or args.compare or args.left_lit):
+        p.error('Speech, direct intents, lighting and comparisons apply to individual replays only.')
     if args.evaluate: evaluate(args)
     else: replay(args)

@@ -1,4 +1,4 @@
-"""Toy local control study, not Aersent. Requires a BF16 CUDA device for training."""
+"""Toy local control study, not Aersent. CPU FP32 for testing, CUDA BF16 for reference training."""
 import json, time, math, sys, argparse
 from pathlib import Path
 import torch
@@ -27,30 +27,37 @@ class Policy(nn.Module):
     def forward(self,frames,goals):
         return self.steer(self.encode(frames),goals).clamp(-1,1)
 
+def predictor():
+    return nn.Sequential(nn.Linear(194,384), nn.GELU(), nn.Linear(384,192))
+
+
 def train(mode,seed,data,epochs,batch,folder):
+    device=data[0].device
+    cuda=device.type=='cuda'
+    if batch < 2 or epochs < 1 or not len(data[0]) or len(data[0]) % batch:
+        raise ValueError('Need epochs >= 1 and batch >= 2 dividing n * 48 training pairs.')
     torch.manual_seed(seed)
-    net=Policy().cuda().to(memory_format=torch.channels_last)
-    aux=nn.Sequential(nn.Linear(194,384),nn.GELU(),nn.Linear(384,192)).cuda()
-    reg=SIGReg(num_proj=128).cuda()
+    net=Policy().to(device).to(memory_format=torch.channels_last)
+    aux=predictor().to(device)
+    reg=SIGReg(num_proj=128).to(device)
     pars=list(net.parameters())+list(aux.parameters())
-    opt=torch.optim.AdamW(pars,lr=0.00021,weight_decay=.015,fused=True)
+    opt=torch.optim.AdamW(pars,lr=0.00021,weight_decay=.015,fused=cuda)
     x,y,cmd,lab,ac=data
     N=len(lab)
-    assert N%batch==0
     sched=torch.optim.lr_scheduler.CosineAnnealingLR(opt,epochs*(N//batch),eta_min=.00002)
-    order=torch.Generator(device='cuda').manual_seed(seed+2026)
+    order=torch.Generator(device=device).manual_seed(seed+2026)
     nmodel=sum(p.numel() for p in net.parameters())
     print(mode,seed,'policy',nmodel,'aux',sum(p.numel() for p in aux.parameters()),flush=True)
-    torch.cuda.synchronize()
-    torch.cuda.reset_peak_memory_stats()
+    if cuda: torch.cuda.synchronize()
+    if cuda: torch.cuda.reset_peak_memory_stats()
     start=time.perf_counter()
     trace=[]
     for ep in range(epochs):
         scores=[]
-        for ids in torch.randperm(N,generator=order,device='cuda').split(batch):
+        for ids in torch.randperm(N,generator=order,device=device).split(batch):
             opt.zero_grad(set_to_none=True)
             frames=torch.cat([x[ids],y[ids]],0).contiguous(memory_format=torch.channels_last)
-            with torch.autocast('cuda',torch.bfloat16):
+            with torch.autocast(device.type,torch.bfloat16,enabled=cuda):
                 z=net.encode(frames)
                 h,future=z.chunk(2)
                 u=net.steer(h,cmd[ids])
@@ -70,18 +77,19 @@ def train(mode,seed,data,epochs,batch,folder):
             opt.step()
             sched.step()
             scores.append(torch.stack([supervised.detach(),loss_pred.detach(),zreg.detach()]))
-        torch.cuda.synchronize()
+        if cuda: torch.cuda.synchronize()
         mses=torch.stack(scores).mean(0).tolist()
-        assert all(map(math.isfinite,mses))
+        if not all(map(math.isfinite,mses)): raise FloatingPointError('Non-finite loss')
         trace.append(mses)
         print('epoch',ep+1,'bc,pred,reg',*[round(z,5) for z in mses],'seconds',round(time.perf_counter()-start,2),flush=True)
     elapsed=time.perf_counter()-start
     rec=dict(method=mode,seed=seed,n_policy=nmodel,n_aux=sum(p.numel() for p in aux.parameters()),
         batch=batch,epochs=epochs,training_pairs=N,loss_history=trace,seconds=elapsed,
-        peak_allocated_MiB=round(torch.cuda.max_memory_allocated()/2**20,1),
-        peak_reserved_MiB=round(torch.cuda.max_memory_reserved()/2**20,1),
+        peak_allocated_MiB=round(torch.cuda.max_memory_allocated()/2**20,1) if cuda else 0.,
+        peak_reserved_MiB=round(torch.cuda.max_memory_reserved()/2**20,1) if cuda else 0.,
         effective_pairs_sec=round(epochs*N/elapsed,1),torch=str(torch.__version__),
-        gpu=torch.cuda.get_device_name(),python=sys.version.split()[0])
+        device=device.type,precision='bf16' if cuda else 'fp32',
+        gpu=torch.cuda.get_device_name() if cuda else None,python=sys.version.split()[0])
     stem=folder/f'{mode}-{seed}'
     torch.save({'policy':net.state_dict(),'aux':aux.state_dict()},stem.with_suffix('.pt'))
     stem.with_suffix('.json').write_text(json.dumps(rec,indent=2),encoding='utf8')
@@ -94,12 +102,18 @@ if __name__=='__main__':
     p.add_argument('--n',type=int,default=192)
     p.add_argument('--batch',type=int,default=256)
     p.add_argument('--folder',type=Path,default=Path('runs'))
+    p.add_argument('--device',choices=['cuda','cpu'],default='cuda')
     args=p.parse_args()
+    if args.n < 1 or args.batch < 2 or args.epochs < 1 or (args.n*48) % args.batch:
+        p.error('Need positive n and epochs and batch >= 2 dividing n * 48.')
+    if any(seed < 0 for seed in args.seeds):
+        p.error('Use nonnegative seeds.')
     args.folder=run_folder(args.folder)
     args.folder.mkdir(parents=True,exist_ok=True)
     torch.set_num_threads(3)
-    assert torch.cuda.is_available() and torch.cuda.is_bf16_supported()
-    data=dataset(args.n,'cuda')
+    if args.device=='cuda' and not (torch.cuda.is_available() and torch.cuda.is_bf16_supported()):
+        p.error('CUDA BF16 unavailable. Use --device cpu --n 2 --batch 32 --epochs 1 for a smoke test.')
+    data=dataset(args.n,args.device)
     print('data ready',len(data[0]),flush=True)
     for seed in args.seeds:
         for mode in args.modes:

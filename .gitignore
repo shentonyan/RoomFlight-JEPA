@@ -24,3 +24,4 @@ runs-*/
 *.zip
 .DS_Store
 Thumbs.db
+!docs/JEPA.html

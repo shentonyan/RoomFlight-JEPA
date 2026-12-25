@@ -4,6 +4,7 @@ import csv
 import hashlib
 import json
 from pathlib import Path
+from itertools import product
 
 ROOT = Path(__file__).resolve().parent
 
@@ -13,8 +14,27 @@ def require(ok, label):
         raise ValueError(label)
 
 
+def read_table(name):
+    with (ROOT / name).open(encoding='utf-8-sig', newline='') as stream:
+        return list(csv.DictReader(stream))
+
+
+def verify_cases(rows, combos, layouts):
+    tasks = set(product(range(layouts), (0, 1), ('lit', 'dark')))
+    expected = {(c, m, s, *task) for c, m, s in combos for task in tasks}
+    actual = {(r['condition'], r['method'], int(r['seed']), int(r['layout']),
+               int(r['left_lit']), r['goal']) for r in rows}
+    require(expected == actual and len(actual) == len(rows), 'Incomplete task grid')
+    require(all(r['reason'] in ('success', 'wrong', 'timeout', 'collision') and
+                int(r['success']) == (r['reason'] == 'success') for r in rows),
+            'Inconsistent success flag')
+
+
 def main():
     records = (ROOT / 'SHA256.txt').read_text(encoding='utf-8').splitlines()
+    names = [line.split('  ', 1)[1] for line in records]
+    require(len(names) == len(set(names)) and 'matched/episodes.csv' in names and
+            'studies/forecast/pairs.csv' in names, 'Incomplete or duplicate checksum list')
     for record in records:
         expected, name = record.split('  ', 1)
         path = (ROOT / name).resolve()
@@ -30,6 +50,22 @@ def main():
     index = {(r['condition'], r['method'], int(r['seed']), int(r['layout']),
               int(r['left_lit']), r['goal']): r for r in rows}
     require(len(rows) == len(index) == 6336, 'Missing or duplicated trials')
+    seeds = [11, 22, 33]
+    primary = list(product(('id', 'shift'), ('bc', 'jepa', 'reg', 'shuffle', 'pixel'), seeds))
+    verify_cases(rows, primary + [('mask', 'jepa', s) for s in seeds], 48)
+    for seed in seeds:
+        verify_cases(read_table(f'matched/stress-{seed}.csv'),
+                     product(('plain', 'narrow', 'dim', 'both'), ('bc', 'jepa'), [seed]), 24)
+    probe = read_table('matched/probe.csv')
+    expected = set(product(('jepa', 'shuffle'), seeds, range(96)))
+    require(len(probe) == len(expected) and expected ==
+            {(r['method'], int(r['seed']), int(r['layout'])) for r in probe}, 'Bad action pairs')
+    forecast = read_table('studies/forecast/pairs.csv')
+    expected = set(product(('normal', 'dim'), (.5, 1.25, 1.8), (1, 2, 3), range(128)))
+    require(len(forecast) == len(expected) and expected ==
+            {(r['exposure'], float(r['speed']), int(r['steps']), int(r['layout']))
+             for r in forecast}, 'Bad forecast grid')
+    print('8,640 flights, 576 action pairs and 2,304 multi-step pairs cover their expected grids.')
     for stem, kind, layout in [('RoomFlight', 'id', 0), ('RoomFlight-Compare', 'shift', 3)]:
         content = (ROOT / 'demos' / (stem + '.html')).read_text(encoding='utf-8')
         data, _ = json.JSONDecoder().raw_decode(content.split('const DATA=', 1)[1])

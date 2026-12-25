@@ -1,0 +1,12 @@
+{
+  "trials": 960,
+  "outcomes": {
+    "success": 830,
+    "collision": 34,
+    "wrong": 96
+  },
+  "outcome_changes": 0,
+  "max_abs_x_m": 0.025006530262916105,
+  "max_abs_y_m": 5.2606691002321515e-05,
+  "torch": "2.9.1+cpu"
+}

@@ -6,8 +6,10 @@ REFERENCE = Path(__file__).resolve().parent / "matched"
 
 def run_folder(path):
     dest = Path(path).resolve()
-    if dest == REFERENCE or REFERENCE in dest.parents:
-        raise ValueError("matched/ is the reference dataset. Use runs/ or another experiment directory.")
+    for ref in (REFERENCE, REFERENCE.parent / 'studies', REFERENCE.parent / 'docs',
+                REFERENCE.parent / 'demos'):
+        if dest == ref or ref in dest.parents:
+            raise ValueError(f"{ref.name}/ contains published material. Use runs/ for new outputs.")
     return dest
 
 

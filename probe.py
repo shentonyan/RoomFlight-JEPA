@@ -2,11 +2,10 @@
 This tests 400 ms kinematic forecasting, not a flight or a learned planner."""
 from pathlib import Path
 import torch
-from torch import nn
 from scene import layouts,render
 import csv,sys
 torch.set_num_threads(3)
-from learn import Policy
+from learn import Policy, predictor
 from artifacts import run_folder, require_checkpoints
 
 @torch.inference_mode()
@@ -26,7 +25,7 @@ def run(root):
         for m in ('jepa','shuffle'):
             ck=torch.load(root/f'{m}-{seed}.pt',map_location='cpu',weights_only=True)
             enc=Policy().eval()
-            aux=nn.Sequential(nn.Linear(194,384),nn.GELU(),nn.Linear(384,192)).eval()
+            aux=predictor().eval()
             enc.load_state_dict(ck['policy'])
             aux.load_state_dict(ck['aux'])
             h,fl,fr=enc.encode(worlds).chunk(3)
