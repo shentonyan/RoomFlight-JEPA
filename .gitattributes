@@ -6,3 +6,4 @@
 demos/*.html -diff
 *.npz binary
 trials/results/*.html -diff
+research/results/*.html -diff
