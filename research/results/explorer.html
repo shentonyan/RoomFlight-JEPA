@@ -10,6 +10,9 @@ small,label,p{color:#435e6b}p{margin:10px 0 17px}small{font-size:13px}.kicker{fo
 section{margin:16px 0;border:1px solid #d6e0e3;border-radius:12px;background:white;padding:clamp(14px,2vw,26px)}.controls{display:flex;gap:12px;flex-wrap:wrap}
 label{font-size:13px}select,button{display:block;line-height:1.35;font-family:inherit;font-size:15px;background:white;border:1px solid #b6c8d1;color:#173346;border-radius:6px;height:39px;margin-top:3px;padding:6px 11px;max-width:100%}
 button{background:#076b68;color:white;cursor:pointer;border-color:transparent}button:hover{background:#095554}.scene{margin-bottom:14px;align-items:end}
+.share{align-items:center}.share input{flex:1 1 210px;min-width:0;height:39px;padding:6px 11px;border:1px solid #b6c8d1;border-radius:6px;font:14px system-ui}
+.share button{margin:0}#shareStatus{display:block;margin-top:6px}
+@media(max-width:480px){.controls.share{flex-wrap:nowrap;gap:6px}.share input,.share button{font-size:13px;padding-inline:6px}.share button{flex-shrink:0}}
 .cards{display:grid;grid-template-columns:minmax(270px,35%) minmax(0,1fr);gap:22px;align-items:start}
 .callout{color:#14454a;background:#e9f6f2;border-left:4px solid #178d79;border-radius:4px;padding:13px 16px;margin:17px 0 8px}
 .warm{background:#fff3eb;border-color:#b35335;color:#994425}.box{background:#f3f7f8;border-radius:10px;padding:8px 12px;margin:12px 0}svg{width:100%;display:block}svg text{font:13px system-ui,"Microsoft YaHei",sans-serif;fill:#294459}
@@ -23,6 +26,12 @@ th:first-child,td:first-child{text-align:left}.ok{color:#05726b}.bad{color:#b547
 <div class="kicker">ROOMFLIGHT　 /　实验 02　 /　分叉模拟</div>
 <h1>同一个起点，换个动作会发生什么？</h1>
 <p>每一行都是实际重跑过的候选动作。控制变量是横向指令，单位为米每秒。向左为负，向右为正。分数越低，规划器越倾向于选择该动作。</p>
+<div class="controls share">
+<button id="copyView">复制复现码</button>
+<input id="viewCode" aria-label="复现码或样例链接" autocomplete="off" spellcheck="false" placeholder="粘贴复现码或链接">
+<button id="loadView">载入设置</button>
+</div>
+<small id="shareStatus" role="status"></small>
 <section id="pairPanel">
 <div class="kicker">换口令实验　 /　独立复核</div>
 <h2>只换口令，两个房间都能飞对吗？</h2>
@@ -146,8 +155,73 @@ function showPair(){
 }
 $('nextPair').onclick=()=>{
  const i=(Number($('pl').value)*2+Number($('pb').value)+1)%96;
- $('pl').value=String(Math.floor(i/2));$('pb').value=String(i%2);showPair();
+ $('pl').value=String(Math.floor(i/2));$('pb').value=String(i%2);showPair();saveView();
 };
-$('example').onclick=example;document.querySelectorAll('select').forEach(s=>s.onchange=s.closest('#pairPanel')?showPair:display);
-showPair();example();
+$('example').onclick=()=>{example();saveView()};
+const controls=[...document.querySelectorAll('select')];
+const online=['http:','https:'].includes(location.protocol);
+const hint=online?'链接会记录两个实验的设置。':'离线复现码不含本机路径。在另一份相同版本的页面粘贴即可还原两个实验。';
+if(online)$('copyView').textContent='复制样例链接';
+function viewHash(){
+ const params=new URLSearchParams({rf:'1'});
+ for(const s of controls)params.set(s.id,s.value);
+ return '#'+params.toString();
+}
+function saveView(){
+ const hash=viewHash();
+ $('viewCode').value='';
+ $('shareStatus').textContent=hint;
+ if(location.hash===hash)return;
+ try{history.replaceState(history.state,'',hash)}
+ catch{location.hash=hash}
+}
+function restoreView(hash){
+ const params=new URLSearchParams(hash.slice(1));
+ // Validate the entire selection before changing either independent experiment.
+ if(!hash.startsWith('#rf=1&')||params.getAll('rf').length!==1||!controls.every(s=>
+   params.getAll(s.id).length===1&&[...s.options].some(o=>o.value===params.get(s.id))))return false;
+ for(const s of controls)s.value=params.get(s.id);
+ showPair();display();
+ return true;
+}
+function openView(){
+ $('viewCode').value='';
+ $('shareStatus').textContent=hint;
+ if(restoreView(location.hash))return;
+ // Keep the original counterexample for bare URLs and legacy anchors.
+ for(const s of controls)s.selectedIndex=0;
+ showPair();example();
+ if(location.hash.startsWith('#rf='))$('shareStatus').textContent='复现码不完整或版本不匹配，已显示默认样例。';
+}
+for(const s of controls)s.onchange=()=>{
+ if(s.closest('#pairPanel'))showPair();else display();
+ saveView();
+};
+$('loadView').onclick=()=>{
+ const code=$('viewCode').value.trim();
+ const start=code.indexOf('#');
+ if(start===-1||!restoreView(code.slice(start))){
+   $('shareStatus').textContent='无法识别复现码，原设置未变。请检查是否复制完整。';
+   return;
+ }
+ saveView();
+ $('shareStatus').textContent='已还原换口令实验和主实验的设置。';
+};
+$('viewCode').onkeydown=e=>{if(e.key==='Enter')$('loadView').click()};
+$('copyView').onclick=async()=>{
+ const hash=viewHash();
+ const value=online?location.origin+location.pathname+hash:hash;
+ try{
+   await navigator.clipboard.writeText(value);
+   if(viewHash()===hash)$('shareStatus').textContent=online?'已复制样例链接。':'已复制复现码。请在另一份相同版本的页面中粘贴。';
+ }catch{
+   if(viewHash()!==hash)return;
+   $('viewCode').value=value;
+   $('viewCode').focus();
+   $('viewCode').select();
+   $('shareStatus').textContent='浏览器未允许自动复制，请手动复制选中的文字。';
+ }
+};
+window.addEventListener('hashchange',openView);
+openView();
 </script></html>
