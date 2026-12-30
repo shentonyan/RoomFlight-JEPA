@@ -2,6 +2,8 @@
 
 **RoomFlight-JEPA 科学实验 02**　·　[离线交互实验](results/explorer.html)　·　[实验设计与追加项目](protocol.md)　·　[相关论文](related.md)　·　[切换实验](switchback.md)　·　[统计结果](results/summary.json)
 
+打开离线交互实验，切换布局、口令或评分方法后，刷新页面可保留两组实验的设置。点击“复制复现码”，在同一版本的另一份页面粘贴并点击“载入设置”，就能核对相同的轨迹、评分和结局。离线复现码不含本机路径。通过网页打开时，按钮会复制带设置的链接。
+
 一架模拟无人机面对两扇门，左边关灯，右边亮灯。给它两条相反的口令，从完全相同的画面分别出发。它能否两次都飞进指定的房间？
 
 在一批新布局中，只按未来需要的横向修正量选动作，**96 对普通场景口令没有一对能两次都完成**。即使把预测的未来特征全部换成 MuJoCo 实际推进后渲染的特征，结果仍是 0/96。只选最接近当前视觉策略指令的速度，则有 96/96 对完成。暗光窄门下，这三项分别为 0、0、78 对。
@@ -164,6 +166,8 @@ python -m research.analyze --output runs/recheck
 python -m research.explorer --output runs/recheck
 python -m unittest -v research.test_science
 ```
+
+可选的页面回归测试用 `python -m unittest -v research.test_explorer_links` 运行，需要 Playwright 和 Chromium。已安装 Microsoft Edge 时也可以将环境变量 `ROOMFLIGHT_BROWSER` 设为 `msedge`。直接使用离线页面无需安装这些工具。
 
 第一条从仓库的候选与逐飞行记录重算主实验、在线消融、独立切换与口令复核，逐项比对归档 JSON。第二条生成可离线打开的 `runs/recheck/explorer.html`。历史切换的统计由 `research.switchback` 单独输出。若要重新做所有仿真，按顺序执行以下命令。
 
